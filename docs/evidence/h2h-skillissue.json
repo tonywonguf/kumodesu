@@ -1,0 +1,57 @@
+{
+ "gate": "cross-encoder",
+ "ms_p50": 1632.9,
+ "ms_p95": 3238.8,
+ "skillissue": {
+  "s208": {
+   "recall": 71.9,
+   "precision": 77.5,
+   "false_hint": 9.2,
+   "hints": 0.58
+  },
+  "hold": {
+   "recall": 84.4,
+   "precision": 86.6,
+   "false_hint": 1.8,
+   "hints": 0.61
+  },
+  "real": {
+   "recall": 33.3,
+   "precision": 100.0,
+   "false_hint": 0.0,
+   "hints": 0.07
+  },
+  "dict": {
+   "recall": 52.8,
+   "precision": 94.3,
+   "false_hint": 3.8,
+   "hints": 0.49
+  }
+ },
+ "skillissue-top3": {
+  "s208": {
+   "recall": 85.1,
+   "precision": 19.1,
+   "false_hint": 100.0,
+   "hints": 3.0
+  },
+  "hold": {
+   "recall": 92.2,
+   "precision": 23.3,
+   "false_hint": 100.0,
+   "hints": 3.0
+  },
+  "real": {
+   "recall": 55.6,
+   "precision": 7.5,
+   "false_hint": 100.0,
+   "hints": 3.0
+  },
+  "dict": {
+   "recall": 83.0,
+   "precision": 25.8,
+   "false_hint": 100.0,
+   "hints": 3.0
+  }
+ }
+}

@@ -1,0 +1,63 @@
+{
+  "X1": {
+    "SKV_THRESHOLD": "0.4",
+    "SKV_GRAY": "0.1",
+    "SKV_GRAY_TEXT": "fit",
+    "SKV_GRAY_DESC": "160",
+    "SKV_SURE_MAX": "3"
+  },
+  "X2": {
+    "SKV_THRESHOLD": "0.4",
+    "SKV_GRAY": "0.1",
+    "SKV_GRAY_TEXT": "open",
+    "SKV_GRAY_DESC": "160"
+  },
+  "X3": {
+    "SKV_THRESHOLD": "0.4",
+    "SKV_GRAY": "0.1",
+    "SKV_GRAY_TEXT": "mixed",
+    "SKV_GRAY_DESC": "160",
+    "SKV_SURE_MAX": "3"
+  },
+  "X4": {
+    "SKV_THRESHOLD": "0.4",
+    "SKV_GRAY": "0.1",
+    "SKV_GRAY_TEXT": "open",
+    "SKV_SURE_MAX": "3",
+    "SKV_GRAY_LEAD": "1",
+    "SKV_GRAY_ALONE": "0.2"
+  },
+  "X5": {
+    "SKV_THRESHOLD": "0.4",
+    "SKV_GRAY": "0.1",
+    "SKV_GRAY_TEXT": "open",
+    "SKV_SURE_MAX": "3",
+    "SKV_GRAY_LEAD": "1",
+    "SKV_GRAY_ALONE": "0.2",
+    "SKV_GRAY_ALONE_TEXT": "strict"
+  },
+  "X6": {
+    "SKV_THRESHOLD": "0.4",
+    "SKV_GRAY": "0.1",
+    "SKV_GRAY_TEXT": "mixed",
+    "SKV_SURE_MAX": "3",
+    "SKV_GRAY_LEAD": "1"
+  },
+  "C6": {
+    "_core": true,
+    "SKV_THRESHOLD": "0.4",
+    "SKV_GRAY": "0.1",
+    "SKV_GRAY_TEXT": "mixed",
+    "SKV_SURE_MAX": "3",
+    "SKV_GRAY_LEAD": "1",
+    "SKV_HINT_BUDGET": "1200"
+  },
+  "P7": {
+    "SKV_THRESHOLD": "0.4",
+    "SKV_GRAY": "0.1",
+    "SKV_GRAY_TEXT": "mixed",
+    "SKV_SURE_MAX": "3",
+    "SKV_GRAY_LEAD": "1",
+    "SKV_HINT_BUDGET": "1200"
+  }
+}

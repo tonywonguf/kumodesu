@@ -1,0 +1,671 @@
+{
+ "model": "haiku",
+ "arms": {
+  "AN": {
+   "choice": {
+    "n": 110,
+    "recall": 0.0,
+    "precision": null,
+    "false_load_rate": 0.0,
+    "f1": null,
+    "loads_per_prompt": 0.0,
+    "slots": 64,
+    "none_n": 56
+   },
+   "tokens": {
+    "first_ctx": 18286.227272727272,
+    "overhead": 0.0,
+    "total_in": 47834.7,
+    "turns": 3.172727272727273,
+    "wall_s": 11.477909090909092,
+    "hook_ms_median": null,
+    "hook_ms_p95": null,
+    "cost": 0.0021768830909090907,
+    "hint_chars": 0.0
+   },
+   "recall_by_type": {
+    "direct": 0.0,
+    "paraphrase": 0.0,
+    "multi": 0.0,
+    "real": 0.0
+   },
+   "false_by_type": {
+    "none": 0.0,
+    "nearmiss": 0.0,
+    "real": 0.0
+   },
+   "routers": 0,
+   "searches": 0
+  },
+  "R1": {
+   "choice": {
+    "n": 110,
+    "recall": 0.953125,
+    "precision": 0.9696969696969697,
+    "false_load_rate": 0.03571428571428571,
+    "f1": 0.961339571534105,
+    "loads_per_prompt": 0.6,
+    "slots": 64,
+    "none_n": 56
+   },
+   "tokens": {
+    "first_ctx": 18561.48181818182,
+    "overhead": 275.25454545454545,
+    "total_in": 51425.9,
+    "turns": 3.172727272727273,
+    "wall_s": 10.245818181818178,
+    "hook_ms_median": 27.948739000000003,
+    "hook_ms_p95": 109.94291254999999,
+    "cost": 0.0024671841363636364,
+    "hint_chars": 442.3454545454546
+   },
+   "recall_by_type": {
+    "direct": 1.0,
+    "paraphrase": 1.0,
+    "multi": 0.95,
+    "real": 0.6666666666666666
+   },
+   "false_by_type": {
+    "none": 0.0,
+    "nearmiss": 0.1,
+    "real": 0.029411764705882353
+   },
+   "hook": {
+    "need": 54,
+    "hint_ok": 47,
+    "used": 47,
+    "saved_without_hint": 5,
+    "none": 56,
+    "none_hint": 7,
+    "none_load": 1
+   },
+   "routers": 0,
+   "searches": 0
+  },
+  "R6": {
+   "choice": {
+    "n": 110,
+    "recall": 0.984375,
+    "precision": 0.8235294117647058,
+    "false_load_rate": 0.08928571428571429,
+    "f1": 0.896797153024911,
+    "loads_per_prompt": 0.7727272727272727,
+    "slots": 64,
+    "none_n": 56
+   },
+   "tokens": {
+    "first_ctx": 18599.627272727274,
+    "overhead": 313.4,
+    "total_in": 53329.009090909094,
+    "turns": 3.2545454545454544,
+    "wall_s": 13.954545454545455,
+    "hook_ms_median": 26.809117999999998,
+    "hook_ms_p95": 91.43713354999997,
+    "cost": 0.0026242060909090915,
+    "hint_chars": 546.0636363636364
+   },
+   "recall_by_type": {
+    "direct": 1.0,
+    "paraphrase": 1.0,
+    "multi": 0.95,
+    "real": 1.0
+   },
+   "false_by_type": {
+    "none": 0.08333333333333333,
+    "nearmiss": 0.1,
+    "real": 0.08823529411764706
+   },
+   "hook": {
+    "need": 54,
+    "hint_ok": 51,
+    "used": 51,
+    "saved_without_hint": 3,
+    "none": 56,
+    "none_hint": 12,
+    "none_load": 2
+   },
+   "routers": 0,
+   "searches": 0
+  },
+  "X1": {
+   "choice": {
+    "n": 110,
+    "recall": 0.953125,
+    "precision": 0.9411764705882353,
+    "false_load_rate": 0.03571428571428571,
+    "f1": 0.9471130519165454,
+    "loads_per_prompt": 0.6181818181818182,
+    "slots": 64,
+    "none_n": 56
+   },
+   "tokens": {
+    "first_ctx": 18631.609090909093,
+    "overhead": 345.3818181818182,
+    "total_in": 52445.663636363635,
+    "turns": 3.2181818181818183,
+    "wall_s": 12.502727272727274,
+    "hook_ms_median": 27.7436635,
+    "hook_ms_p95": 106.4317857,
+    "cost": 0.0025231558181818183,
+    "hint_chars": 640.5545454545454
+   },
+   "recall_by_type": {
+    "direct": 1.0,
+    "paraphrase": 1.0,
+    "multi": 0.95,
+    "real": 0.6666666666666666
+   },
+   "false_by_type": {
+    "none": 0.0,
+    "nearmiss": 0.0,
+    "real": 0.058823529411764705
+   },
+   "hook": {
+    "need": 54,
+    "hint_ok": 51,
+    "used": 51,
+    "saved_without_hint": 1,
+    "none": 56,
+    "none_hint": 12,
+    "none_load": 1
+   },
+   "routers": 0,
+   "searches": 0
+  },
+  "X2": {
+   "choice": {
+    "n": 110,
+    "recall": 0.96875,
+    "precision": 0.85,
+    "false_load_rate": 0.07142857142857142,
+    "f1": 0.9054982817869415,
+    "loads_per_prompt": 0.7272727272727273,
+    "slots": 64,
+    "none_n": 56
+   },
+   "tokens": {
+    "first_ctx": 18618.436363636363,
+    "overhead": 332.2090909090909,
+    "total_in": 54517.65454545455,
+    "turns": 3.2636363636363637,
+    "wall_s": 13.34509090909091,
+    "hook_ms_median": 25.7572025,
+    "hook_ms_p95": 91.3712054,
+    "cost": 0.002703925272727273,
+    "hint_chars": 601.7545454545455
+   },
+   "recall_by_type": {
+    "direct": 1.0,
+    "paraphrase": 1.0,
+    "multi": 0.95,
+    "real": 0.8333333333333334
+   },
+   "false_by_type": {
+    "none": 0.08333333333333333,
+    "nearmiss": 0.1,
+    "real": 0.058823529411764705
+   },
+   "hook": {
+    "need": 54,
+    "hint_ok": 51,
+    "used": 51,
+    "saved_without_hint": 2,
+    "none": 56,
+    "none_hint": 12,
+    "none_load": 2
+   },
+   "routers": 0,
+   "searches": 0
+  },
+  "X3": {
+   "choice": {
+    "n": 110,
+    "recall": 0.984375,
+    "precision": 0.9583333333333334,
+    "false_load_rate": 0.017857142857142856,
+    "f1": 0.9711796246648793,
+    "loads_per_prompt": 0.6545454545454545,
+    "slots": 64,
+    "none_n": 56
+   },
+   "tokens": {
+    "first_ctx": 18625.054545454546,
+    "overhead": 338.8272727272727,
+    "total_in": 52916.17272727273,
+    "turns": 3.272727272727273,
+    "wall_s": 7.856909090909091,
+    "hook_ms_median": 27.9909035,
+    "hook_ms_p95": 71.67295354999999,
+    "cost": 0.0026105155,
+    "hint_chars": 621.5090909090909
+   },
+   "recall_by_type": {
+    "direct": 1.0,
+    "paraphrase": 1.0,
+    "multi": 0.95,
+    "real": 1.0
+   },
+   "false_by_type": {
+    "none": 0.0,
+    "nearmiss": 0.0,
+    "real": 0.029411764705882353
+   },
+   "hook": {
+    "need": 54,
+    "hint_ok": 51,
+    "used": 51,
+    "saved_without_hint": 3,
+    "none": 56,
+    "none_hint": 12,
+    "none_load": 1
+   },
+   "routers": 0,
+   "searches": 0
+  },
+  "X4": {
+   "choice": {
+    "n": 110,
+    "recall": 0.984375,
+    "precision": 0.9230769230769231,
+    "false_load_rate": 0.07142857142857142,
+    "f1": 0.952741020793951,
+    "loads_per_prompt": 0.7090909090909091,
+    "slots": 64,
+    "none_n": 56
+   },
+   "tokens": {
+    "first_ctx": 18548.536363636365,
+    "overhead": 262.3090909090909,
+    "total_in": 52192.990909090906,
+    "turns": 3.1818181818181817,
+    "wall_s": 8.219363636363637,
+    "hook_ms_median": 22.206039,
+    "hook_ms_p95": 92.69498225,
+    "cost": 0.0025903357272727278,
+    "hint_chars": 418.54545454545456
+   },
+   "recall_by_type": {
+    "direct": 1.0,
+    "paraphrase": 1.0,
+    "multi": 1.0,
+    "real": 0.8333333333333334
+   },
+   "false_by_type": {
+    "none": 0.0,
+    "nearmiss": 0.1,
+    "real": 0.08823529411764706
+   },
+   "hook": {
+    "need": 54,
+    "hint_ok": 51,
+    "used": 51,
+    "saved_without_hint": 2,
+    "none": 56,
+    "none_hint": 12,
+    "none_load": 2
+   },
+   "routers": 0,
+   "searches": 0
+  },
+  "X5": {
+   "choice": {
+    "n": 110,
+    "recall": 0.96875,
+    "precision": 0.9444444444444444,
+    "false_load_rate": 0.05357142857142857,
+    "f1": 0.956442831215971,
+    "loads_per_prompt": 0.6545454545454545,
+    "slots": 64,
+    "none_n": 56
+   },
+   "tokens": {
+    "first_ctx": 18548.427272727273,
+    "overhead": 262.2,
+    "total_in": 52350.01818181818,
+    "turns": 3.309090909090909,
+    "wall_s": 7.673090909090909,
+    "hook_ms_median": 24.3832485,
+    "hook_ms_p95": 86.3853075,
+    "cost": 0.0025539901818181815,
+    "hint_chars": 416.8
+   },
+   "recall_by_type": {
+    "direct": 1.0,
+    "paraphrase": 1.0,
+    "multi": 1.0,
+    "real": 0.6666666666666666
+   },
+   "false_by_type": {
+    "none": 0.0,
+    "nearmiss": 0.1,
+    "real": 0.058823529411764705
+   },
+   "hook": {
+    "need": 54,
+    "hint_ok": 51,
+    "used": 51,
+    "saved_without_hint": 1,
+    "none": 56,
+    "none_hint": 12,
+    "none_load": 3
+   },
+   "routers": 0,
+   "searches": 0
+  },
+  "X6": {
+   "choice": {
+    "n": 110,
+    "recall": 1.0,
+    "precision": 0.9324324324324325,
+    "false_load_rate": 0.05357142857142857,
+    "f1": 0.965034965034965,
+    "loads_per_prompt": 0.6727272727272727,
+    "slots": 64,
+    "none_n": 56
+   },
+   "tokens": {
+    "first_ctx": 18572.8,
+    "overhead": 286.57272727272726,
+    "total_in": 52054.69090909091,
+    "turns": 3.1454545454545455,
+    "wall_s": 7.959090909090909,
+    "hook_ms_median": 28.832565,
+    "hook_ms_p95": 106.95703265,
+    "cost": 0.002604435136363636,
+    "hint_chars": 480.8818181818182
+   },
+   "recall_by_type": {
+    "direct": 1.0,
+    "paraphrase": 1.0,
+    "multi": 1.0,
+    "real": 1.0
+   },
+   "false_by_type": {
+    "none": 0.0,
+    "nearmiss": 0.1,
+    "real": 0.058823529411764705
+   },
+   "hook": {
+    "need": 54,
+    "hint_ok": 51,
+    "used": 51,
+    "saved_without_hint": 3,
+    "none": 56,
+    "none_hint": 12,
+    "none_load": 2
+   },
+   "routers": 0,
+   "searches": 0
+  },
+  "C3": {
+   "choice": {
+    "n": 110,
+    "recall": 0.984375,
+    "precision": 0.9333333333333333,
+    "false_load_rate": 0.07142857142857142,
+    "f1": 0.9581749049429659,
+    "loads_per_prompt": 0.6818181818181818,
+    "slots": 64,
+    "none_n": 56
+   },
+   "tokens": {
+    "first_ctx": 20489.854545454546,
+    "overhead": 2203.6272727272726,
+    "total_in": 59205.57272727273,
+    "turns": 3.381818181818182,
+    "wall_s": 7.92790909090909,
+    "hook_ms_median": 26.522068500000003,
+    "hook_ms_p95": 66.27166039999999,
+    "cost": 0.003067344090909091,
+    "hint_chars": 619.0
+   },
+   "recall_by_type": {
+    "direct": 1.0,
+    "paraphrase": 1.0,
+    "multi": 1.0,
+    "real": 0.8333333333333334
+   },
+   "false_by_type": {
+    "none": 0.0,
+    "nearmiss": 0.1,
+    "real": 0.08823529411764706
+   },
+   "hook": {
+    "need": 54,
+    "hint_ok": 51,
+    "used": 51,
+    "saved_without_hint": 2,
+    "none": 56,
+    "none_hint": 12,
+    "none_load": 2
+   },
+   "routers": 0,
+   "searches": 0
+  },
+  "C6": {
+   "choice": {
+    "n": 110,
+    "recall": 0.984375,
+    "precision": 0.9333333333333333,
+    "false_load_rate": 0.05357142857142857,
+    "f1": 0.9581749049429659,
+    "loads_per_prompt": 0.6818181818181818,
+    "slots": 64,
+    "none_n": 56
+   },
+   "tokens": {
+    "first_ctx": 20434.372727272726,
+    "overhead": 2148.1454545454544,
+    "total_in": 57969.44545454546,
+    "turns": 3.3,
+    "wall_s": 7.569636363636365,
+    "hook_ms_median": 23.810647,
+    "hook_ms_p95": 65.73017184999999,
+    "cost": 0.0029567751363636366,
+    "hint_chars": 469.6636363636364
+   },
+   "recall_by_type": {
+    "direct": 1.0,
+    "paraphrase": 1.0,
+    "multi": 1.0,
+    "real": 0.8333333333333334
+   },
+   "false_by_type": {
+    "none": 0.0,
+    "nearmiss": 0.0,
+    "real": 0.08823529411764706
+   },
+   "hook": {
+    "need": 54,
+    "hint_ok": 51,
+    "used": 51,
+    "saved_without_hint": 2,
+    "none": 56,
+    "none_hint": 12,
+    "none_load": 1
+   },
+   "routers": 0,
+   "searches": 0
+  },
+  "P7": {
+   "choice": {
+    "n": 110,
+    "recall": 0.96875,
+    "precision": 0.9571428571428572,
+    "false_load_rate": 0.03571428571428571,
+    "f1": 0.9629114510894762,
+    "loads_per_prompt": 0.6363636363636364,
+    "slots": 64,
+    "none_n": 56
+   },
+   "tokens": {
+    "first_ctx": 18569.572727272727,
+    "overhead": 283.3454545454546,
+    "total_in": 53621.30909090909,
+    "turns": 3.3,
+    "wall_s": 7.9621818181818185,
+    "hook_ms_median": 28.766811,
+    "hook_ms_p95": 75.34390219999999,
+    "cost": 0.0026961680909090907,
+    "hint_chars": 472.1727272727273
+   },
+   "recall_by_type": {
+    "direct": 1.0,
+    "paraphrase": 1.0,
+    "multi": 0.95,
+    "real": 0.8333333333333334
+   },
+   "false_by_type": {
+    "none": 0.0,
+    "nearmiss": 0.1,
+    "real": 0.029411764705882353
+   },
+   "hook": {
+    "need": 54,
+    "hint_ok": 51,
+    "used": 51,
+    "saved_without_hint": 2,
+    "none": 56,
+    "none_hint": 12,
+    "none_load": 2
+   },
+   "routers": 0,
+   "searches": 0
+  },
+  "R7": {
+   "choice": {
+    "n": 110,
+    "recall": 0.953125,
+    "precision": 0.8072289156626506,
+    "false_load_rate": 0.10714285714285714,
+    "f1": 0.8741311089723025,
+    "loads_per_prompt": 0.7545454545454545,
+    "slots": 64,
+    "none_n": 56
+   },
+   "tokens": {
+    "first_ctx": 18689.427272727273,
+    "overhead": 403.2,
+    "total_in": 53751.05454545454,
+    "turns": 3.2363636363636363,
+    "wall_s": 8.458181818181819,
+    "hook_ms_median": 21.739418999999998,
+    "hook_ms_p95": 63.955621149999985,
+    "cost": 0.002740893727272728,
+    "hint_chars": 543.5545454545454
+   },
+   "recall_by_type": {
+    "direct": 1.0,
+    "paraphrase": 0.9583333333333334,
+    "multi": 0.95,
+    "real": 0.8333333333333334
+   },
+   "false_by_type": {
+    "none": 0.08333333333333333,
+    "nearmiss": 0.1,
+    "real": 0.11764705882352941
+   },
+   "hook": {
+    "need": 54,
+    "hint_ok": 51,
+    "used": 51,
+    "saved_without_hint": 1,
+    "none": 56,
+    "none_hint": 12,
+    "none_load": 2
+   },
+   "routers": 0,
+   "searches": 0
+  },
+  "R7L": {
+   "choice": {
+    "n": 110,
+    "recall": 1.0,
+    "precision": 0.9125,
+    "false_load_rate": 0.07142857142857142,
+    "f1": 0.9542483660130718,
+    "loads_per_prompt": 0.7272727272727273,
+    "slots": 64,
+    "none_n": 56
+   },
+   "tokens": {
+    "first_ctx": 18656.381818181817,
+    "overhead": 370.1545454545454,
+    "total_in": 53984.681818181816,
+    "turns": 3.2818181818181817,
+    "wall_s": 7.681636363636365,
+    "hook_ms_median": 23.21661,
+    "hook_ms_p95": 88.27569679999996,
+    "cost": 0.002725600090909091,
+    "hint_chars": 460.2181818181818
+   },
+   "recall_by_type": {
+    "direct": 1.0,
+    "paraphrase": 1.0,
+    "multi": 1.0,
+    "real": 1.0
+   },
+   "false_by_type": {
+    "none": 0.0,
+    "nearmiss": 0.1,
+    "real": 0.08823529411764706
+   },
+   "hook": {
+    "need": 54,
+    "hint_ok": 51,
+    "used": 51,
+    "saved_without_hint": 3,
+    "none": 56,
+    "none_hint": 12,
+    "none_load": 2
+   },
+   "routers": 0,
+   "searches": 0
+  },
+  "R7S": {
+   "choice": {
+    "n": 110,
+    "recall": 0.984375,
+    "precision": 0.9452054794520548,
+    "false_load_rate": 0.05357142857142857,
+    "f1": 0.9643926788685524,
+    "loads_per_prompt": 0.6636363636363637,
+    "slots": 64,
+    "none_n": 56
+   },
+   "tokens": {
+    "first_ctx": 18659.372727272726,
+    "overhead": 373.1454545454545,
+    "total_in": 53867.40909090909,
+    "turns": 3.3454545454545452,
+    "wall_s": 7.551272727272728,
+    "hook_ms_median": 26.138492,
+    "hook_ms_p95": 80.24671395,
+    "cost": 0.0025793934090909097,
+    "hint_chars": 469.6636363636364
+   },
+   "recall_by_type": {
+    "direct": 1.0,
+    "paraphrase": 1.0,
+    "multi": 1.0,
+    "real": 0.8333333333333334
+   },
+   "false_by_type": {
+    "none": 0.0,
+    "nearmiss": 0.0,
+    "real": 0.08823529411764706
+   },
+   "hook": {
+    "need": 54,
+    "hint_ok": 51,
+    "used": 51,
+    "saved_without_hint": 2,
+    "none": 56,
+    "none_hint": 12,
+    "none_load": 2
+   },
+   "routers": 0,
+   "searches": 0
+  }
+ }
+}

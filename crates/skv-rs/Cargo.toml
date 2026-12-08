@@ -1,0 +1,20 @@
+[package]
+name = "skv-rs"
+version = "0.1.0"
+edition = "2024"
+description = "Skill Vault index in one SQLite file: build, search, prompt hook, usage log"
+
+[dependencies]
+anyhow = "1"
+ort = "=2.0.0-rc.15"
+regex = "1.12"
+rusqlite = { version = "0.39", features = ["bundled"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+serde_yaml = "0.9"
+sha2 = "0.10"
+tokenizers = "0.23.2"
+
+[profile.release]
+opt-level = 3
+lto = "thin"

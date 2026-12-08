@@ -1,0 +1,125 @@
+{
+  "runs": {
+    "R1-3000-sure": {
+      "n": 25,
+      "fit": 18,
+      "pairs_total": 25
+    },
+    "R1-3000-any": {
+      "n": 80,
+      "fit": 41,
+      "pairs_total": 225
+    },
+    "R2-3000-sure": {
+      "n": 80,
+      "fit": 28,
+      "pairs_total": 108
+    }
+  },
+  "build": {
+    "162": {
+      "wall_s": 5.4,
+      "skills": 162,
+      "embedded_texts": 1458,
+      "db_mb": 8.3
+    },
+    "500": {
+      "wall_s": 9.0,
+      "skills": 500,
+      "embedded_texts": 1796,
+      "db_mb": 12.0
+    },
+    "1200": {
+      "wall_s": 13.7,
+      "skills": 1200,
+      "embedded_texts": 2496,
+      "db_mb": 16.7
+    },
+    "3000": {
+      "wall_s": 26.5,
+      "skills": 3000,
+      "embedded_texts": 4296,
+      "db_mb": 28.9
+    }
+  },
+  "added": {
+    "ecc_candidates": 326,
+    "pool_candidates": 2919,
+    "kept": 3233,
+    "kept_ecc": 326,
+    "dropped_near": [
+      {
+        "id": "hugging-face-tool-builder",
+        "src": "pool",
+        "like": "huggingface-tool-builder",
+        "cos": 0.811
+      },
+      {
+        "id": "hugging-face-paper-publisher",
+        "src": "pool",
+        "like": "huggingface-paper-publisher",
+        "cos": 0.99
+      },
+      {
+        "id": "hugging-face-papers",
+        "src": "pool",
+        "like": "huggingface-papers",
+        "cos": 0.92
+      },
+      {
+        "id": "hugging-face-community-evals",
+        "src": "pool",
+        "like": "huggingface-community-evals",
+        "cos": 0.948
+      },
+      {
+        "id": "hugging-face-cli",
+        "src": "pool",
+        "like": "hf-cli",
+        "cos": 0.818
+      },
+      {
+        "id": "hugging-face-gradio",
+        "src": "pool",
+        "like": "huggingface-gradio",
+        "cos": 0.978
+      },
+      {
+        "id": "hugging-face-model-trainer",
+        "src": "pool",
+        "like": "huggingface-llm-trainer",
+        "cos": 0.914
+      },
+      {
+        "id": "hugging-face-trackio",
+        "src": "pool",
+        "like": "huggingface-trackio",
+        "cos": 0.936
+      },
+      {
+        "id": "andrej-karpathy",
+        "src": "pool",
+        "like": "karpathy-guidelines",
+        "cos": 0.939
+      },
+      {
+        "id": "hugging-face-evaluation",
+        "src": "pool",
+        "like": "huggingface-community-evals",
+        "cos": 0.8
+      },
+      {
+        "id": "train-sentence-transformers",
+        "src": "pool",
+        "like": "hf-train-sentence-transformers",
+        "cos": 0.834
+      },
+      {
+        "id": "transformers-js",
+        "src": "pool",
+        "like": "hf-transformers-js",
+        "cos": 0.845
+      }
+    ]
+  }
+}

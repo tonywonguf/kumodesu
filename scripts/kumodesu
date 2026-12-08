@@ -1,0 +1,270 @@
+#!/usr/bin/env bash
+# Kumodesu control command.
+#
+#   kumodesu status          the service, the index, and the last hook times
+#   kumodesu off             the hook gives no hints (the settings file does not change)
+#   kumodesu on              the hook gives hints again
+#   kumodesu reindex         find the skill folders again and update the index
+#   kumodesu apply [--dry-run]
+#                            write the native list changes for new skills into the settings
+#                            file, after a backup. reindex and status never change that file.
+#   kumodesu search WORDS    show the skills that fit some words
+#   kumodesu usage           hinted and loaded counts for each skill
+#   kumodesu optimize        let a model write new search text for the new skills, and keep
+#                            only the text that passes the before and after comparison
+#   kumodesu optimize status|log|show ID|revert ID|revert --all
+#                            examine or reverse the search text changes
+#   kumodesu optimize timer on|off|status
+#                            a systemd user timer that does "kumodesu optimize" each week
+#
+# The optimizer does not change a SKILL.md file. The new search text is in overlay.json.
+# The audit log has each step. For all flags: skv-rs optimize
+set -euo pipefail
+
+ENV_FILE=${KUMODESU_ENV:-$HOME/.config/kumodesu/env}
+[ -r "$ENV_FILE" ] || {
+  echo "kumodesu: $ENV_FILE does not exist. Kumodesu is not installed." >&2
+  exit 1
+}
+set -a
+# shellcheck source=/dev/null
+. "$ENV_FILE"
+set +a
+DATA=$(dirname "$(dirname "$SKV_BIN")")
+OFF="$(dirname "$ENV_FILE")/off"
+OPT_DATA="$DATA/data/optimize"
+OPT_STATE=${KUMODESU_OPT_STATE:-$(dirname "$SKV_LOG")/optimize}
+INDEX_ARGS=(--db "$SKV_DB" --corpus "$DATA/corpus" --examples "$DATA/data/examples"
+  --domains "$DATA/data/domains.json" --cal "$DATA/data/calibration-minilm.json"
+  --overlay "$DATA/overlay.json")
+
+STATE=$(dirname "$SKV_LOG")
+MANIFEST="$STATE/manifest.json"
+
+sync_skills() { # find the skill folders again
+  local args=(--home "$HOME" --out "$DATA" --list "${KUMODESU_LIST:-keep}" --manual "${KUMODESU_MANUAL:-hint}")
+  [ -f "$DATA/data/core-skills.txt" ] && args+=(--core "$DATA/data/core-skills.txt")
+  # The install record has the skillOverrides entries that Kumodesu wrote. Each other entry
+  # in the settings file is an entry of the user, and it always wins.
+  [ -f "$MANIFEST" ] && args+=(--manifest "$MANIFEST")
+  nice -n 10 "$SKV_BIN" sync "${args[@]}"
+}
+
+settings_file() { jq -r '.settings // empty' "$MANIFEST" 2>/dev/null || true; }
+
+# The difference between the native list that Kumodesu wants (overrides.json) and the settings
+# file. Prints {add: {NAME: VALUE}, drop: [NAME]}. "add" has the entries that are not in the
+# settings file, and the entries of Kumodesu that have an old value (after a change of the list
+# mode). "drop" has the entries that Kumodesu wrote and that are not necessary now.
+list_drift() {
+  local settings
+  settings=$(settings_file)
+  [ -n "$settings" ] && [ -f "$settings" ] && [ -f "$DATA/overrides.json" ] || {
+    echo '{"add":{},"drop":[],"hook":false}'
+    return 0
+  }
+  # "hook" is true when the settings file has no load log hook. An install from before
+  # docs/13-eval-fixes.md has none.
+  jq -c --slurpfile want "$DATA/overrides.json" --slurpfile m "$MANIFEST" '
+    (.skillOverrides // {}) as $have
+    | ($m[0].overrides // {}) as $own
+    | {add: ($want[0] | with_entries(select(.key as $k | .value as $v
+              | ($have | has($k) | not) or ($have[$k] != $v and $have[$k] == $own[$k])))),
+       drop: [($m[0].overrides // {}) | to_entries[]
+              | select(.key as $k | ($want[0] | has($k) | not) and $have[$k] == .value) | .key],
+       hook: ([.hooks.PostToolUse // [] | .[].hooks[]?.command] | index($m[0].hook + " log-load") == null)}' "$settings"
+}
+
+case ${1:-status} in
+  status)
+    if [ -e "$OFF" ]; then echo "hints: off ($OFF exists)"; else echo "hints: on"; fi
+    echo "arm ${KUMODESU_ARM:-not recorded}: mode $SKV_MODE, confidence $SKV_THRESHOLD, gray ${SKV_GRAY:-none} (text ${SKV_GRAY_TEXT:-strict}), list ${KUMODESU_LIST:-keep}"
+    if [ -S "$SKV_SOCK" ]; then echo "daemon socket: $SKV_SOCK"; else echo "daemon socket: none (the hook searches in its own process)"; fi
+    echo "index: $SKV_DB ($(jq '[.[] | select((.state // "indexed") == "indexed")] | length' "$DATA/sources.json" 2>/dev/null || echo "?") skills)"
+    if [ -s "$DATA/sources.json" ]; then
+      jq -r --arg manual "${KUMODESU_MANUAL:-hint}" '
+        def n(f): map(select(f)) | length;
+        (map(select(.source == "plugin" and .listed))) as $p
+        | (if ($p | length) > 0 then "plugin skills in the native list: \($p | length) (\($p | map(.list_chars) | add) characters). Claude Code cannot hide one plugin skill. Only a plugin that is off leaves the list." else empty end),
+          (if n(.user_override != null) > 0 then "skills with your own skillOverrides entry: \(n(.user_override != null)). Your entry stays. \(n(.state == "off-by-user" or .state == "user-only-by-user")) of them are not indexed, because you turned them off for the model." else empty end),
+          (if n(.manual == true) > 0 then "skills that only the user starts (disable-model-invocation): \(n(.manual == true)), mode \($manual). KUMODESU_MANUAL=hint shows them in hints, skip does not index them." else empty end)' "$DATA/sources.json"
+      drift=$(list_drift)
+      if [ "$(jq '(.add | length) + (.drop | length)' <<<"$drift")" -gt 0 ]; then
+        echo "native list: $(jq '.add | length' <<<"$drift") skills to hide are not hidden in the settings file, $(jq '.drop | length' <<<"$drift") old entries are not necessary. Examine: kumodesu apply --dry-run"
+      else
+        echo "native list: the settings file agrees with the index"
+      fi
+      if [ "$(jq '.hook' <<<"$drift")" = true ]; then
+        echo "load log: the settings file has no load log hook, so loaded skills are not counted. Add it: kumodesu apply"
+      fi
+    fi
+    if [ -s "$DATA/overlay.json" ]; then echo "search text from the optimizer: $(jq 'length' "$DATA/overlay.json") skills (kumodesu optimize status)"; fi
+    if [ -s "$SKV_LOG" ]; then
+      tail -n 200 "$SKV_LOG" | jq -s -r '
+        (map(.ms) | sort) as $m
+        | "last \($m | length) prompts: p50 \($m[(($m | length) / 2 | floor)] | round) ms, p95 \($m[(($m | length) * 0.95 | ceil) - 1] | round) ms, max \($m[-1] | round) ms, with a hint \(map(select((.hints | length) > 0)) | length), stopped at the time limit \(map(select(.event == "deadline")) | length)"'
+    else
+      echo "no hook log yet"
+    fi
+    ;;
+  off)
+    touch "$OFF"
+    echo "hints: off"
+    ;;
+  on)
+    rm -f "$OFF"
+    echo "hints: on"
+    ;;
+  reindex)
+    sync_skills
+    nice -n 10 "$SKV_BIN" build "${INDEX_ARGS[@]}" | jq -c '{skills, added: (.added | length), changed: (.changed | length), unchanged, removed: (.removed | length), embedded_texts, rewrites: (.overlaid | length), ms}'
+    ;;
+  apply)
+    dry=0
+    [ "${2:-}" = --dry-run ] && dry=1
+    settings=$(settings_file)
+    [ "$(jq -r '.stage' "$MANIFEST" 2>/dev/null)" = complete ] && [ -f "$settings" ] || {
+      echo "kumodesu: no complete install record ($MANIFEST)." >&2
+      exit 1
+    }
+    sync_skills >/dev/null
+    drift=$(list_drift)
+    jq -r '(.add | to_entries[] | if .value == "name-only" then "show only the name in the native list: \(.key)" else "hide from the native list: \(.key)" end),
+      (.drop[] | "remove the old entry: \(.)"),
+      (if .hook then "add the load log hook (PostToolUse, Skill and Read)" else empty end)' <<<"$drift"
+    if [ "$(jq '(.add | length) + (.drop | length) + (if .hook then 1 else 0 end)' <<<"$drift")" -eq 0 ]; then
+      echo "kumodesu: the settings file agrees with the index. No change."
+      exit 0
+    fi
+    if [ $dry = 1 ]; then
+      echo "kumodesu: dry run. No change to $settings."
+      exit 0
+    fi
+    stamp=$(date +%Y%m%d-%H%M%S)
+    mkdir -p "$STATE/backup"
+    cp -p "$settings" "$STATE/backup/settings.json.before-apply.$stamp"
+    chmod 600 "$STATE/backup/settings.json.before-apply.$stamp"
+    before=$(sha256sum "$settings" | cut -d' ' -f1)
+    target=$(readlink -f "$settings")
+    tmp=$(mktemp "$target.kumodesu.XXXXXX")
+    # An entry of the user is never in "add" or "drop", so the entries of the user stay.
+    jq --argjson d "$drift" --arg load "$(jq -r '.hook' "$MANIFEST") log-load" '
+      .skillOverrides = ((.skillOverrides // {}) + $d.add)
+      | reduce $d.drop[] as $k (.; del(.skillOverrides[$k]))
+      | if (.skillOverrides | length) == 0 then del(.skillOverrides) else . end
+      | if $d.hook then .hooks.PostToolUse = ((.hooks.PostToolUse // []) + [{matcher: "Skill|Read", hooks: [{type: "command", command: $load, timeout: 5}]}]) else . end' "$settings" >"$tmp"
+    jq -e 'type == "object"' "$tmp" >/dev/null || {
+      rm -f "$tmp"
+      echo "kumodesu: the new settings file is not valid. No change." >&2
+      exit 1
+    }
+    chmod --reference="$target" "$tmp"
+    mv "$tmp" "$target"
+    after=$(sha256sum "$settings" | cut -d' ' -f1)
+    # The uninstall restores the backup byte for byte only when the settings file is the file
+    # that Kumodesu wrote. If the user changed the file before this step, the record keeps the
+    # old hash, and the uninstall removes only the Kumodesu entries.
+    tmp=$(mktemp "$MANIFEST.XXXXXX")
+    jq --argjson d "$drift" --arg before "$before" --arg after "$after" --arg at "$stamp" '
+      .overrides = ((.overrides // {}) + $d.add | with_entries(select(.key as $k | $d.drop | index($k) | not)))
+      | (if .sha256_after == $before then .sha256_after = $after else . end)
+      | .applied_at = $at' "$MANIFEST" >"$tmp"
+    mv "$tmp" "$MANIFEST"
+    sync_skills >/dev/null
+    echo "kumodesu: settings file changed. Backup: $STATE/backup/settings.json.before-apply.$stamp"
+    ;;
+  search)
+    shift
+    "$SKV_BIN" search --db "$SKV_DB" --threshold "$SKV_THRESHOLD" "$@"
+    ;;
+  usage) "$SKV_BIN" usage --db "$SKV_DB" ;;
+  optimize)
+    shift
+    sub=${1:-run}
+    [ $# -eq 0 ] || shift
+    case $sub in
+      run)
+        recipe="$OPT_DATA/${KUMODESU_OPT_RECIPE:-B1}.txt"
+        [ -f "$recipe" ] || {
+          echo "kumodesu: $recipe does not exist. Run the installer again to get the optimizer data." >&2
+          exit 1
+        }
+        sync_skills >/dev/null
+        nice -n 10 "$SKV_BIN" optimize run "${INDEX_ARGS[@]}" --state "$OPT_STATE" \
+          --recipe "$recipe" --none-prompts "$OPT_DATA/none-prompts.txt" "$@" |
+          jq -r '"run \(.run)\(if .dry_run then " (dry run)" else "" end): kept \(.kept | length), kept again \(.kept_active | length), reversed \(.reverted | length), rejected \(.rejected | length), no room \(.skipped | length), errors \(.errors | length), model calls \(.model_calls)",
+            "report: \(.report)"'
+        ;;
+      status | log | show | revert)
+        "$SKV_BIN" optimize "$sub" "${INDEX_ARGS[@]}" --state "$OPT_STATE" "$@"
+        ;;
+      timer)
+        # A systemd user timer that does "kumodesu optimize run" one time each week.
+        read -r -a SYSTEMCTL <<<"${KUMODESU_SYSTEMCTL:-systemctl --user}"
+        UNIT_DIR="$HOME/.config/systemd/user"
+        STATE_DIR=$(dirname "$SKV_LOG")
+        case ${1:-status} in
+          on)
+            case "$PATH$HOME" in *[[:space:]]*)
+              echo "kumodesu: the PATH or the HOME path has a space. The timer service cannot use it." >&2
+              exit 1
+              ;;
+            esac
+            mkdir -p "$UNIT_DIR"
+            cat >"$UNIT_DIR/kumodesu-optimize.service" <<EOF
+[Unit]
+Description=Kumodesu description optimizer (kumodesu optimize)
+
+[Service]
+Type=oneshot
+Environment=PATH=$PATH
+Environment=KUMODESU_ENV=$ENV_FILE
+ExecStart=$DATA/bin/kumodesu optimize run
+Nice=10
+MemoryHigh=600M
+MemoryMax=1G
+StandardOutput=append:$STATE_DIR/optimize.log
+StandardError=append:$STATE_DIR/optimize.log
+EOF
+            cat >"$UNIT_DIR/kumodesu-optimize.timer" <<EOF
+[Unit]
+Description=Kumodesu description optimizer, one time each week
+
+[Timer]
+OnCalendar=weekly
+RandomizedDelaySec=2h
+Persistent=true
+
+[Install]
+WantedBy=timers.target
+EOF
+            "${SYSTEMCTL[@]}" daemon-reload
+            "${SYSTEMCTL[@]}" enable --now kumodesu-optimize.timer
+            echo "optimizer timer: on, one time each week ($UNIT_DIR/kumodesu-optimize.timer)"
+            ;;
+          off)
+            "${SYSTEMCTL[@]}" disable --now kumodesu-optimize.timer 2>/dev/null || true
+            rm -f "$UNIT_DIR/kumodesu-optimize.timer" "$UNIT_DIR/kumodesu-optimize.service"
+            "${SYSTEMCTL[@]}" daemon-reload
+            echo "optimizer timer: off"
+            ;;
+          status)
+            if [ -f "$UNIT_DIR/kumodesu-optimize.timer" ]; then echo "optimizer timer: on"; else echo "optimizer timer: off"; fi
+            ;;
+          *)
+            echo "kumodesu: use optimize timer on, off or status." >&2
+            exit 2
+            ;;
+        esac
+        ;;
+      *)
+        echo "kumodesu: unknown optimize command: $sub. Use run, status, log, show, revert or timer." >&2
+        exit 2
+        ;;
+    esac
+    ;;
+  *)
+    sed -n '2,19p' "${BASH_SOURCE[0]}"
+    exit 2
+    ;;
+esac

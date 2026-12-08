@@ -1,0 +1,133 @@
+{"id":"syn-001","type":"direct","prompt":"make me a powerpoint deck about our Q3 infrastructure migration, like eight slides","gold":[["pptx"]],"also_ok":["slides"],"note":"pptx named"}
+{"id":"syn-002","type":"direct","prompt":"Can you write up the design review as a word document so I can email it to my manager?","gold":[["docx"]],"also_ok":["docs"],"note":"word doc"}
+{"id":"syn-003","type":"direct","prompt":"merge these three pdf files into one pdf","gold":[["pdf"]],"also_ok":[],"note":"pdf merge"}
+{"id":"syn-004","type":"direct","prompt":"I have this csv with the headers on the wrong row and junk lines at the bottom, can you turn it into a clean xlsx spreadsheet with a totals column and a chart?","gold":[["xlsx"]],"also_ok":[],"note":"xlsx cleanup"}
+{"id":"syn-005","type":"direct","prompt":"download the quantized llama weights from hugging face using the hf command line","gold":[["hf-cli"]],"also_ok":["huggingface-local-models"],"note":"hf cli"}
+{"id":"syn-006","type":"direct","prompt":"Build me a gradio app with a chatbot and a textbox for the system prompt","gold":[["huggingface-gradio"]],"also_ok":[],"note":"gradio"}
+{"id":"syn-007","type":"direct","prompt":"Log my training loss with trackio and fire an alert if it goes NaN","gold":[["huggingface-trackio"]],"also_ok":[],"note":"trackio"}
+{"id":"syn-008","type":"direct","prompt":"how much vram do I need to load this safetensors model, can you estimate it from the hub without downloading","gold":[["hf-mem"]],"also_ok":["huggingface-local-models"],"note":"hf-mem"}
+{"id":"syn-009","type":"direct","prompt":"render a ten second title card video with hyperframes, white text on black","gold":[["hyperframes"]],"also_ok":["hyperframes-cli"],"note":"hyperframes"}
+{"id":"syn-010","type":"direct","prompt":"write this meeting note as an obsidian note with wikilinks and a callout at the top and some frontmatter properties","gold":[["obsidian-markdown"]],"also_ok":[],"note":"obsidian md"}
+{"id":"syn-011","type":"direct","prompt":"make a .base file in my obsidian vault with a table view that filters notes by the project tag","gold":[["obsidian-bases"]],"also_ok":[],"note":"bases"}
+{"id":"syn-012","type":"direct","prompt":"create an obsidian canvas file with nodes and edges that maps out the services in this project","gold":[["json-canvas"]],"also_ok":[],"note":"canvas"}
+{"id":"syn-014","type":"direct","prompt":"Can you run a full security audit on this repo, I want a report","gold":[["security-audit"]],"also_ok":[],"note":"audit"}
+{"id":"syn-015","type":"direct","prompt":"search claude-mem, did we already solve that sqlite database is locked problem last time","gold":[["claude-mem-mem-search"]],"also_ok":[],"note":"mem search"}
+{"id":"syn-016","type":"direct","prompt":"bump the plugin version, tag it, and make the github release with a changelog","gold":[["claude-mem-version-bump"]],"also_ok":["claude-mem-release"],"note":"version bump"}
+{"id":"syn-017","type":"direct","prompt":"let's build this parser test first, red green refactor, start with the failing test","gold":[["tdd"]],"also_ok":[],"note":"tdd"}
+{"id":"syn-018","type":"direct","prompt":"create an OpenTodo issue for the login bug, put it in the backend project and add the urgent label","gold":[["cli-anything-opentodo"]],"also_ok":[],"note":"opentodo"}
+{"id":"syn-019","type":"direct","prompt":"add a new tenant and a twelve month lease for unit 4B in OpenProperty","gold":[["cli-anything-openproperty"]],"also_ok":[],"note":"openproperty"}
+{"id":"syn-020","type":"direct","prompt":"add a stop to day two of my Japan trip in OpenTripPlanner, the ramen place near Shinjuku","gold":[["cli-anything-opentripplanner"]],"also_ok":[],"note":"otp"}
+{"id":"syn-021","type":"direct","prompt":"Draw a sequence diagram of the oauth login flow between browser, api and identity provider","gold":[["diagram-design"]],"also_ok":[],"note":"diagram"}
+{"id":"syn-022","type":"direct","prompt":"In my google sheet add a new tab called budget and fill the first column with months","gold":[["google-workspace"]],"also_ok":[],"note":"gsheet"}
+{"id":"syn-023","type":"direct","prompt":"fine-tune a small qwen model with SFT on hugging face jobs, I do not have a local gpu","gold":[["huggingface-llm-trainer"]],"also_ok":["hf-trl-training"],"note":"llm trainer"}
+{"id":"syn-024","type":"direct","prompt":"I want to fine tune a sentence-transformers bi-encoder with hard negatives for my search, and a cross encoder reranker after","gold":[["hf-train-sentence-transformers"]],"also_ok":[],"note":"st training"}
+{"id":"syn-025","type":"direct","prompt":"my hugging face space keeps failing at the build step, can you fix it","gold":[["huggingface-spaces"]],"also_ok":["huggingface-zerogpu"],"note":"spaces"}
+{"id":"syn-026","type":"direct","prompt":"how do I run a whisper model directly in the browser with transformers.js","gold":[["hf-transformers-js"]],"also_ok":[],"note":"transformers.js"}
+{"id":"syn-027","type":"direct","prompt":"use lightpanda to fetch this javascript rendered page and give me the text of it","gold":[["lightpanda-webfetch"]],"also_ok":["defuddle"],"note":"lightpanda fetch"}
+{"id":"syn-029","type":"direct","prompt":"write a HANDOFF.md so a fresh session can continue from here","gold":[["claude-mem-handoff"]],"also_ok":["handoff","claude-handoff"],"note":"handoff md"}
+{"id":"syn-030","type":"direct","prompt":"set up husky pre-commit hooks with lint-staged and prettier and run the type check on commit","gold":[["setup-pre-commit"]],"also_ok":[],"note":"precommit"}
+{"id":"syn-032","type":"paraphrase","prompt":"The app crashes every time I log in and I honestly have no idea why. I have already restarted it like five times. Can you track down what is going on and tell me the actual cause, not just guess?","gold":[["diagnosing-bugs"]],"also_ok":[],"note":"debug"}
+{"id":"syn-033","type":"paraphrase","prompt":"keep an eye on my pull request and ping me when the checks are green and all the review comments are dealt with","gold":[["claude-mem-babysit"]],"also_ok":[],"note":"watch PR"}
+{"id":"syn-034","type":"paraphrase","prompt":"poke holes in my plan before I start building, ask me the hard questions one by one","gold":[["grill-me","grilling"]],"also_ok":["grill-with-docs"],"note":"grill"}
+{"id":"syn-035","type":"paraphrase","prompt":"I just joined this repo and I know nothing about it. Go read through everything so you actually know what is where before we start.","gold":[["claude-mem-learn-codebase"]],"also_ok":["claude-mem-smart-explore"],"note":"prime codebase"}
+{"id":"syn-036","type":"paraphrase","prompt":"Compare the main options for vector databases across a bunch of different sources and give me a proper written report with a recommendation.","gold":[["deep-research","research"]],"also_ok":[],"note":"deep research"}
+{"id":"syn-037","type":"paraphrase","prompt":"go read the official docs for stripe webhooks and save what you find in a markdown file in the repo, only trust primary sources","gold":[["research","deep-research"]],"also_ok":[],"note":"research md"}
+{"id":"syn-038","type":"paraphrase","prompt":"how much money did my agents burn last week?","gold":[["claude-mem-agent-cost-report"]],"also_ok":[],"note":"cost"}
+{"id":"syn-041","type":"paraphrase","prompt":"I am going to sleep. Keep working on the refactor while I am gone and leave me a summary page I can read in the morning.","gold":[["away-mode"]],"also_ok":[],"note":"away"}
+{"id":"syn-042","type":"paraphrase","prompt":"make sure you can never force push or hard reset in any of my repos, no matter what I type","gold":[["git-guardrails-claude-code"]],"also_ok":[],"note":"git hooks"}
+{"id":"syn-043","type":"paraphrase","prompt":"snapshot my memory database every night so I do not lose it","gold":[["claude-mem-backup-setup"]],"also_ok":["claude-mem-cloud-sync"],"note":"backup"}
+{"id":"syn-044","type":"paraphrase","prompt":"go through the new issues and PRs from outside contributors and sort them, label them, and write up what needs doing","gold":[["triage"]],"also_ok":[],"note":"triage"}
+{"id":"syn-045","type":"paraphrase","prompt":"we have like eighty open bug reports and a lot of them are the same underlying problem, can you group them together","gold":[["claude-mem-oh-my-issues"]],"also_ok":["triage"],"note":"cluster issues"}
+{"id":"syn-046","type":"paraphrase","prompt":"look over this codebase and tell me where the structure could be better, I would like to see it as a visual report and then talk through the one I pick","gold":[["improve-codebase-architecture"]],"also_ok":["codebase-design","claude-mem-pathfinder"],"note":"arch report"}
+{"id":"syn-047","type":"paraphrase","prompt":"how should I shape this module so the surface is small and it is easy to test","gold":[["codebase-design"]],"also_ok":["improve-codebase-architecture"],"note":"module design"}
+{"id":"syn-048","type":"paraphrase","prompt":"I want my fine-tuned model to answer requests from a real endpoint on Amazon, you figure out the best way, I do not care how","gold":[["hf-cloud-sagemaker-deployment-planner"]],"also_ok":["hf-cloud-serving-image-selection","hf-cloud-sagemaker-production-defaults"],"note":"sagemaker plan"}
+{"id":"syn-049","type":"paraphrase","prompt":"which open model is the smartest for coding that still fits on a 24 gig graphics card","gold":[["huggingface-best"]],"also_ok":["huggingface-local-models"],"note":"best model"}
+{"id":"syn-050","type":"paraphrase","prompt":"can you summarize this arxiv paper for me, 2410.05258, and tell me what is actually new","gold":[["huggingface-papers"]],"also_ok":["agent-reach"],"note":"paper"}
+{"id":"syn-051","type":"paraphrase","prompt":"my DPO run blows up with a weird error about the preference pairs and the chosen and rejected columns","gold":[["hf-trl-training"]],"also_ok":["huggingface-llm-trainer"],"note":"trl debug"}
+{"id":"syn-052","type":"paraphrase","prompt":"build me a landing page for my coffee roasting startup that does not look like every other AI generated site","gold":[["design-taste-frontend","hallmark","frontend-design","impeccable"]],"also_ok":["ui-ux-pro-max"],"note":"frontend taste"}
+{"id":"syn-053","type":"paraphrase","prompt":"where in this app would a little bit of motion actually help? I do not want you to change anything yet","gold":[["find-animation-opportunities"]],"also_ok":["impeccable","emil-design-eng"],"note":"animation ideas"}
+{"id":"syn-054","type":"paraphrase","prompt":"does my iphone app follow what Apple wants from app screens? here are the swiftui files","gold":[["apple-design"]],"also_ok":["impeccable"],"note":"apple HIG"}
+{"id":"syn-055","type":"paraphrase","prompt":"go through my frontend code and list accessibility problems by file and line number","gold":[["web-design-guidelines"]],"also_ok":["impeccable","ui-ux-pro-max","apple-design"],"note":"a11y review"}
+{"id":"syn-056","type":"paraphrase","prompt":"I have a pile of random half-thoughts about burnout in my notes. Dump them out for me, do not organize anything yet.","gold":[["writing-fragments"]],"also_ok":[],"note":"fragments"}
+{"id":"syn-057","type":"paraphrase","prompt":"there are some steps in this cloudflare dashboard that only I can click through, so make something that walks me through them one at a time","gold":[["wizard"]],"also_ok":[],"note":"wizard"}
+{"id":"syn-058","type":"paraphrase","prompt":"I cannot decide on the pricing and I need my cofounder to weigh in, can you make a list of questions for her to answer","gold":[["to-questionnaire"]],"also_ok":[],"note":"questionnaire"}
+{"id":"syn-059","type":"paraphrase","prompt":"take this plan and break it into tickets, and show which ones block which","gold":[["to-tickets"]],"also_ok":["wayfinder"],"note":"tickets"}
+{"id":"syn-060","type":"paraphrase","prompt":"just throw together something quick so I can see if this state machine even feels right","gold":[["prototype"]],"also_ok":[],"note":"prototype"}
+{"id":"syn-061","type":"paraphrase","prompt":"let's look back at how this whole session went, what worked and what did not","gold":[["retro"]],"also_ok":[],"note":"retro"}
+{"id":"syn-062","type":"paraphrase","prompt":"write the description for my pull request","gold":[["pr"]],"also_ok":[],"note":"PR body"}
+{"id":"syn-063","type":"paraphrase","prompt":"what was that thing I saw on my screen during the call yesterday, the one with the pricing numbers?","gold":[["claude-mem-screenpipe"]],"also_ok":["claude-mem-mem-search"],"note":"screenpipe"}
+{"id":"syn-064","type":"paraphrase","prompt":"show this html page right next to our chat in my terminal so I can look at it","gold":[["terminal-browser"]],"also_ok":[],"note":"terminal browser"}
+{"id":"syn-065","type":"paraphrase","prompt":"strip this blog page down to just the article text as clean markdown","gold":[["defuddle"]],"also_ok":["lightpanda-webfetch"],"note":"defuddle"}
+{"id":"syn-066","type":"paraphrase","prompt":"grab the transcript of this youtube video for me","gold":[["agent-reach"]],"also_ok":[],"note":"youtube subs"}
+{"id":"syn-067","type":"paraphrase","prompt":"I need a glitchy old CRT scanline effect over my clip, is there a ready made one?","gold":[["hyperframes-registry"]],"also_ok":["hyperframes"],"note":"registry"}
+{"id":"syn-068","type":"paraphrase","prompt":"I need some background music and a voiceover track for my video, and make the footage look less flat","gold":[["media-use"]],"also_ok":[],"note":"media"}
+{"id":"syn-069","type":"paraphrase","prompt":"spin up a fresh background agent that picks up this work right now, I want to move on","gold":[["claude-handoff"]],"also_ok":["handoff","claude-mem-handoff"],"note":"bg handoff"}
+{"id":"syn-070","type":"paraphrase","prompt":"write me the story of how this project evolved from the first commit until now","gold":[["claude-mem-timeline-report"]],"also_ok":["claude-mem-weekly-digests"],"note":"timeline"}
+{"id":"syn-071","type":"multi","prompt":"read this arxiv paper 2406.12345 and turn the main ideas into a powerpoint for my team","gold":[["huggingface-papers"],["pptx"]],"also_ok":[],"note":"paper + pptx"}
+{"id":"syn-072","type":"multi","prompt":"pull the tables out of this pdf report and put them in an excel sheet with a pivot","gold":[["pdf"],["xlsx"]],"also_ok":[],"note":"pdf + xlsx"}
+{"id":"syn-073","type":"multi","prompt":"block force pushes in my claude hooks, and also set up husky so lint runs before every commit","gold":[["git-guardrails-claude-code"],["setup-pre-commit"]],"also_ok":[],"note":"guardrails + precommit"}
+{"id":"syn-074","type":"multi","prompt":"plan out the caching feature in phases, and then actually run the plan with subagents","gold":[["claude-mem-do","implement","claude-mem-build"],["claude-mem-make-plan","claude-mem-build"]],"also_ok":[],"note":"plan + do Label review 2026-11-22: claude-mem-build covers the plan step and the run step, so it is correct for the two slots."}
+{"id":"syn-075","type":"multi","prompt":"this test keeps failing and nobody knows why. Find the cause, and then write a failing regression test first before fixing it","gold":[["diagnosing-bugs"],["tdd"]],"also_ok":[],"note":"debug + tdd"}
+{"id":"syn-077","type":"multi","prompt":"push my checkpoint up to the hub, and wire up trackio so I can watch the next training run","gold":[["hf-cli"],["huggingface-trackio"]],"also_ok":[],"note":"hf cli + trackio"}
+{"id":"syn-078","type":"multi","prompt":"build a gradio demo for my image model and host it on hugging face so people can try it","gold":[["huggingface-gradio"],["huggingface-spaces","huggingface-lora-space-builder"]],"also_ok":[],"note":"gradio + spaces"}
+{"id":"syn-079","type":"multi","prompt":"I have json data for my reading list. Make notes out of it using a template, and then give me a table view of them in obsidian","gold":[["knap"],["obsidian-bases"]],"also_ok":[],"note":"knap + bases"}
+{"id":"syn-081","type":"multi","prompt":"tell me what my agents cost last month and dump the line items into a spreadsheet","gold":[["claude-mem-agent-cost-report"],["xlsx"]],"also_ok":[],"note":"cost + sheet"}
+{"id":"syn-082","type":"multi","prompt":"make a thirty second launch video for my app, and find some music and sound effects for it","gold":[["hyperframes"],["media-use"]],"also_ok":[],"note":"video + media"}
+{"id":"syn-083","type":"multi","prompt":"do a security audit of the daemon, and then break the findings into tickets I can hand out","gold":[["security-audit"],["to-tickets"]],"also_ok":[],"note":"audit + tickets"}
+{"id":"syn-084","type":"multi","prompt":"interview me hard about this idea until it is solid, and then write it up as a spec in the tracker","gold":[["to-spec"],["grill-me","grilling"]],"also_ok":["grill-with-docs"],"note":"grill + spec"}
+{"id":"syn-085","type":"multi","prompt":"build the pricing page so it looks properly designed and not generic, and then polish the little interactions so the buttons feel good","gold":[["design-taste-frontend","hallmark","frontend-design","impeccable"],["emil-design-eng","impeccable"]],"also_ok":["ui-ux-pro-max"],"note":"design + interaction polish"}
+{"id":"syn-086","type":"none","prompt":"Why does the borrow checker complain when I push to a vec while I am still holding a reference to the first element?","gold":[],"also_ok":[],"note":"no skill needed"}
+{"id":"syn-087","type":"none","prompt":"in Go when should I use a buffered channel and when an unbuffered one","gold":[],"also_ok":[],"note":"no skill needed"}
+{"id":"syn-088","type":"none","prompt":"write a sql query that gets the top three customers by total order amount for each month","gold":[],"also_ok":[],"note":"no skill needed"}
+{"id":"syn-089","type":"none","prompt":"yeah go ahead and do that","gold":[],"also_ok":[],"note":"no skill needed"}
+{"id":"syn-090","type":"none","prompt":"what do you need from me?","gold":[],"also_ok":[],"note":"no skill needed"}
+{"id":"syn-091","type":"none","prompt":"what is the difference between a mutex and a semaphore","gold":[],"also_ok":[],"note":"no skill needed"}
+{"id":"syn-092","type":"none","prompt":"how do I undo my last commit but keep the changes in my working tree","gold":[],"also_ok":[],"note":"no skill needed"}
+{"id":"syn-093","type":"none","prompt":"find all the files bigger than a hundred megs in my home folder","gold":[],"also_ok":[],"note":"no skill needed"}
+{"id":"syn-094","type":"none","prompt":"ok sounds good, thanks","gold":[],"also_ok":[],"note":"no skill needed"}
+{"id":"syn-095","type":"none","prompt":"what port does postgres listen on by default","gold":[],"also_ok":[],"note":"no skill needed"}
+{"id":"syn-096","type":"none","prompt":"git rebase or merge for a long-lived feature branch, which one would you pick and why? I keep going back and forth and my teammates have strong opinions, so give me the actual tradeoffs please","gold":[],"also_ok":[],"note":"no skill needed"}
+{"id":"syn-097","type":"none","prompt":"how do I kill whatever is hogging port 8080","gold":[],"also_ok":[],"note":"no skill needed"}
+{"id":"syn-098","type":"none","prompt":"what does the -r flag do in cp","gold":[],"also_ok":[],"note":"no skill needed"}
+{"id":"syn-099","type":"none","prompt":"what is the worst case time complexity of quicksort and when does it happen","gold":[],"also_ok":[],"note":"no skill needed"}
+{"id":"syn-100","type":"none","prompt":"rename that function to parse_config everywhere in this file","gold":[],"also_ok":[],"note":"no skill needed"}
+{"id":"syn-101","type":"none","prompt":"wait, what was the last command you ran?","gold":[],"also_ok":[],"note":"no skill needed"}
+{"id":"syn-102","type":"none","prompt":"turn this python for loop into a list comprehension","gold":[],"also_ok":[],"note":"no skill needed"}
+{"id":"syn-103","type":"none","prompt":"how do I list my git stashes and then drop only the oldest one","gold":[],"also_ok":[],"note":"no skill needed"}
+{"id":"syn-104","type":"none","prompt":"what is the capital of Australia, I always forget","gold":[],"also_ok":[],"note":"no skill needed"}
+{"id":"syn-105","type":"none","prompt":"why does my C program segfault when I free the same pointer twice, and is there any way to make that fail loudly instead of corrupting memory somewhere else later?","gold":[],"also_ok":[],"note":"no skill needed"}
+{"id":"syn-106","type":"none","prompt":"how do I see disk usage per folder from the terminal","gold":[],"also_ok":[],"note":"no skill needed"}
+{"id":"syn-107","type":"none","prompt":"yes, the second option","gold":[],"also_ok":[],"note":"no skill needed"}
+{"id":"syn-108","type":"none","prompt":"in TypeScript what is actually the difference between type and interface","gold":[],"also_ok":[],"note":"no skill needed"}
+{"id":"syn-109","type":"none","prompt":"write a bash one liner that counts the lines in all the .go files under this folder","gold":[],"also_ok":[],"note":"no skill needed"}
+{"id":"syn-110","type":"none","prompt":"how do I change the message of a commit that is three commits back","gold":[],"also_ok":[],"note":"no skill needed"}
+{"id":"syn-111","type":"none","prompt":"can you add error handling to this function, it just panics right now if the file is missing","gold":[],"also_ok":[],"note":"no skill needed"}
+{"id":"syn-112","type":"none","prompt":"what is the time complexity of looking up a key in a Go map","gold":[],"also_ok":[],"note":"no skill needed"}
+{"id":"syn-113","type":"none","prompt":"no not that one, the other file","gold":[],"also_ok":[],"note":"no skill needed"}
+{"id":"syn-114","type":"none","prompt":"what does the CAP theorem say, short version please","gold":[],"also_ok":[],"note":"no skill needed"}
+{"id":"syn-115","type":"none","prompt":"how do I squash my last four commits into one","gold":[],"also_ok":[],"note":"no skill needed"}
+{"id":"syn-116","type":"none","prompt":"write me a regex that matches an IPv4 address","gold":[],"also_ok":[],"note":"no skill needed"}
+{"id":"syn-117","type":"none","prompt":"for a write heavy workload, is a b-tree or an lsm tree a better index structure? I am thinking about a time series thing that gets millions of small inserts a second and only occasional reads.","gold":[],"also_ok":[],"note":"no skill needed"}
+{"id":"syn-118","type":"none","prompt":"run the tests again please","gold":[],"also_ok":[],"note":"no skill needed"}
+{"id":"syn-119","type":"none","prompt":"what does pacman -Syu actually do","gold":[],"also_ok":[],"note":"no skill needed"}
+{"id":"syn-120","type":"none","prompt":"explain how leader election works in raft, I keep mixing up terms and heartbeats and I have an interview coming up where they will probably ask about it","gold":[],"also_ok":[],"note":"no skill needed"}
+{"id":"syn-121","type":"nearmiss","prompt":"what is the difference between a pdf and a docx in terms of how the file is stored inside?","gold":[],"also_ok":[],"note":"concept question, no file work"}
+{"id":"syn-122","type":"nearmiss","prompt":"does hugging face charge anything for hosting public models?","gold":[],"also_ok":[],"note":"factual question"}
+{"id":"syn-123","type":"nearmiss","prompt":"who came up with the ten principles of good design by that German industrial designer?","gold":[],"also_ok":[],"note":"factual history"}
+{"id":"syn-124","type":"nearmiss","prompt":"what does it mean when people say a pull request has gone stale?","gold":[],"also_ok":[],"note":"concept"}
+{"id":"syn-125","type":"nearmiss","prompt":"is obsidian better than notion for taking notes in general? just your opinion, I am not switching today","gold":[],"also_ok":[],"note":"opinion"}
+{"id":"syn-126","type":"nearmiss","prompt":"who invented powerpoint and when?","gold":[],"also_ok":[],"note":"trivia"}
+{"id":"syn-127","type":"nearmiss","prompt":"how do spreadsheets figure out which cells to recalculate when one value changes? I am curious about the dependency graph part","gold":[],"also_ok":[],"note":"concept"}
+{"id":"syn-128","type":"nearmiss","prompt":"I read that tailwind makes html really messy. Do you agree in general?","gold":[],"also_ok":[],"note":"opinion"}
+{"id":"syn-129","type":"nearmiss","prompt":"what is the difference between fine-tuning a model and just prompting it better?","gold":[],"also_ok":[],"note":"concept"}
+{"id":"syn-130","type":"nearmiss","prompt":"conceptually, why are managed model endpoints so much more expensive than just running a lambda function?","gold":[],"also_ok":[],"note":"concept"}
+{"id":"syn-131","type":"nearmiss","prompt":"is playwright faster than selenium?","gold":[],"also_ok":[],"note":"general question"}
+{"id":"syn-132","type":"nearmiss","prompt":"are figma and sketch still the main things designers use these days?","gold":[],"also_ok":[],"note":"general question"}
+{"id":"syn-133","type":"nearmiss","prompt":"roughly what does a security audit cost for a small startup?","gold":[],"also_ok":[],"note":"general question"}
+{"id":"syn-134","type":"nearmiss","prompt":"what does the word handoff mean in a cellular network?","gold":[],"also_ok":[],"note":"different domain"}
+{"id":"syn-135","type":"nearmiss","prompt":"does chrome really use more memory than firefox?","gold":[],"also_ok":[],"note":"general question"}
+{"id":"syn-136","type":"nearmiss","prompt":"how are youtube subtitles stored under the hood, srt or vtt or something else?","gold":[],"also_ok":[],"note":"concept"}
+{"id":"syn-137","type":"nearmiss","prompt":"honest opinion: is test driven development actually worth it for tiny throwaway scripts?","gold":[],"also_ok":[],"note":"opinion"}
+{"id":"syn-138","type":"nearmiss","prompt":"who made hugging face and when did it start?","gold":[],"also_ok":[],"note":"trivia"}
+{"id":"syn-139","type":"nearmiss","prompt":"how many slides should a ten minute talk have, roughly?","gold":[],"also_ok":[],"note":"general advice"}
+{"id":"syn-140","type":"nearmiss","prompt":"I am looking for a good name for a plugin that remembers things between chats, any ideas?","gold":[],"also_ok":[],"note":"naming chat"}

@@ -1,0 +1,835 @@
+{
+  "agent-reach": {
+    "examples": [
+      "Can you read this Reddit thread and tell me what the top comments say?",
+      "Grab the subtitles from this YouTube video so I can read the transcript.",
+      "Fetch this Bilibili post and its comments, my web search keeps missing the body.",
+      "My search tool keeps returning nothing for this tweet, can you get what it actually says?",
+      "I want to know what people in this Xiaohongshu discussion are saying about the product.",
+      "Someone sent me a LinkedIn job listing link, what does the posting actually require?",
+      "Read this Instagram post for me.",
+      "Check this V2EX thread for me."
+    ],
+    "terms": [
+      "reddit",
+      "youtube",
+      "subtitles",
+      "transcript",
+      "bilibili",
+      "twitter",
+      "comments",
+      "agent reach"
+    ]
+  },
+  "security-audit": {
+    "examples": [
+      "Review this API server code for security holes and tell me which ones matter.",
+      "Do a security review of my CLI tool before I publish it.",
+      "Check my daemon for vulnerabilities that let a local user escalate privileges.",
+      "I'm worried someone could read other users' data through my endpoints, can you check?",
+      "Before my library goes out to the world, can you look for anything dangerous in it?",
+      "Could an attacker get into my service through the login flow? Look at the code.",
+      "Pen test my web service, please.",
+      "Any security holes in this code?"
+    ],
+    "terms": [
+      "security",
+      "vulnerability",
+      "pen test",
+      "api",
+      "authorization",
+      "daemon",
+      "cve",
+      "audit"
+    ]
+  },
+  "computer-use": {
+    "examples": [
+      "Open Notes on my Mac and add a shopping list titled groceries.",
+      "Take a look at my screen and tell me what error is showing.",
+      "Click through System Settings and turn on the night shift toggle for me.",
+      "I can't figure out where that setting is in my desktop app, can you find it?",
+      "Something on my computer needs a click I keep missing, could you handle that window?",
+      "Can you go into my Finder and sort out the downloads folder for me?",
+      "See what's on my screen now.",
+      "Use my desktop app for me."
+    ],
+    "terms": [
+      "desktop control",
+      "screenshot",
+      "mac",
+      "finder",
+      "system settings",
+      "clicks",
+      "screen"
+    ]
+  },
+  "google-workspace": {
+    "examples": [
+      "Update the budget Google Sheet with this month's numbers in column C.",
+      "Add a new heading and a table to my Google Doc about the launch plan.",
+      "Change the title slide in my Google Slides deck to match the new branding.",
+      "My team's shared doc has a typo and the formatting got messed up, can you fix it in place?",
+      "I need the sales tracker spreadsheet in Drive to show totals at the bottom.",
+      "Put the revised intro paragraph into the proposal file my manager shared with me.",
+      "Fix the formatting in my Google Doc.",
+      "Add a new tab to the sheet."
+    ],
+    "terms": [
+      "google docs",
+      "google sheets",
+      "google slides",
+      "drive",
+      "spreadsheet",
+      "cell range",
+      "presentation",
+      "google file"
+    ]
+  },
+  "pptx": {
+    "examples": [
+      "Edit my existing PowerPoint file and swap out the logo on slide four.",
+      "Read this PowerPoint file and pull out all the speaker notes into text.",
+      "Reorder the slides in this PowerPoint and delete the outdated appendix.",
+      "My boss sent me a deck template and I need to fill in my own numbers.",
+      "Someone emailed me a slideshow file and I want the text from it in a summary.",
+      "Can you merge two presentation files I have into one for Friday?",
+      "Convert this slide deck to text.",
+      "Fix the layout in this PowerPoint file."
+    ],
+    "terms": [
+      "pptx",
+      "powerpoint",
+      "potx",
+      "speaker notes",
+      "slide layout",
+      "template",
+      "slides",
+      "pptxgenjs"
+    ]
+  },
+  "claude-mem-build": {
+    "examples": [
+      "Build this feature end to end: plan it, implement it, then watch the PR.",
+      "Automate this whole coding task from plan through to babysitting the PR.",
+      "Can you handle this bug fix start to finish without me typing each step?",
+      "I want to step away and have the coding job finished when I'm back.",
+      "Take this rough idea and turn it into finished code while I go do something else.",
+      "Run the entire implementation flow for the login refactor for me.",
+      "Automate this coding task fully.",
+      "Build this feature for me."
+    ],
+    "terms": [
+      "claude-mem",
+      "make-plan",
+      "babysit",
+      "autonomous coding",
+      "subagent",
+      "implementation",
+      "claude code"
+    ]
+  },
+  "claude-mem-request-progress": {
+    "examples": [
+      "Group my recent conversations into overall requests and refresh progress.",
+      "Show me the progress of each request I've been working on in My Work.",
+      "Link my open requests to the owner goals they serve and write the build story.",
+      "How have I been working with agents lately, what preferences have I picked up?",
+      "I keep restarting the same task in new chats, can you join them into one request?",
+      "How much have I actually shipped this month, and how fast am I going?",
+      "Group requests by overall goal.",
+      "Refresh the build story and velocity."
+    ],
+    "terms": [
+      "claude-mem",
+      "request progress",
+      "overall request",
+      "build story",
+      "shipping velocity",
+      "my work",
+      "owner goals"
+    ]
+  },
+  "claude-mem-pathfinder": {
+    "examples": [
+      "Map this codebase into feature flowcharts and find the duplicated systems.",
+      "Find the ideal path and propose one unified architecture for these modules.",
+      "Audit the architecture of this repo before I start the big refactor.",
+      "We have three different auth flows doing nearly the same thing, how do we merge them?",
+      "Our codebase has grown messy with copies of the same logic, help me see where.",
+      "I need a diagram of how each feature in this app flows before I touch it.",
+      "Map this codebase into flowcharts.",
+      "Find duplicated systems across this repo."
+    ],
+    "terms": [
+      "architecture",
+      "flowchart",
+      "mermaid",
+      "duplication",
+      "refactor",
+      "codebase map",
+      "unified architecture"
+    ]
+  },
+  "claude-mem-design-is": {
+    "examples": [
+      "Audit this UI against Dieter Rams' ten principles of good design.",
+      "Critique this design and tell me whether to refine it or redesign.",
+      "Check this screen with the Rams principles and give me a plan.",
+      "Does this app screen look good or am I just attached to it?",
+      "My landing page feels cluttered, what should I change about the visuals?",
+      "Give me an honest review of this interface before my team sees it.",
+      "Is this UI any good?",
+      "Critique my design, be honest."
+    ],
+    "terms": [
+      "design audit",
+      "dieter rams",
+      "ux",
+      "ui critique",
+      "good design",
+      "refine",
+      "redesign"
+    ]
+  },
+  "claude-mem-weekly-digests": {
+    "examples": [
+      "Write a week-by-week story digest of my project's history.",
+      "Make serial weekly chapters from the claude-mem timeline for this repo.",
+      "I want a narrative for each ISO week of work on this project.",
+      "Turn everything we did on this project over the months into a chapter per week.",
+      "Can you tell the story of how this project developed, one chunk per week?",
+      "I'd like a readable history of the project split up by calendar week.",
+      "Make weekly digests of the project.",
+      "Serial chapters of the project history."
+    ],
+    "terms": [
+      "weekly digest",
+      "iso week",
+      "timeline",
+      "claude-mem",
+      "narrative chapters",
+      "project history"
+    ]
+  },
+  "claude-mem-backup-setup": {
+    "examples": [
+      "Set up automatic backups of my claude-mem database.",
+      "Check the status of my memory backups and when the last one ran.",
+      "Restore my memory database from the snapshot I made last week.",
+      "I'm afraid I'll lose all my saved memories if my laptop dies, what can I do?",
+      "Make sure my notes from Claude sessions are safe somewhere on this machine.",
+      "Something went wrong with my memory files and I want to roll back to yesterday.",
+      "Back up my memories now.",
+      "Restore my memory database please."
+    ],
+    "terms": [
+      "backup",
+      "snapshot",
+      "sqlite",
+      "claude-mem",
+      "restore",
+      "vacuum into",
+      "auto backups"
+    ]
+  },
+  "claude-mem-cloud-sync": {
+    "examples": [
+      "Set up cloud sync for my claude-mem memories with cmem.ai Pro.",
+      "Check my cmem sync status and whether it's still connected.",
+      "Back up my memory database to my cmem.ai account.",
+      "I want my Claude memories available on my other machine too, how do I do that?",
+      "Can my saved notes from sessions be kept safe in the cloud as well?",
+      "Is my memory history actually syncing anywhere right now?",
+      "Sync my memories to the cloud.",
+      "Check my cloud sync status."
+    ],
+    "terms": [
+      "cloud sync",
+      "cmem.ai",
+      "claude-mem",
+      "syncHub",
+      "memory database",
+      "backup",
+      "sync token"
+    ]
+  },
+  "claude-mem-screenpipe": {
+    "examples": [
+      "Search my Screenpipe history for what I saw in the meeting yesterday.",
+      "Find something from my screen last hour about the invoice in Slack.",
+      "Use Screenpipe to recall the code snippet I had open this morning.",
+      "What was that website I was reading on my laptop around three this afternoon?",
+      "I can't remember what the call said about the deadline, can you check my screen history?",
+      "Dig up whatever appeared on my desktop during the standup earlier today.",
+      "Recall my screen from earlier.",
+      "Search my screen history, last hour."
+    ],
+    "terms": [
+      "screenpipe",
+      "screen history",
+      "ocr",
+      "audio transcript",
+      "claude-mem",
+      "meeting",
+      "recall"
+    ]
+  },
+  "huggingface-papers": {
+    "examples": [
+      "Summarize this arXiv paper and explain the main method for me.",
+      "Show me the authors, linked models and GitHub repo for this Hugging Face paper page.",
+      "Explain this AI research paper I found, in plain language.",
+      "I keep seeing this paper everyone's talking about, what's it actually claiming?",
+      "Which code and checkpoints go with this machine learning study?",
+      "Help me understand the results section of this deep learning article I'm reading.",
+      "Summarize this arXiv paper for me.",
+      "Who are the authors of this paper?"
+    ],
+    "terms": [
+      "hugging face papers",
+      "arxiv",
+      "paper page",
+      "daily papers",
+      "authors",
+      "github repo",
+      "research paper"
+    ]
+  },
+  "huggingface-gradio": {
+    "examples": [
+      "Build a Gradio chat app that answers questions with my local model.",
+      "Write a Python Gradio interface with a textbox, a slider and an image output.",
+      "Add a button and an event listener to my Gradio demo that clears the output.",
+      "I want to show my image classifier to coworkers in a simple web page I can share.",
+      "Make a quick interactive demo of my model that people can click through in the browser.",
+      "Can you turn my Python script into a little UI with inputs and results?",
+      "Make a Gradio chatbot, simple version.",
+      "Build a Python web demo UI."
+    ],
+    "terms": [
+      "gradio",
+      "python ui",
+      "textbox",
+      "chatbot",
+      "event listener",
+      "blocks",
+      "components"
+    ]
+  },
+  "hf-cloud-aws-context-discovery": {
+    "examples": [
+      "Check which AWS profile, region and account I'm using before we deploy.",
+      "What is my current AWS caller identity and default region?",
+      "Show my active AWS profile and confirm my credentials still work.",
+      "I'm about to create resources in the cloud, first make sure I'm pointed at the right account.",
+      "Before we touch anything, figure out where my cloud setup is pointing.",
+      "Which account would this script hit if I ran it right now?",
+      "What AWS region am I on?",
+      "Check my AWS identity and account now."
+    ],
+    "terms": [
+      "aws",
+      "sts get-caller-identity",
+      "aws profile",
+      "region",
+      "account id",
+      "sso",
+      "aws config"
+    ]
+  },
+  "huggingface-llm-trainer": {
+    "examples": [
+      "Fine-tune Llama on my dataset using TRL on Hugging Face Jobs with a GPU.",
+      "Run a DPO training job on a cloud GPU and push the model to the Hub.",
+      "Convert my fine-tuned model to GGUF so I can run it locally.",
+      "I don't have a graphics card at home, can I still train a chatbot model somewhere?",
+      "I have a pile of preference data and want my model to better match what people prefer.",
+      "How do I teach a small language model to follow my company's instructions better?",
+      "Fine-tune a model on the cloud.",
+      "Train a model with GRPO."
+    ],
+    "terms": [
+      "trl",
+      "sft",
+      "dpo",
+      "grpo",
+      "hugging face jobs",
+      "gguf",
+      "fine-tune",
+      "unsloth"
+    ]
+  },
+  "huggingface-best": {
+    "examples": [
+      "What's the best open model for coding that fits in 16GB of memory on my MacBook?",
+      "Compare the top models for speech recognition by benchmark score.",
+      "Recommend a model for OCR on documents, I want the highest accuracy.",
+      "I want to run an AI helper on my laptop for writing, what's the strongest one that fits?",
+      "Which model is currently state of the art for math reasoning?",
+      "There are so many language models out there, which one should I pick for my chatbot?",
+      "Best embedding model for RAG?",
+      "Top coding model right now?"
+    ],
+    "terms": [
+      "benchmark",
+      "leaderboard",
+      "model comparison",
+      "vram",
+      "memory budget",
+      "hugging face",
+      "mteb"
+    ]
+  },
+  "hf-cloud-serving-image-selection": {
+    "examples": [
+      "Which serving container should I use to deploy this Llama model on SageMaker?",
+      "Pick the right image URI for my embedding model endpoint on AWS.",
+      "Should I use TEI or vLLM to serve this reranker on SageMaker?",
+      "My SageMaker endpoint keeps failing its health check, is my container the problem?",
+      "I want to host my fine-tuned model on AWS, what runtime fits it best?",
+      "Which pre-built Docker image works for serving a sentence-transformers model in the cloud?",
+      "Which SageMaker container for vLLM?",
+      "Which TEI image version should I use?"
+    ],
+    "terms": [
+      "sagemaker",
+      "vllm",
+      "tei",
+      "container image uri",
+      "huggingface dlc",
+      "inference endpoint",
+      "health check"
+    ]
+  },
+  "tokeneconomizer-toolprune": {
+    "examples": [
+      "Show me what TokenEconomizer's deny list is blocking in this repo.",
+      "Apply the tool pruning proposal TokenEconomizer made for codex.",
+      "Restore the codex config.toml capabilities that TokenEconomizer removed.",
+      "Codex keeps lacking a tool I need after the last session, can you check what got turned off?",
+      "Why did my Codex setup stop offering certain actions in this project?",
+      "Undo whatever pruning was applied to my Codex config for this repository.",
+      "Show the toolprune status here.",
+      "Apply the pending tool prune now."
+    ],
+    "terms": [
+      "tokeneconomizer",
+      "toolprune",
+      "codex",
+      "config.toml",
+      "deny list",
+      "capabilities",
+      "repository"
+    ]
+  },
+  "tokeneconomizer-microskills": {
+    "examples": [
+      "What facts has TokenEconomizer learned about this repository?",
+      "Show me the micro-facts TokenEconomizer injects at session start here.",
+      "What did TokenEconomizer pick up about my codebase lately?",
+      "Is TokenEconomizer still learning things about this project or has it settled?",
+      "I want to see what context my coding agent gets automatically when a new session opens here.",
+      "Tell me which facts about this repo are still forming in TokenEconomizer.",
+      "What has TokenEconomizer learned here?",
+      "Show the repo facts it injects."
+    ],
+    "terms": [
+      "tokeneconomizer",
+      "microskills",
+      "repository facts",
+      "session injection",
+      "learned facts",
+      "codex"
+    ]
+  },
+  "banner-design": {
+    "examples": [
+      "Design a 1500x500 Twitter header banner with bold typography.",
+      "Make me a LinkedIn cover banner and an Instagram post banner for my launch.",
+      "Create a website hero banner in a minimalist style with a headline and CTA.",
+      "I need a promo image for my Facebook event that looks sharp and eye-catching.",
+      "Our store is running a sale and I want an ad graphic for the display network.",
+      "Can you mock up a few different looks for a YouTube channel header?",
+      "Make a YouTube channel banner.",
+      "Design a neon-style ad banner."
+    ],
+    "terms": [
+      "banner",
+      "social media cover",
+      "facebook",
+      "youtube banner",
+      "ad banner",
+      "hero",
+      "minimalist",
+      "glassmorphism"
+    ]
+  },
+  "cli-anything-openwhiteboard": {
+    "examples": [
+      "List my OpenWhiteboard drawings and show the newest first.",
+      "Rename my OpenWhiteboard drawing called Q3 planning to Roadmap.",
+      "Create a new OpenWhiteboard drawing for our sprint retro.",
+      "I need the whiteboard I drew yesterday in our team tool, can you look it up?",
+      "Clear out the old sketch on my board that nobody needs anymore.",
+      "Change the shapes on the diagram I made in the whiteboard app.",
+      "List my whiteboards and drawings.",
+      "Delete the old whiteboard drawing."
+    ],
+    "terms": [
+      "openwhiteboard",
+      "drawing",
+      "scene data",
+      "whiteboard",
+      "revision",
+      "shapes",
+      "canvas"
+    ]
+  },
+  "design-taste-frontend": {
+    "examples": [
+      "Design a landing page for my app that doesn't look like a template.",
+      "Redesign my portfolio site so it looks award-level and not AI-generated.",
+      "Build a product page with a strong idea, not the usual gradient hero.",
+      "My marketing site looks like every other startup site, can you make it feel more special?",
+      "Polish my dashboard screens so they look premium instead of generic.",
+      "Make this one-pager look like someone designed it on purpose.",
+      "Make this page less generic.",
+      "Fix the look of my landing."
+    ],
+    "terms": [
+      "landing page",
+      "portfolio",
+      "hero section",
+      "tailwind",
+      "css",
+      "design direction",
+      "typography",
+      "palette"
+    ]
+  },
+  "emil-design-eng": {
+    "examples": [
+      "Review my button animation and tell me whether it should animate at all.",
+      "What easing and duration should my modal open animation use?",
+      "Make my UI feel polished, focusing on the small details and spring animations.",
+      "My app works fine but it feels sluggish and cheap, what invisible details am I missing?",
+      "How do I make this menu transition feel smooth instead of janky?",
+      "Why does my interface feel off even though everything functions?",
+      "What easing for drawer animations?",
+      "Spring or tween for this button?"
+    ],
+    "terms": [
+      "animation",
+      "easing",
+      "spring",
+      "css transition",
+      "interaction design",
+      "ui polish",
+      "framer motion"
+    ]
+  },
+  "git-guardrails-claude-code": {
+    "examples": [
+      "Set up hooks that block git push and reset --hard in Claude Code.",
+      "Add a safety hook so Claude can't run git clean or branch -D.",
+      "Block dangerous git commands for this project using a PreToolUse hook.",
+      "I keep worrying the agent will force-push over my branch, how do I stop that?",
+      "Make sure my coding assistant can't wipe out my uncommitted work accidentally.",
+      "Put a guard in place so destructive repo commands never run without me.",
+      "Block git push in Claude.",
+      "Stop Claude from force pushing."
+    ],
+    "terms": [
+      "git hooks",
+      "pretooluse",
+      "claude code settings",
+      "git push",
+      "reset hard",
+      "block",
+      "guardrails"
+    ]
+  },
+  "hallmark": {
+    "examples": [
+      "Design a new landing page for my startup that looks made, not generated.",
+      "Build a website for my bakery with a distinct look, not a template.",
+      "Make a new one-page site for my app with one clear idea per screen.",
+      "I want my new product page to look like a real designer made it.",
+      "Everything I generate looks like the same generic AI template, can you break that pattern?",
+      "Create a fresh-looking pricing page for my side project, nothing cookie-cutter.",
+      "Design a new site, not generic.",
+      "Build a distinct landing page."
+    ],
+    "terms": [
+      "hallmark",
+      "landing page",
+      "website design",
+      "frontend",
+      "html css",
+      "typography",
+      "palette",
+      "direction"
+    ]
+  },
+  "hyperframes-registry": {
+    "examples": [
+      "Add a film grain overlay from the HyperFrames catalog to my video.",
+      "Find a glitch transition block for my HyperFrames composition.",
+      "Install a ready-made animated chart component into my HyperFrames project.",
+      "I want my title card to flicker like an old CRT, is there a ready-made version?",
+      "My video needs a camera move over a map, is there something prebuilt I can drop in?",
+      "Find me an animated caption style for the clip, so I don't have to write it.",
+      "Find a CRT scanline effect.",
+      "Add a kinetic title block."
+    ],
+    "terms": [
+      "hyperframes",
+      "catalog",
+      "scanlines",
+      "glitch",
+      "film grain",
+      "chart",
+      "transition",
+      "captions"
+    ]
+  },
+  "improve-codebase-architecture": {
+    "examples": [
+      "Scan this codebase for shallow modules I could deepen and show me a report.",
+      "Find refactoring opportunities to make my modules easier to test.",
+      "Look at my architecture and suggest where interfaces are too shallow.",
+      "My code is hard to test because everything depends on everything else, where do I start?",
+      "I want my AI assistant to navigate this repo more easily, what should I restructure?",
+      "Which parts of this project would give me the most benefit if I cleaned them up?",
+      "Find architecture friction in this repo.",
+      "Where should this codebase be refactored?"
+    ],
+    "terms": [
+      "architecture",
+      "deepening",
+      "refactor",
+      "seams",
+      "adapter",
+      "module interface",
+      "testability",
+      "codebase"
+    ]
+  },
+  "lightpanda-cdp-server": {
+    "examples": [
+      "Connect my Playwright script to the local Lightpanda browser over CDP.",
+      "Start Lightpanda on a CDP port so my Puppeteer tests can use it.",
+      "Reuse the running Lightpanda service for my browser automation.",
+      "I want my scraper to use a lighter headless browser instead of full Chromium.",
+      "My test runner keeps launching a bundled browser, can it reuse the one already running?",
+      "Set up a headless browser for automation on this machine that doesn't eat much memory.",
+      "What is the Lightpanda CDP endpoint?",
+      "Connect to Lightpanda over CDP."
+    ],
+    "terms": [
+      "lightpanda",
+      "cdp",
+      "playwright",
+      "puppeteer",
+      "headless browser",
+      "chrome devtools protocol",
+      "9222"
+    ]
+  },
+  "loop-me": {
+    "examples": [
+      "Grill me on the specs for the workflows I want to automate in my life.",
+      "Help me spec out a recurring weekly routine I can hand off to an agent.",
+      "Interview me about my morning routine so we can define a workflow for it.",
+      "There are chores I do every week that I'd love to offload, which ones are worth it?",
+      "I keep repeating the same activities and want them written down as something repeatable.",
+      "Figure out which parts of my week are predictable enough to delegate.",
+      "Spec out my recurring weekly loops.",
+      "Grill me on my workflows please."
+    ],
+    "terms": [
+      "workflow",
+      "loop",
+      "grilling",
+      "delegation",
+      "recurring routine",
+      "trigger",
+      "spec",
+      "automation"
+    ]
+  },
+  "obsidian-cli": {
+    "examples": [
+      "Create a new note in my Obsidian vault called Meeting Notes with today's date.",
+      "Search my Obsidian vault for everything I wrote about budgeting.",
+      "Read the daily note from my Obsidian vault and list my open tasks.",
+      "Where did I write down that recipe in my notes app? Look through the vault.",
+      "Move all my unfinished to-dos from the notes folder into one task list.",
+      "I want my plugin's CSS changes reloaded in Obsidian without restarting it.",
+      "Search my vault for recipes.",
+      "Reload the Obsidian plugin I'm building."
+    ],
+    "terms": [
+      "obsidian",
+      "vault",
+      "notes",
+      "markdown",
+      "plugin development",
+      "daily note",
+      "properties",
+      "obsidian cli"
+    ]
+  },
+  "remotion-to-hyperframes": {
+    "examples": [
+      "Port this Remotion project to HyperFrames and check each frame against the original.",
+      "Convert my Lottie animation into a HyperFrames composition.",
+      "Migrate this Three.js scene into HyperFrames and keep it editable.",
+      "I made a motion graphic in After Effects and want to reuse it in my new video tool.",
+      "My video was rendered from Manim, can I bring the clip into my project?",
+      "I have some canvas animation code that I want to turn into a video layer.",
+      "Port my Remotion video to HyperFrames.",
+      "Convert this Lottie file, frame accurate."
+    ],
+    "terms": [
+      "remotion",
+      "hyperframes",
+      "lottie",
+      "motion canvas",
+      "three.js",
+      "p5.js",
+      "after effects",
+      "manim"
+    ]
+  },
+  "setup-matt-pocock-skills": {
+    "examples": [
+      "Set up this repo's issue tracker and triage labels for my engineering workflow.",
+      "Configure GLOSSARY and ADR docs for this repository before I start.",
+      "Scaffold the per-repo config for my issue tracker and domain docs.",
+      "This project has no agreed way to track bugs yet, can we set that up properly?",
+      "Our repo needs its architecture decision records and glossary organized, where do they go?",
+      "Before my agent starts triaging issues, make the repo ready for it.",
+      "Set up issue tracking here.",
+      "Configure the repo's triage labels."
+    ],
+    "terms": [
+      "issue tracker",
+      "triage labels",
+      "glossary",
+      "adr",
+      "github issues",
+      "agents.md",
+      "domain docs"
+    ]
+  },
+  "slideshow": {
+    "examples": [
+      "Build a live HyperFrames presentation with speaker notes and fragment reveals.",
+      "Turn my existing landing page into live slides I can present.",
+      "Make a presenter-mode deck with branching hotspots for my talk.",
+      "I'm giving a talk tomorrow and want the slides in a browser with my notes shown to me.",
+      "Can you turn this HTML page into something I can click through during a meeting?",
+      "I need a set of slides I can present from my laptop, not a rendered video.",
+      "Make these into live slides.",
+      "Build a deck with speaker notes."
+    ],
+    "terms": [
+      "hyperframes",
+      "slideshow",
+      "presenter mode",
+      "speaker notes",
+      "slides",
+      "fragments",
+      "hotspots",
+      "present"
+    ]
+  },
+  "to-questionnaire": {
+    "examples": [
+      "Turn my open architecture decision into a questionnaire for our infra lead.",
+      "Write a questionnaire I can send to the vendor so they can answer my open questions.",
+      "Make a document my colleague can fill in about our launch load expectations.",
+      "I can't decide the database question alone, who on my team could answer it and how do I ask?",
+      "I need specific answers from our security team before choosing a vendor, what should I ask them?",
+      "Help me gather what the operations person knows so I can make the call.",
+      "Make a questionnaire for the vendor.",
+      "Send questions to my lead."
+    ],
+    "terms": [
+      "questionnaire",
+      "async questions",
+      "decision",
+      "stakeholder",
+      "markdown form",
+      "survey",
+      "interview questions"
+    ]
+  },
+  "ui-styling": {
+    "examples": [
+      "Build a dark mode settings page with shadcn/ui components and Tailwind.",
+      "Set up Tailwind CSS and shadcn/ui in my Next.js app with a custom theme.",
+      "Make an accessible dialog and data table using Radix-based components.",
+      "My buttons and forms look inconsistent across the app, how do I unify the styling?",
+      "I want a theme with brand colors that works in light and dark mode.",
+      "Can you make the responsive layout of this dashboard work on phones too?",
+      "Set up Tailwind dark mode.",
+      "Add a shadcn dialog component."
+    ],
+    "terms": [
+      "shadcn",
+      "tailwind",
+      "radix ui",
+      "dark mode",
+      "theme",
+      "components",
+      "css utilities",
+      "canvas"
+    ]
+  },
+  "web-design-guidelines": {
+    "examples": [
+      "Review this React component against web interface guidelines and list fixes with line numbers.",
+      "Audit my login page for accessibility problems and give file:line findings.",
+      "Check my HTML and CSS files against Vercel's UI best practices.",
+      "Is my site easy to use for people with screen readers? Look at the code.",
+      "My checkout form feels clunky, can you point out the UX problems in the source?",
+      "Before launch, go through my frontend files and flag anything that breaks good UI practice.",
+      "Review my UI code for issues.",
+      "Accessibility audit on this file."
+    ],
+    "terms": [
+      "web interface guidelines",
+      "accessibility",
+      "ux review",
+      "a11y",
+      "html",
+      "frontend review",
+      "vercel guidelines"
+    ]
+  },
+  "writing-fragments": {
+    "examples": [
+      "Let's brainstorm ideas for my article and save every fragment to a markdown file.",
+      "Interview me about what I want to write and capture the raw ideas as they come.",
+      "Start a notes file of loose writing fragments for my essay.",
+      "I have a bunch of half-formed thoughts for a book, help me collect them before I organize.",
+      "I want to explore what I might write about this topic without committing to an outline yet.",
+      "Pull my scattered ideas out of me so I have raw material for a piece later.",
+      "Capture my loose writing ideas now.",
+      "Brainstorm an essay with me."
+    ],
+    "terms": [
+      "writing",
+      "fragments",
+      "explore",
+      "markdown",
+      "essay",
+      "working title",
+      "brainstorm",
+      "draft"
+    ]
+  }
+}

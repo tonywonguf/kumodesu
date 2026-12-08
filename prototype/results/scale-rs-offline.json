@@ -1,0 +1,216 @@
+[
+  {
+    "size": 162,
+    "arm": "R1",
+    "prompts": 318,
+    "via": [
+      "daemon"
+    ],
+    "hook_p50": 14.4,
+    "hook_p95": 36.4,
+    "build_s": 5.4,
+    "db_mb": 8.3,
+    "daemon_rss_mb": 160.1,
+    "daemon_peak_mb": 166.7,
+    "sure": {
+      "recall": 83.7,
+      "precision_strict": 89.4,
+      "precision_own": 89.4,
+      "added_share": 0.0,
+      "false_hint_rate": 8.5,
+      "hints_per_prompt": 0.56
+    },
+    "any": {
+      "recall": 96.6,
+      "precision_strict": 54.7,
+      "precision_own": 54.7,
+      "added_share": 0.0,
+      "false_hint_rate": 44.8,
+      "hints_per_prompt": 1.21
+    }
+  },
+  {
+    "size": 162,
+    "arm": "R2",
+    "prompts": 318,
+    "via": [
+      "in-process"
+    ],
+    "hook_p50": 11.2,
+    "hook_p95": 13.6,
+    "build_s": 5.4,
+    "db_mb": 8.3,
+    "daemon_rss_mb": null,
+    "daemon_peak_mb": null,
+    "sure": {
+      "recall": 85.4,
+      "precision_strict": 77.1,
+      "precision_own": 77.1,
+      "added_share": 0.0,
+      "false_hint_rate": 21.8,
+      "hints_per_prompt": 0.71
+    }
+  },
+  {
+    "size": 500,
+    "arm": "R1",
+    "prompts": 318,
+    "via": [
+      "daemon"
+    ],
+    "hook_p50": 15.7,
+    "hook_p95": 40.4,
+    "build_s": 9.0,
+    "db_mb": 12.0,
+    "daemon_rss_mb": 161.0,
+    "daemon_peak_mb": 167.7,
+    "sure": {
+      "recall": 83.7,
+      "precision_strict": 82.1,
+      "precision_own": 83.3,
+      "added_share": 1.5,
+      "false_hint_rate": 12.7,
+      "hints_per_prompt": 0.61
+    },
+    "any": {
+      "recall": 96.6,
+      "precision_strict": 47.0,
+      "precision_own": 51.3,
+      "added_share": 8.5,
+      "false_hint_rate": 55.2,
+      "hints_per_prompt": 1.45
+    }
+  },
+  {
+    "size": 500,
+    "arm": "R2",
+    "prompts": 318,
+    "via": [
+      "in-process"
+    ],
+    "hook_p50": 13.0,
+    "hook_p95": 14.3,
+    "build_s": 9.0,
+    "db_mb": 12.0,
+    "daemon_rss_mb": null,
+    "daemon_peak_mb": null,
+    "sure": {
+      "recall": 88.2,
+      "precision_strict": 65.6,
+      "precision_own": 69.0,
+      "added_share": 5.0,
+      "false_hint_rate": 35.2,
+      "hints_per_prompt": 0.89
+    }
+  },
+  {
+    "size": 1200,
+    "arm": "R1",
+    "prompts": 318,
+    "via": [
+      "daemon"
+    ],
+    "hook_p50": 16.4,
+    "hook_p95": 44.3,
+    "build_s": 13.7,
+    "db_mb": 16.7,
+    "daemon_rss_mb": 157.0,
+    "daemon_peak_mb": 173.5,
+    "sure": {
+      "recall": 82.6,
+      "precision_strict": 78.0,
+      "precision_own": 82.5,
+      "added_share": 5.4,
+      "false_hint_rate": 15.2,
+      "hints_per_prompt": 0.64
+    },
+    "any": {
+      "recall": 97.2,
+      "precision_strict": 41.0,
+      "precision_own": 50.7,
+      "added_share": 19.2,
+      "false_hint_rate": 57.0,
+      "hints_per_prompt": 1.64
+    }
+  },
+  {
+    "size": 1200,
+    "arm": "R2",
+    "prompts": 318,
+    "via": [
+      "in-process"
+    ],
+    "hook_p50": 16.1,
+    "hook_p95": 17.7,
+    "build_s": 13.7,
+    "db_mb": 16.7,
+    "daemon_rss_mb": null,
+    "daemon_peak_mb": null,
+    "sure": {
+      "recall": 88.2,
+      "precision_strict": 59.6,
+      "precision_own": 69.3,
+      "added_share": 14.0,
+      "false_hint_rate": 37.6,
+      "hints_per_prompt": 0.97
+    }
+  },
+  {
+    "size": 3000,
+    "arm": "R1",
+    "prompts": 318,
+    "via": [
+      "daemon"
+    ],
+    "hook_p50": 19.4,
+    "hook_p95": 47.9,
+    "build_s": 26.5,
+    "db_mb": 28.9,
+    "daemon_rss_mb": 167.9,
+    "daemon_peak_mb": 173.1,
+    "sure": {
+      "recall": 82.0,
+      "precision_strict": 71.7,
+      "precision_own": 80.9,
+      "added_share": 11.4,
+      "false_hint_rate": 18.2,
+      "hints_per_prompt": 0.69,
+      "added_fit_rate": 72.0,
+      "precision_judged": 79.9
+    },
+    "any": {
+      "recall": 93.3,
+      "precision_strict": 33.9,
+      "precision_own": 54.3,
+      "added_share": 37.6,
+      "false_hint_rate": 64.2,
+      "hints_per_prompt": 1.88,
+      "added_fit_rate": 51.2,
+      "precision_judged": 53.2
+    }
+  },
+  {
+    "size": 3000,
+    "arm": "R2",
+    "prompts": 318,
+    "via": [
+      "in-process"
+    ],
+    "hook_p50": 23.6,
+    "hook_p95": 26.0,
+    "build_s": 26.5,
+    "db_mb": 28.9,
+    "daemon_rss_mb": null,
+    "daemon_peak_mb": null,
+    "sure": {
+      "recall": 86.5,
+      "precision_strict": 49.6,
+      "precision_own": 70.9,
+      "added_share": 30.1,
+      "false_hint_rate": 52.1,
+      "hints_per_prompt": 1.13,
+      "added_fit_rate": 35.0,
+      "precision_judged": 60.1
+    }
+  }
+]

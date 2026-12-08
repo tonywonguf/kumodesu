@@ -1,0 +1,81 @@
+{
+ "ms_p50": 1.8,
+ "hussi9-high": {
+  "s208": {
+   "recall": 44.7,
+   "precision": 79.4,
+   "false_hint": 13.8,
+   "hints": 0.33
+  },
+  "hold": {
+   "recall": 43.8,
+   "precision": 82.4,
+   "false_hint": 10.7,
+   "hints": 0.31
+  },
+  "real": {
+   "recall": 22.2,
+   "precision": 50.0,
+   "false_hint": 6.5,
+   "hints": 0.1
+  },
+  "dict": {
+   "recall": 35.8,
+   "precision": 95.2,
+   "false_hint": 7.7,
+   "hints": 0.3
+  }
+ },
+ "hussi9-highlow": {
+  "s208": {
+   "recall": 73.7,
+   "precision": 45.5,
+   "false_hint": 92.7,
+   "hints": 0.96
+  },
+  "hold": {
+   "recall": 76.6,
+   "precision": 47.2,
+   "false_hint": 96.4,
+   "hints": 0.98
+  },
+  "real": {
+   "recall": 44.4,
+   "precision": 12.8,
+   "false_hint": 96.8,
+   "hints": 0.97
+  },
+  "dict": {
+   "recall": 66.0,
+   "precision": 55.1,
+   "false_hint": 92.3,
+   "hints": 0.97
+  }
+ },
+ "hussi9-top3": {
+  "s208": {
+   "recall": 93.9,
+   "precision": 23.3,
+   "false_hint": 98.2,
+   "hints": 2.93
+  },
+  "hold": {
+   "recall": 96.9,
+   "precision": 26.7,
+   "false_hint": 98.2,
+   "hints": 2.93
+  },
+  "real": {
+   "recall": 55.6,
+   "precision": 7.8,
+   "false_hint": 96.8,
+   "hints": 2.9
+  },
+  "dict": {
+   "recall": 88.7,
+   "precision": 29.2,
+   "false_hint": 100.0,
+   "hints": 2.99
+  }
+ }
+}

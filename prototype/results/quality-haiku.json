@@ -1,0 +1,72 @@
+{
+  "model": "haiku",
+  "tag": "",
+  "arms": {
+    "AN": {
+      "cases": 27,
+      "score": 17.28395061728395,
+      "right_skill": 0.0,
+      "score_with_skill": null,
+      "score_without_skill": 17.28395061728395,
+      "total_in": 99451.03703703704
+    },
+    "A0": {
+      "cases": 27,
+      "score": 48.148148148148145,
+      "right_skill": 66.66666666666667,
+      "score_with_skill": 68.51851851851852,
+      "score_without_skill": 7.4074074074074066,
+      "total_in": 155262.85185185185,
+      "vs_AN": {
+        "cases": 27,
+        "diff": 30.864197530864196,
+        "lo": 13.580246913580247,
+        "hi": 48.148148148148145,
+        "higher": 11,
+        "lower": 1
+      }
+    },
+    "A2": {
+      "cases": 27,
+      "score": 56.79012345679012,
+      "right_skill": 88.88888888888889,
+      "score_with_skill": 61.11111111111111,
+      "score_without_skill": 22.222222222222218,
+      "total_in": 99763.92592592593,
+      "vs_AN": {
+        "cases": 27,
+        "diff": 39.50617283950617,
+        "lo": 23.456790123456788,
+        "hi": 55.55555555555556,
+        "higher": 17,
+        "lower": 1
+      }
+    },
+    "B3": {
+      "cases": 27,
+      "score": 64.19753086419753,
+      "right_skill": 96.29629629629629,
+      "score_with_skill": 66.66666666666666,
+      "score_without_skill": 0.0,
+      "total_in": 98599.44444444444,
+      "vs_AN": {
+        "cases": 27,
+        "diff": 46.913580246913575,
+        "lo": 33.33333333333333,
+        "hi": 60.49382716049382,
+        "higher": 20,
+        "lower": 0
+      }
+    }
+  },
+  "skill_effect": {
+    "answers_with_skill": 68,
+    "score_with_skill": 65.19607843137254,
+    "answers_without_skill": 40,
+    "score_without_skill": 15.0,
+    "cases_with_both": 27,
+    "diff": 49.79423868312757,
+    "lo": 36.831275720164605,
+    "hi": 62.75720164609053
+  }
+}

@@ -1,0 +1,20 @@
+okay so i have this quarterly review coming up on thursday and i need a slide deck for it, maybe ten slides, with the revenue numbers from the spreadsheet i exported last week, a chart for each region, and one slide at the end with the three things we want to do next quarter. keep the style simple, dark background, and make sure the numbers on the slides match the spreadsheet exactly
+turn this meeting transcript into a word document with headings and a table
+the bar at the top of my screen is broken again after the update. the clock is fine but the workspace numbers are gone and the battery module shows nothing. can you look at the sway config and the bar config, find what changed, fix it, and take a screenshot so that you can see that it works. do not restart my session and do not move my windows
+the waybar clock shows the wrong time zone, fix the bar config
+i want to put this repository on github as a public repo next week. before that, go through the whole tree and the full git history and look for secrets, tokens, my private email address, internal host names and anything else that should not be public. also look at the daemon code for injection problems and unsafe file handling, and write me a short report with the findings sorted by severity
+rewrite the README in simplified technical english for non-native readers
+please take the notes from yesterday's call, they are in the downloads folder as a text file, and turn them into a proper word document with a title, a short summary at the top, headings for each topic, a table with the action items, the owner and the due date, and page numbers in the footer. then also save a pdf copy next to it
+find a good embedding model on hugging face that runs on a laptop gpu
+can you research which small embedding models are the best right now for search over short technical text, compare maybe five of them on quality, speed on a cpu, memory use and license, look at the benchmarks and the papers and not only at the model cards, and then give me a recommendation with sources for each claim. i care most about speed on a laptop
+convert this contract from docx to pdf and fill in the form fields on page two
+the documentation for the installer is hard to read. rewrite the whole readme in plain english, short sentences, active voice, no jargon without a definition, and make the steps a numbered procedure. then check it against the simplified technical english rules and tell me which rules it still breaks. do not change the commands or the file paths in the text
+review the design of this settings screen against the apple guidelines
+there are three agents on the same task now and i think two of them are doing the same work. look at the task thread, find out who the lead is, what role each agent has, and what each one said last. then tell them in the thread who does which part, and make sure that nobody runs the final done command except the lead
+search reddit and youtube for reviews of this keyboard
+i recorded a short demo of the app on my phone and i want a landing page for it. one page, a hero section with the video, three feature blocks, a pricing table and a footer. it should look distinctive and not like every other template, with good typography and a real color system, and it must work on a phone screen and in dark mode
+fill the fields of this pdf form and merge it with the scanned pages
+fine tune a small language model on my support tickets with lora
+clean this csv file and make a spreadsheet with a pivot table and a chart
+fix the typo in line 12 of main.rs
+rename the variable count to total in this function and run the tests

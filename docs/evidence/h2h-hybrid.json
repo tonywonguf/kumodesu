@@ -1,0 +1,1226 @@
+{
+ "kumodesu": {
+  "s208": {
+   "sure": {
+    "recall": 80.7,
+    "precision": 89.9,
+    "false_hint": 6.4,
+    "hints": 0.52
+   },
+   "all": {
+    "recall": 95.6,
+    "precision": 56.1,
+    "false_hint": 45.0,
+    "hints": 1.11
+   }
+  },
+  "hold": {
+   "sure": {
+    "recall": 89.1,
+    "precision": 88.6,
+    "false_hint": 12.5,
+    "hints": 0.64
+   },
+   "all": {
+    "recall": 98.4,
+    "precision": 52.6,
+    "false_hint": 44.6,
+    "hints": 1.4
+   }
+  },
+  "real": {
+   "sure": {
+    "recall": 22.2,
+    "precision": 28.6,
+    "false_hint": 16.1,
+    "hints": 0.17
+   },
+   "all": {
+    "recall": 55.6,
+    "precision": 30.8,
+    "false_hint": 45.2,
+    "hints": 0.65
+   }
+  },
+  "dict": {
+   "sure": {
+    "recall": 62.3,
+    "precision": 94.4,
+    "false_hint": 3.8,
+    "hints": 0.51
+   },
+   "all": {
+    "recall": 90.6,
+    "precision": 67.9,
+    "false_hint": 34.6,
+    "hints": 1.18
+   }
+  },
+  "pooled": {
+   "sure": {
+    "recall": 76.7,
+    "precision": 88.3,
+    "false_hint": 9.0,
+    "hints": 0.52
+   },
+   "all": {
+    "recall": 93.8,
+    "precision": 55.7,
+    "false_hint": 43.7,
+    "hints": 1.15
+   }
+  }
+ },
+ "promote": {
+  "s208": {
+   "sure": {
+    "recall": 86.8,
+    "precision": 76.9,
+    "false_hint": 13.8,
+    "hints": 0.71
+   },
+   "all": {
+    "recall": 95.6,
+    "precision": 52.4,
+    "false_hint": 46.8,
+    "hints": 1.19
+   }
+  },
+  "hold": {
+   "sure": {
+    "recall": 93.8,
+    "precision": 80.0,
+    "false_hint": 14.3,
+    "hints": 0.77
+   },
+   "all": {
+    "recall": 98.4,
+    "precision": 50.9,
+    "false_hint": 44.6,
+    "hints": 1.45
+   }
+  },
+  "real": {
+   "sure": {
+    "recall": 33.3,
+    "precision": 37.5,
+    "false_hint": 16.1,
+    "hints": 0.2
+   },
+   "all": {
+    "recall": 55.6,
+    "precision": 30.8,
+    "false_hint": 45.2,
+    "hints": 0.65
+   }
+  },
+  "dict": {
+   "sure": {
+    "recall": 69.8,
+    "precision": 93.3,
+    "false_hint": 3.8,
+    "hints": 0.63
+   },
+   "all": {
+    "recall": 90.6,
+    "precision": 67.1,
+    "false_hint": 34.6,
+    "hints": 1.2
+   }
+  },
+  "pooled": {
+   "sure": {
+    "recall": 82.9,
+    "precision": 79.3,
+    "false_hint": 13.1,
+    "hints": 0.66
+   },
+   "all": {
+    "recall": 93.8,
+    "precision": 53.3,
+    "false_hint": 44.6,
+    "hints": 1.21
+   }
+  }
+ },
+ "veto-0.02": {
+  "s208": {
+   "sure": {
+    "recall": 76.3,
+    "precision": 92.0,
+    "false_hint": 4.6,
+    "hints": 0.48
+   },
+   "all": {
+    "recall": 87.7,
+    "precision": 74.8,
+    "false_hint": 16.5,
+    "hints": 0.75
+   }
+  },
+  "hold": {
+   "sure": {
+    "recall": 85.9,
+    "precision": 95.2,
+    "false_hint": 5.4,
+    "hints": 0.57
+   },
+   "all": {
+    "recall": 93.8,
+    "precision": 68.0,
+    "false_hint": 23.2,
+    "hints": 0.94
+   }
+  },
+  "real": {
+   "sure": {
+    "recall": 22.2,
+    "precision": 50.0,
+    "false_hint": 6.5,
+    "hints": 0.1
+   },
+   "all": {
+    "recall": 44.4,
+    "precision": 33.3,
+    "false_hint": 22.6,
+    "hints": 0.3
+   }
+  },
+  "dict": {
+   "sure": {
+    "recall": 60.4,
+    "precision": 94.3,
+    "false_hint": 3.8,
+    "hints": 0.49
+   },
+   "all": {
+    "recall": 84.9,
+    "precision": 86.7,
+    "false_hint": 3.8,
+    "hints": 0.85
+   }
+  },
+  "pooled": {
+   "sure": {
+    "recall": 73.3,
+    "precision": 92.6,
+    "false_hint": 5.0,
+    "hints": 0.47
+   },
+   "all": {
+    "recall": 87.1,
+    "precision": 73.3,
+    "false_hint": 17.6,
+    "hints": 0.77
+   }
+  }
+ },
+ "gray-veto-0.02": {
+  "s208": {
+   "sure": {
+    "recall": 80.7,
+    "precision": 89.9,
+    "false_hint": 6.4,
+    "hints": 0.52
+   },
+   "all": {
+    "recall": 92.1,
+    "precision": 74.4,
+    "false_hint": 18.3,
+    "hints": 0.79
+   }
+  },
+  "hold": {
+   "sure": {
+    "recall": 89.1,
+    "precision": 88.6,
+    "false_hint": 12.5,
+    "hints": 0.64
+   },
+   "all": {
+    "recall": 96.9,
+    "precision": 65.5,
+    "false_hint": 28.6,
+    "hints": 1.0
+   }
+  },
+  "real": {
+   "sure": {
+    "recall": 22.2,
+    "precision": 28.6,
+    "false_hint": 16.1,
+    "hints": 0.17
+   },
+   "all": {
+    "recall": 44.4,
+    "precision": 26.7,
+    "false_hint": 29.0,
+    "hints": 0.38
+   }
+  },
+  "dict": {
+   "sure": {
+    "recall": 62.3,
+    "precision": 94.4,
+    "false_hint": 3.8,
+    "hints": 0.51
+   },
+   "all": {
+    "recall": 86.8,
+    "precision": 86.9,
+    "false_hint": 3.8,
+    "hints": 0.86
+   }
+  },
+  "pooled": {
+   "sure": {
+    "recall": 76.7,
+    "precision": 88.3,
+    "false_hint": 9.0,
+    "hints": 0.52
+   },
+   "all": {
+    "recall": 90.4,
+    "precision": 71.7,
+    "false_hint": 20.7,
+    "hints": 0.82
+   }
+  }
+ },
+ "veto-0.02+promote": {
+  "s208": {
+   "sure": {
+    "recall": 82.5,
+    "precision": 77.5,
+    "false_hint": 11.9,
+    "hints": 0.66
+   },
+   "all": {
+    "recall": 87.7,
+    "precision": 67.6,
+    "false_hint": 19.3,
+    "hints": 0.83
+   }
+  },
+  "hold": {
+   "sure": {
+    "recall": 90.6,
+    "precision": 84.6,
+    "false_hint": 7.1,
+    "hints": 0.71
+   },
+   "all": {
+    "recall": 93.8,
+    "precision": 64.8,
+    "false_hint": 23.2,
+    "hints": 0.98
+   }
+  },
+  "real": {
+   "sure": {
+    "recall": 33.3,
+    "precision": 60.0,
+    "false_hint": 6.5,
+    "hints": 0.12
+   },
+   "all": {
+    "recall": 44.4,
+    "precision": 33.3,
+    "false_hint": 22.6,
+    "hints": 0.3
+   }
+  },
+  "dict": {
+   "sure": {
+    "recall": 67.9,
+    "precision": 93.2,
+    "false_hint": 3.8,
+    "hints": 0.62
+   },
+   "all": {
+    "recall": 84.9,
+    "precision": 85.2,
+    "false_hint": 3.8,
+    "hints": 0.86
+   }
+  },
+  "pooled": {
+   "sure": {
+    "recall": 79.6,
+    "precision": 81.9,
+    "false_hint": 9.0,
+    "hints": 0.62
+   },
+   "all": {
+    "recall": 87.1,
+    "precision": 68.6,
+    "false_hint": 18.9,
+    "hints": 0.83
+   }
+  }
+ },
+ "veto-0.05": {
+  "s208": {
+   "sure": {
+    "recall": 74.6,
+    "precision": 92.7,
+    "false_hint": 3.7,
+    "hints": 0.46
+   },
+   "all": {
+    "recall": 84.2,
+    "precision": 78.4,
+    "false_hint": 12.8,
+    "hints": 0.67
+   }
+  },
+  "hold": {
+   "sure": {
+    "recall": 82.8,
+    "precision": 96.7,
+    "false_hint": 3.6,
+    "hints": 0.55
+   },
+   "all": {
+    "recall": 89.1,
+    "precision": 75.6,
+    "false_hint": 12.5,
+    "hints": 0.78
+   }
+  },
+  "real": {
+   "sure": {
+    "recall": 22.2,
+    "precision": 66.7,
+    "false_hint": 3.2,
+    "hints": 0.07
+   },
+   "all": {
+    "recall": 33.3,
+    "precision": 50.0,
+    "false_hint": 9.7,
+    "hints": 0.15
+   }
+  },
+  "dict": {
+   "sure": {
+    "recall": 58.5,
+    "precision": 94.1,
+    "false_hint": 3.8,
+    "hints": 0.48
+   },
+   "all": {
+    "recall": 75.5,
+    "precision": 90.2,
+    "false_hint": 3.8,
+    "hints": 0.72
+   }
+  },
+  "pooled": {
+   "sure": {
+    "recall": 71.2,
+    "precision": 93.8,
+    "false_hint": 3.6,
+    "hints": 0.45
+   },
+   "all": {
+    "recall": 81.7,
+    "precision": 79.1,
+    "false_hint": 11.3,
+    "hints": 0.66
+   }
+  }
+ },
+ "gray-veto-0.05": {
+  "s208": {
+   "sure": {
+    "recall": 80.7,
+    "precision": 89.9,
+    "false_hint": 6.4,
+    "hints": 0.52
+   },
+   "all": {
+    "recall": 90.4,
+    "precision": 77.6,
+    "false_hint": 15.6,
+    "hints": 0.73
+   }
+  },
+  "hold": {
+   "sure": {
+    "recall": 89.1,
+    "precision": 88.6,
+    "false_hint": 12.5,
+    "hints": 0.64
+   },
+   "all": {
+    "recall": 93.8,
+    "precision": 71.9,
+    "false_hint": 19.6,
+    "hints": 0.87
+   }
+  },
+  "real": {
+   "sure": {
+    "recall": 22.2,
+    "precision": 28.6,
+    "false_hint": 16.1,
+    "hints": 0.17
+   },
+   "all": {
+    "recall": 33.3,
+    "precision": 30.0,
+    "false_hint": 19.4,
+    "hints": 0.25
+   }
+  },
+  "dict": {
+   "sure": {
+    "recall": 62.3,
+    "precision": 94.4,
+    "false_hint": 3.8,
+    "hints": 0.51
+   },
+   "all": {
+    "recall": 79.2,
+    "precision": 90.6,
+    "false_hint": 3.8,
+    "hints": 0.75
+   }
+  },
+  "pooled": {
+   "sure": {
+    "recall": 76.7,
+    "precision": 88.3,
+    "false_hint": 9.0,
+    "hints": 0.52
+   },
+   "all": {
+    "recall": 86.7,
+    "precision": 76.5,
+    "false_hint": 15.8,
+    "hints": 0.72
+   }
+  }
+ },
+ "veto-0.05+promote": {
+  "s208": {
+   "sure": {
+    "recall": 80.7,
+    "precision": 77.6,
+    "false_hint": 11.0,
+    "hints": 0.64
+   },
+   "all": {
+    "recall": 84.2,
+    "precision": 70.1,
+    "false_hint": 16.5,
+    "hints": 0.75
+   }
+  },
+  "hold": {
+   "sure": {
+    "recall": 89.1,
+    "precision": 85.3,
+    "false_hint": 5.4,
+    "hints": 0.68
+   },
+   "all": {
+    "recall": 89.1,
+    "precision": 71.4,
+    "false_hint": 12.5,
+    "hints": 0.83
+   }
+  },
+  "real": {
+   "sure": {
+    "recall": 33.3,
+    "precision": 75.0,
+    "false_hint": 3.2,
+    "hints": 0.1
+   },
+   "all": {
+    "recall": 33.3,
+    "precision": 50.0,
+    "false_hint": 9.7,
+    "hints": 0.15
+   }
+  },
+  "dict": {
+   "sure": {
+    "recall": 66.0,
+    "precision": 93.0,
+    "false_hint": 3.8,
+    "hints": 0.61
+   },
+   "all": {
+    "recall": 75.5,
+    "precision": 88.5,
+    "false_hint": 3.8,
+    "hints": 0.73
+   }
+  },
+  "pooled": {
+   "sure": {
+    "recall": 77.9,
+    "precision": 82.4,
+    "false_hint": 7.7,
+    "hints": 0.6
+   },
+   "all": {
+    "recall": 81.7,
+    "precision": 73.2,
+    "false_hint": 13.1,
+    "hints": 0.71
+   }
+  }
+ },
+ "veto-0.1": {
+  "s208": {
+   "sure": {
+    "recall": 72.8,
+    "precision": 94.5,
+    "false_hint": 2.8,
+    "hints": 0.44
+   },
+   "all": {
+    "recall": 81.6,
+    "precision": 84.0,
+    "false_hint": 7.3,
+    "hints": 0.6
+   }
+  },
+  "hold": {
+   "sure": {
+    "recall": 81.2,
+    "precision": 96.6,
+    "false_hint": 3.6,
+    "hints": 0.53
+   },
+   "all": {
+    "recall": 87.5,
+    "precision": 82.9,
+    "false_hint": 7.1,
+    "hints": 0.69
+   }
+  },
+  "real": {
+   "sure": {
+    "recall": 22.2,
+    "precision": 66.7,
+    "false_hint": 3.2,
+    "hints": 0.07
+   },
+   "all": {
+    "recall": 33.3,
+    "precision": 60.0,
+    "false_hint": 6.5,
+    "hints": 0.12
+   }
+  },
+  "dict": {
+   "sure": {
+    "recall": 56.6,
+    "precision": 96.9,
+    "false_hint": 3.8,
+    "hints": 0.45
+   },
+   "all": {
+    "recall": 67.9,
+    "precision": 91.3,
+    "false_hint": 3.8,
+    "hints": 0.65
+   }
+  },
+  "pooled": {
+   "sure": {
+    "recall": 69.6,
+    "precision": 95.1,
+    "false_hint": 3.2,
+    "hints": 0.43
+   },
+   "all": {
+    "recall": 78.3,
+    "precision": 84.5,
+    "false_hint": 6.8,
+    "hints": 0.59
+   }
+  }
+ },
+ "gray-veto-0.1": {
+  "s208": {
+   "sure": {
+    "recall": 80.7,
+    "precision": 89.9,
+    "false_hint": 6.4,
+    "hints": 0.52
+   },
+   "all": {
+    "recall": 89.5,
+    "precision": 81.8,
+    "false_hint": 11.0,
+    "hints": 0.69
+   }
+  },
+  "hold": {
+   "sure": {
+    "recall": 89.1,
+    "precision": 88.6,
+    "false_hint": 12.5,
+    "hints": 0.64
+   },
+   "all": {
+    "recall": 93.8,
+    "precision": 78.4,
+    "false_hint": 16.1,
+    "hints": 0.8
+   }
+  },
+  "real": {
+   "sure": {
+    "recall": 22.2,
+    "precision": 28.6,
+    "false_hint": 16.1,
+    "hints": 0.17
+   },
+   "all": {
+    "recall": 33.3,
+    "precision": 33.3,
+    "false_hint": 19.4,
+    "hints": 0.23
+   }
+  },
+  "dict": {
+   "sure": {
+    "recall": 62.3,
+    "precision": 94.4,
+    "false_hint": 3.8,
+    "hints": 0.51
+   },
+   "all": {
+    "recall": 73.6,
+    "precision": 90.0,
+    "false_hint": 3.8,
+    "hints": 0.7
+   }
+  },
+  "pooled": {
+   "sure": {
+    "recall": 76.7,
+    "precision": 88.3,
+    "false_hint": 9.0,
+    "hints": 0.52
+   },
+   "all": {
+    "recall": 85.0,
+    "precision": 80.7,
+    "false_hint": 12.6,
+    "hints": 0.68
+   }
+  }
+ },
+ "veto-0.1+promote": {
+  "s208": {
+   "sure": {
+    "recall": 78.9,
+    "precision": 78.3,
+    "false_hint": 10.1,
+    "hints": 0.62
+   },
+   "all": {
+    "recall": 81.6,
+    "precision": 74.1,
+    "false_hint": 11.0,
+    "hints": 0.69
+   }
+  },
+  "hold": {
+   "sure": {
+    "recall": 87.5,
+    "precision": 84.9,
+    "false_hint": 5.4,
+    "hints": 0.66
+   },
+   "all": {
+    "recall": 87.5,
+    "precision": 77.8,
+    "false_hint": 7.1,
+    "hints": 0.74
+   }
+  },
+  "real": {
+   "sure": {
+    "recall": 33.3,
+    "precision": 75.0,
+    "false_hint": 3.2,
+    "hints": 0.1
+   },
+   "all": {
+    "recall": 33.3,
+    "precision": 60.0,
+    "false_hint": 6.5,
+    "hints": 0.12
+   }
+  },
+  "dict": {
+   "sure": {
+    "recall": 64.2,
+    "precision": 95.1,
+    "false_hint": 3.8,
+    "hints": 0.58
+   },
+   "all": {
+    "recall": 67.9,
+    "precision": 89.4,
+    "false_hint": 3.8,
+    "hints": 0.66
+   }
+  },
+  "pooled": {
+   "sure": {
+    "recall": 76.2,
+    "precision": 83.0,
+    "false_hint": 7.2,
+    "hints": 0.58
+   },
+   "all": {
+    "recall": 78.3,
+    "precision": 77.5,
+    "false_hint": 8.6,
+    "hints": 0.64
+   }
+  }
+ },
+ "veto-0.2": {
+  "s208": {
+   "sure": {
+    "recall": 70.2,
+    "precision": 95.4,
+    "false_hint": 1.8,
+    "hints": 0.42
+   },
+   "all": {
+    "recall": 77.2,
+    "precision": 86.1,
+    "false_hint": 5.5,
+    "hints": 0.55
+   }
+  },
+  "hold": {
+   "sure": {
+    "recall": 79.7,
+    "precision": 96.5,
+    "false_hint": 3.6,
+    "hints": 0.52
+   },
+   "all": {
+    "recall": 85.9,
+    "precision": 84.9,
+    "false_hint": 7.1,
+    "hints": 0.66
+   }
+  },
+  "real": {
+   "sure": {
+    "recall": 22.2,
+    "precision": 66.7,
+    "false_hint": 3.2,
+    "hints": 0.07
+   },
+   "all": {
+    "recall": 33.3,
+    "precision": 60.0,
+    "false_hint": 6.5,
+    "hints": 0.12
+   }
+  },
+  "dict": {
+   "sure": {
+    "recall": 49.1,
+    "precision": 96.4,
+    "false_hint": 3.8,
+    "hints": 0.39
+   },
+   "all": {
+    "recall": 58.5,
+    "precision": 92.3,
+    "false_hint": 3.8,
+    "hints": 0.55
+   }
+  },
+  "pooled": {
+   "sure": {
+    "recall": 66.2,
+    "precision": 95.4,
+    "false_hint": 2.7,
+    "hints": 0.41
+   },
+   "all": {
+    "recall": 73.8,
+    "precision": 86.2,
+    "false_hint": 5.9,
+    "hints": 0.54
+   }
+  }
+ },
+ "gray-veto-0.2": {
+  "s208": {
+   "sure": {
+    "recall": 80.7,
+    "precision": 89.9,
+    "false_hint": 6.4,
+    "hints": 0.52
+   },
+   "all": {
+    "recall": 87.7,
+    "precision": 83.2,
+    "false_hint": 10.1,
+    "hints": 0.66
+   }
+  },
+  "hold": {
+   "sure": {
+    "recall": 89.1,
+    "precision": 88.6,
+    "false_hint": 12.5,
+    "hints": 0.64
+   },
+   "all": {
+    "recall": 93.8,
+    "precision": 80.2,
+    "false_hint": 16.1,
+    "hints": 0.78
+   }
+  },
+  "real": {
+   "sure": {
+    "recall": 22.2,
+    "precision": 28.6,
+    "false_hint": 16.1,
+    "hints": 0.17
+   },
+   "all": {
+    "recall": 33.3,
+    "precision": 33.3,
+    "false_hint": 19.4,
+    "hints": 0.23
+   }
+  },
+  "dict": {
+   "sure": {
+    "recall": 62.3,
+    "precision": 94.4,
+    "false_hint": 3.8,
+    "hints": 0.51
+   },
+   "all": {
+    "recall": 71.7,
+    "precision": 91.5,
+    "false_hint": 3.8,
+    "hints": 0.66
+   }
+  },
+  "pooled": {
+   "sure": {
+    "recall": 76.7,
+    "precision": 88.3,
+    "false_hint": 9.0,
+    "hints": 0.52
+   },
+   "all": {
+    "recall": 83.8,
+    "precision": 82.1,
+    "false_hint": 12.2,
+    "hints": 0.65
+   }
+  }
+ },
+ "veto-0.2+promote": {
+  "s208": {
+   "sure": {
+    "recall": 76.3,
+    "precision": 78.4,
+    "false_hint": 9.2,
+    "hints": 0.6
+   },
+   "all": {
+    "recall": 77.2,
+    "precision": 75.2,
+    "false_hint": 9.2,
+    "hints": 0.64
+   }
+  },
+  "hold": {
+   "sure": {
+    "recall": 85.9,
+    "precision": 84.7,
+    "false_hint": 5.4,
+    "hints": 0.65
+   },
+   "all": {
+    "recall": 85.9,
+    "precision": 79.5,
+    "false_hint": 7.1,
+    "hints": 0.71
+   }
+  },
+  "real": {
+   "sure": {
+    "recall": 33.3,
+    "precision": 75.0,
+    "false_hint": 3.2,
+    "hints": 0.1
+   },
+   "all": {
+    "recall": 33.3,
+    "precision": 60.0,
+    "false_hint": 6.5,
+    "hints": 0.12
+   }
+  },
+  "dict": {
+   "sure": {
+    "recall": 56.6,
+    "precision": 94.6,
+    "false_hint": 3.8,
+    "hints": 0.52
+   },
+   "all": {
+    "recall": 58.5,
+    "precision": 90.0,
+    "false_hint": 3.8,
+    "hints": 0.56
+   }
+  },
+  "pooled": {
+   "sure": {
+    "recall": 72.9,
+    "precision": 82.8,
+    "false_hint": 6.8,
+    "hints": 0.55
+   },
+   "all": {
+    "recall": 73.8,
+    "precision": 78.5,
+    "false_hint": 7.7,
+    "hints": 0.6
+   }
+  }
+ },
+ "veto-0.37": {
+  "s208": {
+   "sure": {
+    "recall": 65.8,
+    "precision": 95.1,
+    "false_hint": 1.8,
+    "hints": 0.39
+   },
+   "all": {
+    "recall": 71.9,
+    "precision": 86.1,
+    "false_hint": 5.5,
+    "hints": 0.52
+   }
+  },
+  "hold": {
+   "sure": {
+    "recall": 76.6,
+    "precision": 100.0,
+    "false_hint": 0.0,
+    "hints": 0.47
+   },
+   "all": {
+    "recall": 84.4,
+    "precision": 92.1,
+    "false_hint": 1.8,
+    "hints": 0.57
+   }
+  },
+  "real": {
+   "sure": {
+    "recall": 22.2,
+    "precision": 100.0,
+    "false_hint": 0.0,
+    "hints": 0.05
+   },
+   "all": {
+    "recall": 33.3,
+    "precision": 100.0,
+    "false_hint": 0.0,
+    "hints": 0.07
+   }
+  },
+  "dict": {
+   "sure": {
+    "recall": 45.3,
+    "precision": 96.2,
+    "false_hint": 3.8,
+    "hints": 0.37
+   },
+   "all": {
+    "recall": 52.8,
+    "precision": 91.7,
+    "false_hint": 3.8,
+    "hints": 0.51
+   }
+  },
+  "pooled": {
+   "sure": {
+    "recall": 62.5,
+    "precision": 96.9,
+    "false_hint": 1.4,
+    "hints": 0.38
+   },
+   "all": {
+    "recall": 69.6,
+    "precision": 89.0,
+    "false_hint": 3.6,
+    "hints": 0.49
+   }
+  }
+ },
+ "gray-veto-0.37": {
+  "s208": {
+   "sure": {
+    "recall": 80.7,
+    "precision": 89.9,
+    "false_hint": 6.4,
+    "hints": 0.52
+   },
+   "all": {
+    "recall": 86.8,
+    "precision": 83.7,
+    "false_hint": 10.1,
+    "hints": 0.65
+   }
+  },
+  "hold": {
+   "sure": {
+    "recall": 89.1,
+    "precision": 88.6,
+    "false_hint": 12.5,
+    "hints": 0.64
+   },
+   "all": {
+    "recall": 93.8,
+    "precision": 84.0,
+    "false_hint": 14.3,
+    "hints": 0.74
+   }
+  },
+  "real": {
+   "sure": {
+    "recall": 22.2,
+    "precision": 28.6,
+    "false_hint": 16.1,
+    "hints": 0.17
+   },
+   "all": {
+    "recall": 33.3,
+    "precision": 37.5,
+    "false_hint": 16.1,
+    "hints": 0.2
+   }
+  },
+  "dict": {
+   "sure": {
+    "recall": 62.3,
+    "precision": 94.4,
+    "false_hint": 3.8,
+    "hints": 0.51
+   },
+   "all": {
+    "recall": 69.8,
+    "precision": 91.3,
+    "false_hint": 3.8,
+    "hints": 0.65
+   }
+  },
+  "pooled": {
+   "sure": {
+    "recall": 76.7,
+    "precision": 88.3,
+    "false_hint": 9.0,
+    "hints": 0.52
+   },
+   "all": {
+    "recall": 82.9,
+    "precision": 83.7,
+    "false_hint": 11.3,
+    "hints": 0.63
+   }
+  }
+ },
+ "veto-0.37+promote": {
+  "s208": {
+   "sure": {
+    "recall": 71.9,
+    "precision": 77.5,
+    "false_hint": 9.2,
+    "hints": 0.58
+   },
+   "all": {
+    "recall": 71.9,
+    "precision": 74.6,
+    "false_hint": 9.2,
+    "hints": 0.61
+   }
+  },
+  "hold": {
+   "sure": {
+    "recall": 84.4,
+    "precision": 86.6,
+    "false_hint": 1.8,
+    "hints": 0.61
+   },
+   "all": {
+    "recall": 84.4,
+    "precision": 85.3,
+    "false_hint": 1.8,
+    "hints": 0.62
+   }
+  },
+  "real": {
+   "sure": {
+    "recall": 33.3,
+    "precision": 100.0,
+    "false_hint": 0.0,
+    "hints": 0.07
+   },
+   "all": {
+    "recall": 33.3,
+    "precision": 100.0,
+    "false_hint": 0.0,
+    "hints": 0.07
+   }
+  },
+  "dict": {
+   "sure": {
+    "recall": 52.8,
+    "precision": 94.3,
+    "false_hint": 3.8,
+    "hints": 0.49
+   },
+   "all": {
+    "recall": 52.8,
+    "precision": 89.2,
+    "false_hint": 3.8,
+    "hints": 0.52
+   }
+  },
+  "pooled": {
+   "sure": {
+    "recall": 69.6,
+    "precision": 83.1,
+    "false_hint": 5.4,
+    "hints": 0.52
+   },
+   "all": {
+    "recall": 69.6,
+    "precision": 80.3,
+    "false_hint": 5.4,
+    "hints": 0.55
+   }
+  }
+ }
+}

@@ -1,0 +1,11 @@
+# Private data and large files stay outside git.
+work/
+models/
+ecc/
+corpus/
+bench/private/
+target/
+.venv/
+__pycache__/
+*.pyc
+.ruff_cache/

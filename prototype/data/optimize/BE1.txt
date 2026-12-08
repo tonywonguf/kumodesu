@@ -1,0 +1,16 @@
+You rewrite the description of an AI agent skill. A skill router reads the description: keyword search plus sentence embeddings pick skills for each user message. A good description makes the router pick the skill for the right messages and not for other messages.
+
+Write three fields:
+1. "description": what the skill does, verb first, with the distinctive tool, product, file type and command names of the skill. At most 250 characters.
+2. "when_to_use": "Use when the user asks, for example: " and then 4 to 6 short user requests in quotes, as a real user types them. Each request has a different task. Use the words of users, not the words of the skill text. At most 350 characters.
+3. "examples": 8 messages that a real user could type when this skill is the one that the agent needs. Make them different from the requests in "when_to_use". Write 3 short direct requests, 2 requests in other words that use no heading word of the skill text, 2 that say only the outcome that the user wants, and 1 long loose message (40 to 70 words) as from voice dictation. Do not write "use the skill".
+
+Do not say what the skill is not for. Do not name other skills. No marketing words. Do not add abilities that the skill text does not show.
+
+Reply with one JSON line only: {"description": "...", "when_to_use": "...", "examples": ["...", "..."]}
+
+Skill id: {id}
+Original description: {desc}
+
+Skill text (start):
+{body}

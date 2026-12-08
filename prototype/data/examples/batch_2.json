@@ -1,0 +1,821 @@
+{
+  "built-in-browser": {
+    "examples": [
+      "Use the browser pane in the Claude app to open my dashboard and read the page.",
+      "Can you browse this site in the in-app browser and tell me what it says?",
+      "Open a tab in the desktop app's browser pane and check the pricing page.",
+      "I'm signed into a site in the app's own browser, can you pull up my account page there?",
+      "The page needs my logged-in session, so look at it through the browser pane in the app.",
+      "Is there a way to read a web page from inside the Claude desktop window instead of Chrome?",
+      "Read this page in the in-app browser.",
+      "Open this in the browser pane, please."
+    ],
+    "terms": [
+      "browser pane",
+      "claude desktop app",
+      "in-app browser",
+      "web page",
+      "site approval",
+      "sign-in",
+      "tabs"
+    ]
+  },
+  "docs": {
+    "examples": [
+      "Write me a cover letter in an editable doc I can share and send to recruiters.",
+      "Create an editable doc with a how-to guide for setting up our dev environment.",
+      "Draft a project proposal document with sections my team can comment on.",
+      "I need something my manager can mark up for next quarter's plan, can you put it together?",
+      "Could you put our office expense policy into a clean page my coworkers can comment on?",
+      "I want a sign-up form layout that people can submit and print later.",
+      "Make a doc for my resume.",
+      "Write a contract template doc."
+    ],
+    "terms": [
+      "doc",
+      "cover letter",
+      "proposal",
+      "policy",
+      "how-to guide",
+      "template",
+      "report"
+    ]
+  },
+  "morning": {
+    "examples": [
+      "Show me my morning brief for today with my calendar and important emails.",
+      "Set up a weekday morning brief that lands every day before I start work.",
+      "Can you render my morning glance page with what needs me today?",
+      "Give me a quick 30-second view of how my day is shaped before I dive in.",
+      "I want to start the day oriented, not overwhelmed, can you pull together what matters?",
+      "Each weekday I'd like a calm summary of my schedule and the few urgent things.",
+      "Run my morning brief now.",
+      "Daily morning briefing page, please."
+    ],
+    "terms": [
+      "morning brief",
+      "daily briefing",
+      "calendar",
+      "schedule",
+      "html page",
+      "recurring task",
+      "inbox"
+    ]
+  },
+  "xlsx": {
+    "examples": [
+      "Open my budget.xlsx and add a column that sums each month's expenses.",
+      "Clean up this messy CSV with misplaced headers and junk rows into a proper spreadsheet.",
+      "Add a formula column to my Excel sheet and recalculate the totals.",
+      "I've got a big export of sales numbers and I need a neat workbook with a chart on top.",
+      "My tracking sheet has broken rows and blank cells, can you make it usable again?",
+      "Convert this tab-separated data into something I can open in Excel with formatting.",
+      "Fix formulas in my xlsx.",
+      "Make a chart from this CSV."
+    ],
+    "terms": [
+      "xlsx",
+      "csv",
+      "excel",
+      "spreadsheet",
+      "openpyxl",
+      "formulas",
+      "pandas"
+    ]
+  },
+  "karpathy-guidelines": {
+    "examples": [
+      "Review my code change and tell me if I overcomplicated it.",
+      "Keep my refactor surgical, I don't want unrelated edits touching other files.",
+      "Before you write the function, list your assumptions and ask about anything unclear.",
+      "My AI assistant keeps adding features I never asked for, how do I stop that?",
+      "The last patch got bloated with abstractions nobody needed, can you trim it down?",
+      "I want to define what success looks like before we start coding this change.",
+      "Keep this change minimal, please.",
+      "Stop overengineering my code, please."
+    ],
+    "terms": [
+      "overengineering",
+      "refactor",
+      "code review",
+      "minimal changes",
+      "llm coding",
+      "abstractions",
+      "assumptions"
+    ]
+  },
+  "claude-mem-agent-cost-report": {
+    "examples": [
+      "Generate an agent cost report for last week with token spend by project.",
+      "How much did my Claude Code sessions cost me over the past seven days?",
+      "Make a claude-mem cost report with line items and an HTML summary.",
+      "I want to know where my AI spending went this month and which tasks wasted tokens.",
+      "Can you break down what my coding agents cost me per work category?",
+      "Show me estimated dollars from my transcripts, I'm curious how expensive last week was.",
+      "Cost report for last week.",
+      "Token spend breakdown for last week, please."
+    ],
+    "terms": [
+      "cost report",
+      "token usage",
+      "openrouter",
+      "claude code transcripts",
+      "spend",
+      "pricing",
+      "html report"
+    ]
+  },
+  "claude-mem-release": {
+    "examples": [
+      "Release a new version of my plugin with a version bump and tag it.",
+      "Cut a release for the project, bump the version and do the childhood checks.",
+      "Automate the full release process for this repo end to end.",
+      "Ship the next version of this package once the tests are green.",
+      "I'm ready to publish the update, can you handle the version number and release steps?",
+      "Take care of everything needed to get this build out to users.",
+      "Release version two of the plugin now.",
+      "Bump version and release it."
+    ],
+    "terms": [
+      "release",
+      "version bump",
+      "git tag",
+      "changelog",
+      "npm publish",
+      "github release",
+      "plugin"
+    ]
+  },
+  "claude-mem-standup": {
+    "examples": [
+      "Run a standup across my git worktrees and tell me how the branches should merge.",
+      "Compare my open PRs and worktrees and make one consolidation plan.",
+      "Have my branch agents talk through their changes in a shared chat.",
+      "I've got five half-finished branches going in parallel and they're stepping on each other.",
+      "Which of my recent feature branches overlap, and how should I combine them without touching anything?",
+      "Help me get all my scattered work from the last day into a single plan.",
+      "Run a standup across my worktrees.",
+      "Consolidate my open branches into one plan."
+    ],
+    "terms": [
+      "standup",
+      "git worktree",
+      "branches",
+      "pull requests",
+      "consolidation",
+      "merge plan",
+      "worktrees"
+    ]
+  },
+  "claude-mem-smart-explore": {
+    "examples": [
+      "Use smart search to find where the authentication functions live in this repo without reading full files.",
+      "Give me an outline of this module's structure using AST parsing, not the whole file.",
+      "Find the function that handles payments using tree-sitter symbol search.",
+      "I'm new to this codebase and want a quick map of where things are defined.",
+      "Don't dump the entire file on me, just show the one function I need.",
+      "I'm trying to figure out how this project is organized before I touch anything.",
+      "Outline the symbols in this file, please.",
+      "Find all function definitions quickly, please."
+    ],
+    "terms": [
+      "tree-sitter",
+      "ast",
+      "codebase",
+      "symbol search",
+      "outline",
+      "functions",
+      "code structure"
+    ]
+  },
+  "claude-mem-do": {
+    "examples": [
+      "Execute the phased plan in docs/plan.md, using subagents for each phase.",
+      "Run the implementation plan we made, phase by phase, with verification after each step.",
+      "Carry out the phased plan using separate agents for the build and the checks.",
+      "We've got a roadmap written out, go ahead and start building it step by step.",
+      "I approved the plan, so please just work through each phase and tell me when it's done.",
+      "Make the plan real: do each stage and check the output before moving on.",
+      "Execute the phased plan now, please.",
+      "Run the plan phase by phase."
+    ],
+    "terms": [
+      "implementation plan",
+      "phases",
+      "subagents",
+      "execute plan",
+      "orchestrator",
+      "verification",
+      "checklist"
+    ]
+  },
+  "claude-mem-what-the": {
+    "examples": [
+      "Explain this technical thing to me in plain English: who, what, where, why and when.",
+      "That sounds mad technical, can you break it down for me?",
+      "Give me a plain-English breakdown of this error and what it means for me.",
+      "I have no idea what this architecture write-up is saying, help me understand it.",
+      "Can you translate this jargon-heavy paragraph into something a normal person gets?",
+      "Walk me through what this whole setup actually does, step by step, for a beginner.",
+      "Explain this in plain words.",
+      "What does this even mean?"
+    ],
+    "terms": [
+      "plain english",
+      "explain",
+      "jargon",
+      "breakdown",
+      "technical",
+      "beginner",
+      "what does this mean"
+    ]
+  },
+  "claude-mem-babysit": {
+    "examples": [
+      "Babysit my pull request until CI passes and all review comments are resolved.",
+      "Keep watching PR 42 and fix any reviewer feedback until it's ready to merge.",
+      "Monitor my open PR and keep checking the checks and comments until it's clean.",
+      "I pushed a change and I'll walk away, so keep an eye on the review and fix anything it flags.",
+      "My reviewers left a bunch of comments, can you keep at it until everything is resolved?",
+      "Stick with this merge request until the pipeline goes green and no threads remain.",
+      "Watch my PR for me.",
+      "Keep checking my PR comments."
+    ],
+    "terms": [
+      "pull request",
+      "pr",
+      "ci checks",
+      "review comments",
+      "merge",
+      "gh cli",
+      "review threads"
+    ]
+  },
+  "hf-mcp": {
+    "examples": [
+      "Find the best text-generation model on the Hugging Face hub for code.",
+      "Search Hugging Face for datasets on sentiment analysis in English.",
+      "Use the Hub's MCP tools to compare two models' benchmarks and model cards.",
+      "What's trending right now among open-source models? I want to see what people are using.",
+      "I need to find a training dataset for a classifier, can you look through the public catalog?",
+      "Which AI tools built on Spaces could generate images for me?",
+      "Search the Hugging Face hub for models.",
+      "Look up a model card on Hugging Face."
+    ],
+    "terms": [
+      "hugging face",
+      "hub",
+      "model search",
+      "mcp",
+      "model card",
+      "datasets",
+      "spaces"
+    ]
+  },
+  "huggingface-paper-publisher": {
+    "examples": [
+      "Publish my arXiv paper on Hugging Face and link it to my model repo.",
+      "Create a paper page on the Hub for my research and attach the dataset it uses.",
+      "Claim authorship of my paper on Hugging Face so it shows under my name.",
+      "I wrote a research article and want it to show up on the Hub with my model and data linked.",
+      "Can you turn my draft into a proper paper write-up that lives on Hugging Face?",
+      "My preprint is on arXiv, how do I get it listed with its code and checkpoints?",
+      "Index my arXiv paper on Hugging Face.",
+      "Link paper to my model."
+    ],
+    "terms": [
+      "arxiv",
+      "research paper",
+      "paper page",
+      "hugging face hub",
+      "authorship",
+      "citation",
+      "preprint"
+    ]
+  },
+  "hf-mem": {
+    "examples": [
+      "How much VRAM do I need to run this Hugging Face model in inference?",
+      "Estimate the memory needed to load this GGUF model from the Hub.",
+      "Will this Llama model fit on my 24GB GPU? Check the weights without downloading.",
+      "I'm thinking of renting a cloud instance, how much memory will this model take?",
+      "Before I grab this model, can I see roughly how much RAM it needs to load?",
+      "My laptop is small, would this model squeeze in if I run it locally?",
+      "How much VRAM for this?",
+      "Memory needed for this model?"
+    ],
+    "terms": [
+      "vram",
+      "gpu memory",
+      "safetensors",
+      "gguf",
+      "hugging face",
+      "memory estimate",
+      "model weights"
+    ]
+  },
+  "huggingface-community-evals": {
+    "examples": [
+      "Run an inspect-ai evaluation of this Hub model on my local GPU.",
+      "Benchmark my fine-tuned model locally with lighteval and tell me the scores.",
+      "Which backend should I use for local evals, vLLM or Transformers?",
+      "I want to see how well this open model does on a set of tests, running on my own machine.",
+      "Can you check the accuracy of this checkpoint on a few benchmarks before I share it?",
+      "I'm trying to measure a model's quality on my GPU, what's the setup for that?",
+      "Run lighteval on my GPU locally.",
+      "Local eval for this model?"
+    ],
+    "terms": [
+      "inspect-ai",
+      "lighteval",
+      "vllm",
+      "benchmark",
+      "local gpu",
+      "evaluation",
+      "accuracy"
+    ]
+  },
+  "huggingface-datasets": {
+    "examples": [
+      "Use the Hugging Face dataset viewer to list the splits and preview the first rows.",
+      "Paginate through the rows of this dataset and filter for examples with label 1.",
+      "Get the parquet download links and total row count for this Hub dataset.",
+      "I want to peek inside a public dataset without downloading the whole thing.",
+      "Is there a way to search the text of this corpus for a certain phrase?",
+      "How big is this dataset and what statistics does it have per column?",
+      "Preview the rows of this dataset, please.",
+      "Show dataset splits and subsets, please."
+    ],
+    "terms": [
+      "dataset viewer",
+      "hugging face datasets",
+      "parquet",
+      "rows",
+      "splits",
+      "huggingface",
+      "filter"
+    ]
+  },
+  "hf-transformers-js": {
+    "examples": [
+      "Run a Hugging Face model in the browser with transformers.js for sentiment analysis.",
+      "How do I use the transformers.js pipeline API in a Node script to summarize text?",
+      "Set up @huggingface/transformers in my JavaScript app for speech recognition.",
+      "I want my web app to classify images right on the client, no backend server.",
+      "Can I run a translation model inside a Deno or Bun script without Python?",
+      "My site needs to transcribe audio locally in the user's browser using WebGPU.",
+      "Transformers.js image classification code example, please.",
+      "Run ML in browser JavaScript."
+    ],
+    "terms": [
+      "transformers.js",
+      "javascript",
+      "onnx",
+      "webgpu",
+      "browser ml",
+      "node.js",
+      "pipeline"
+    ]
+  },
+  "huggingface-vision-trainer": {
+    "examples": [
+      "Fine-tune a D-FINE object detector on my COCO-format dataset using Hugging Face Jobs.",
+      "Train a timm ResNet image classifier on cloud GPUs and push it to the Hub.",
+      "Set up a SAM2 segmentation fine-tune with bounding box prompts for my masks.",
+      "I've got labeled photos of my products and want a model that spots them in new images.",
+      "Help me train a model that finds cars in street photos, running on rented GPUs.",
+      "My custom dataset has boxes around defects, can you make a detector from it?",
+      "Train an object detection model, please.",
+      "Fine-tune DETR on my boxes."
+    ],
+    "terms": [
+      "object detection",
+      "image classification",
+      "sam2",
+      "detr",
+      "timm",
+      "coco format",
+      "hugging face jobs"
+    ]
+  },
+  "tokeneconomizer-repos": {
+    "examples": [
+      "Which repositories is TokenEconomizer tracking for me right now?",
+      "Why does my TokenEconomizer state look split between two folders?",
+      "List the repos TokenEconomizer has state for and their sessions.",
+      "My token usage stats seem to be missing for this project, can you check where they went?",
+      "I moved my code to a new path and the tracker lost history, can you see what it still knows?",
+      "Merge the old TokenEconomizer state from this repo into the new one.",
+      "Show the TokenEconomizer repo list.",
+      "Migrate my TokenEconomizer repo state."
+    ],
+    "terms": [
+      "tokeneconomizer",
+      "repository state",
+      "merge repos",
+      "migrate",
+      "state directory",
+      "repos",
+      "tracker"
+    ]
+  },
+  "ask-matt": {
+    "examples": [
+      "Which flow fits my idea if I want to take it all the way to shipped code?",
+      "I don't remember which workflow to use for cleaning up a backlog of bugs. Help me pick.",
+      "Route me to the right process for planning a new feature in this repo.",
+      "I'm stuck on where to begin with this messy project, what's the usual path through it?",
+      "There's a set of steps for this kind of work, which one should I follow now?",
+      "I can't recall the right way to start a refactor here, can you point me to it?",
+      "What should I run next?",
+      "Which workflow fits this situation, please?"
+    ],
+    "terms": [
+      "workflow",
+      "flow",
+      "router",
+      "idea to ship",
+      "planning",
+      "process",
+      "which steps"
+    ]
+  },
+  "claude-handoff": {
+    "examples": [
+      "Hand this conversation off to a fresh background agent so it keeps going.",
+      "Write a handoff summary and launch a new session that picks up the work right away.",
+      "I need to step away, can you start a background session with everything we discussed?",
+      "This chat has gotten too long, can you pass the work to a clean session?",
+      "Make a summary of where we are and start a new agent that continues from it.",
+      "Let a new background session finish this task while I'm gone.",
+      "Hand this chat off to a new agent.",
+      "Continue this in a background session."
+    ],
+    "terms": [
+      "handoff",
+      "background agent",
+      "claude --bg",
+      "session summary",
+      "new session",
+      "continue work",
+      "resume"
+    ]
+  },
+  "cli-anything-opentodo": {
+    "examples": [
+      "Create a new OpenTodo issue titled Review release with high priority.",
+      "List my open OpenTodo issues with status todo.",
+      "Show me OpenTodo stats and project counts in JSON.",
+      "I need to add a label to one of my tasks in the todo tracker.",
+      "Can you mark that bug item in my task board as done?",
+      "What's on my to-do list for the project this week, pulled from the tracker?",
+      "Show my OpenTodo stats in JSON, please.",
+      "Delete that old todo item."
+    ],
+    "terms": [
+      "opentodo",
+      "todo",
+      "issues",
+      "labels",
+      "projects",
+      "cli",
+      "comments"
+    ]
+  },
+  "defuddle": {
+    "examples": [
+      "Extract the clean markdown text of this web page without the ads and menus.",
+      "Use defuddle to pull the article from this URL into markdown.",
+      "Give me just the title and domain of this page as metadata.",
+      "This article is cluttered with sidebars, can you get only the readable body?",
+      "I want to save a blog post as a plain text note with the navigation stripped out.",
+      "Grab the content of this link so I can read it without the junk around it.",
+      "Clean up this webpage into markdown.",
+      "Extract article text from URL."
+    ],
+    "terms": [
+      "defuddle",
+      "markdown",
+      "web page",
+      "article extraction",
+      "html to markdown",
+      "url",
+      "metadata"
+    ]
+  },
+  "diagram-design": {
+    "examples": [
+      "Draw an architecture diagram of my microservices as an HTML SVG.",
+      "Make a sequence diagram showing the login flow between client and server.",
+      "Create a Gantt chart for my project timeline in branded style.",
+      "I need to show how data moves through our pipeline in a picture I can share with the team.",
+      "Can you sketch a Sankey of where our budget goes, with clean colors?",
+      "Turn this description of our database tables into an ER diagram I can look at.",
+      "Draw a flowchart for signup.",
+      "Make a Venn diagram of these three sets."
+    ],
+    "terms": [
+      "diagram",
+      "svg",
+      "flowchart",
+      "sequence diagram",
+      "gantt",
+      "sankey",
+      "er diagram"
+    ]
+  },
+  "find-animation-opportunities": {
+    "examples": [
+      "Look through my app's UI and tell me where animations would actually help.",
+      "What could be animated in this interface, and which places should stay still?",
+      "Find spots in my React components where motion would make it feel more alive.",
+      "My app feels flat and static, can you point to the few moments worth adding motion to?",
+      "I want a few carefully chosen transitions, not animations everywhere. Where should they go?",
+      "Audit my screens for places where a little movement would improve the experience.",
+      "Where can I add motion?",
+      "Suggest animations for my app."
+    ],
+    "terms": [
+      "animation",
+      "motion",
+      "ui",
+      "micro-interactions",
+      "transitions",
+      "react",
+      "ux"
+    ]
+  },
+  "grill-with-docs": {
+    "examples": [
+      "Grill me on this plan and keep an ADR and glossary as we go.",
+      "Interview me about the design and record the decisions in docs in this repo.",
+      "Stress-test my architecture idea with questions and write down the terms we settle on.",
+      "I have a rough idea for the system, poke holes in it until it's solid.",
+      "Ask me hard questions about this feature until we agree on what it means.",
+      "Help me sharpen my design through back-and-forth and keep notes of decisions.",
+      "Grill my plan with questions.",
+      "Challenge my design choices, please."
+    ],
+    "terms": [
+      "adr",
+      "glossary",
+      "design interview",
+      "architecture decision record",
+      "docs",
+      "grilling",
+      "plan review"
+    ]
+  },
+  "hyperframes": {
+    "examples": [
+      "Make a 15-second launch video for my app with HTML animation and music.",
+      "Create a title card and captions for my product explainer video rendered to MP4.",
+      "Build a vertical clip with animated charts using HyperFrames.",
+      "I want a short promo video made from web code instead of a video editor.",
+      "Can you animate a map with text overlays for a travel recap video?",
+      "Turn my slides into an animated explainer I can render and share.",
+      "Turn this HTML into a quick video, please.",
+      "Render an animated chart video."
+    ],
+    "terms": [
+      "hyperframes",
+      "video",
+      "html video",
+      "mp4",
+      "render",
+      "animation",
+      "captions"
+    ]
+  },
+  "implement": {
+    "examples": [
+      "Implement the tickets in this spec using TDD, then run the full test suite.",
+      "Build out the work described in spec.md and commit it to my branch.",
+      "Implement the feature from these tickets and review it before committing.",
+      "I've got a written spec, go ahead and turn it into working code.",
+      "Take these requirements and make them real, testing as you go.",
+      "Here's the plan for the new endpoint, can you do the whole thing?",
+      "Implement this spec for me, please.",
+      "Build all the tickets in this list now."
+    ],
+    "terms": [
+      "implement",
+      "spec",
+      "tickets",
+      "tdd",
+      "test suite",
+      "code review",
+      "commit"
+    ]
+  },
+  "knap": {
+    "examples": [
+      "Render this markdown template with my JSON data into a note.",
+      "Use knap to turn my CSV rows into one Markdown file per entry.",
+      "Batch generate notes from this data file using a template.",
+      "I've got a list of books in JSON and I want a nice note for each one, can you format them?",
+      "Take the cleaned-up article output and drop it into my notes template.",
+      "Fill in my meeting template with these variables, I need the note file ready.",
+      "Template render, JSON to note.",
+      "Make notes from this JSON."
+    ],
+    "terms": [
+      "knap",
+      "markdown template",
+      "json",
+      "csv",
+      "notes",
+      "batch render",
+      "template"
+    ]
+  },
+  "lightpanda-websearch": {
+    "examples": [
+      "Search the web for recent articles on Rust async and read the top sources.",
+      "Look up current news on this topic and open the most promising pages to verify.",
+      "Use Lightpanda to render this JavaScript-heavy page and read the text.",
+      "I need up-to-date sources with citations for my report, can you find and check them?",
+      "Some site only shows content after scripts run, can you get what's really on it?",
+      "Find a few reliable pages on this question and tell me what they actually say.",
+      "Search the web and verify sources.",
+      "Find current sources on quantum networking."
+    ],
+    "terms": [
+      "lightpanda",
+      "web search",
+      "sources",
+      "fetch",
+      "javascript pages",
+      "citations",
+      "markdown"
+    ]
+  },
+  "migrate-to-shoehorn": {
+    "examples": [
+      "Migrate my test files from as casts to shoehorn's fromPartial helper.",
+      "Replace the as Type assertions in my tests with fromPartial.",
+      "I want partial test fixtures in TypeScript without writing out every property.",
+      "My tests are full of casts that hide real type errors, can you clean them up?",
+      "Make my mock objects type-safe in these Jest specs without faking the whole shape.",
+      "Get rid of the double casts in my test code so the compiler helps me again.",
+      "Migrate test casts to shoehorn, please.",
+      "Replace as assertions in these tests."
+    ],
+    "terms": [
+      "shoehorn",
+      "typescript",
+      "frompartial",
+      "test casts",
+      "type assertions",
+      "jest",
+      "as unknown as"
+    ]
+  },
+  "pr": {
+    "examples": [
+      "Write a PR description for my branch with a summary, evidence and merge danger section.",
+      "Draft the pull request body for this change including before and after evidence.",
+      "Write up a merge request for my changes with the door type and blast radius.",
+      "I need to explain my changes to reviewers in a structured PR description.",
+      "Help me write the text that goes on the pull request so reviewers see the risk.",
+      "Can you put together the description for my PR with a diagram of what changed?",
+      "Write my PR body text, please.",
+      "PR description for this change."
+    ],
+    "terms": [
+      "pull request",
+      "pr description",
+      "merge danger",
+      "evidence",
+      "summary",
+      "diagram",
+      "blast radius"
+    ]
+  },
+  "retro": {
+    "examples": [
+      "Run a retrospective on today's coding session and suggest environment improvements.",
+      "Review the last session's logs and tell me what could make the agent work better.",
+      "Look back at what went wrong in our session and find ways to prevent it next time.",
+      "The agent wasted a lot of time finding files, what should we change so that doesn't happen?",
+      "Let's look at how this work went and what checks we should add to the repo.",
+      "I want to learn from the last run, what guardrails are missing?",
+      "Do a retrospective on this session.",
+      "Analyze last session's mistakes and fixes."
+    ],
+    "terms": [
+      "retrospective",
+      "session review",
+      "agent environment",
+      "logs",
+      "guardrails",
+      "navigation",
+      "improvements"
+    ]
+  },
+  "setup-ts-deep-modules": {
+    "examples": [
+      "Set up dependency-cruiser in my TypeScript monorepo so packages only expose entry points.",
+      "Enforce that other code can only import each package's index file, not its internals.",
+      "Wire deep module rules into my TS repo checks and prove they block bad imports.",
+      "I want each package in this codebase to hide its implementation behind a small public surface.",
+      "My packages leak internal files everywhere, can you lock that down with lint rules?",
+      "Make our internal modules hard to reach around, with a check in CI.",
+      "Add dependency-cruiser rules to my TS repo, please.",
+      "Lock down package imports in TypeScript."
+    ],
+    "terms": [
+      "dependency-cruiser",
+      "typescript",
+      "monorepo",
+      "deep modules",
+      "import rules",
+      "lint",
+      "entry points"
+    ]
+  },
+  "teach": {
+    "examples": [
+      "Teach me Rust ownership over several sessions and keep notes of what I learned.",
+      "I want to learn linear algebra, can you set up a workspace with lessons and cheat sheets?",
+      "Help me learn Japanese grammar step by step, tracking my progress.",
+      "I'm trying to understand how TCP works from scratch, can you guide me through it?",
+      "Let's study machine learning basics together, and build reference sheets as we go.",
+      "I want to pick up guitar theory properly, with a plan and quizzes along the way.",
+      "Teach me Git internals, please.",
+      "Walk me through learning Go."
+    ],
+    "terms": [
+      "teach",
+      "learning",
+      "lessons",
+      "study",
+      "cheat sheet",
+      "workspace",
+      "learn"
+    ]
+  },
+  "to-tickets": {
+    "examples": [
+      "Break this plan into tracer-bullet tickets with blocking dependencies between them.",
+      "Turn the spec into a set of vertical slice tickets and publish them to our tracker.",
+      "Split this feature into small tickets that each block the next one.",
+      "I have a big project plan, can you cut it into bite-sized pieces the team can grab?",
+      "Make a backlog out of this conversation, with each item depending on the ones before.",
+      "Our sprint scope is too chunky, help me slice it into independent steps.",
+      "Ticket this plan up, please.",
+      "Split this spec into tickets now."
+    ],
+    "terms": [
+      "tickets",
+      "tracer bullet",
+      "vertical slices",
+      "backlog",
+      "blocking",
+      "issue tracker",
+      "spec"
+    ]
+  },
+  "wait-what": {
+    "examples": [
+      "Wait, I didn't follow your last message, can you explain it again more simply?",
+      "That last reply didn't land for me, please re-pitch it with some context.",
+      "I'm lost, can you restate that with the terms we agreed on in the glossary?",
+      "Hold on, what exactly did you mean? Start over and give me the background first.",
+      "That made no sense to me, try again in plain, controlled language.",
+      "Sorry, I'm confused by that answer, could you walk it back and say it properly?",
+      "I don't follow that, please retry.",
+      "Say that again, but clearer, please."
+    ],
+    "terms": [
+      "re-pitch",
+      "explain",
+      "confused",
+      "clearer",
+      "glossary",
+      "plain language",
+      "rephrase"
+    ]
+  },
+  "writing-beats": {
+    "examples": [
+      "Turn my raw notes file into an article, one beat at a time, choosing the path together.",
+      "Help me write a story from this pile of material by picking a starting beat first.",
+      "I have a markdown of raw research, build it into a journey of grounded sections.",
+      "I've got a messy notes dump and I don't know how to shape it into an essay.",
+      "Walk me through picking an angle and writing each part of this piece in order.",
+      "Let's draft a long-form piece from my collected material, one section at a time.",
+      "Write an article from my notes.",
+      "Shape my raw notes into writing."
+    ],
+    "terms": [
+      "writing",
+      "article",
+      "raw notes",
+      "beats",
+      "outline",
+      "essay",
+      "material"
+    ]
+  }
+}

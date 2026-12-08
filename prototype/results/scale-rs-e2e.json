@@ -1,0 +1,63 @@
+{
+ "R1-162": {
+  "prompts": 71,
+  "recall": 87.2,
+  "precision": 92.1,
+  "false_loads": 5.4,
+  "added_loads": 0,
+  "first_ctx": 25287,
+  "session_s": 7.5,
+  "hook_p50": 22.2,
+  "hook_p95": 140.0
+ },
+ "R1-3000": {
+  "prompts": 71,
+  "recall": 84.6,
+  "precision": 91.9,
+  "false_loads": 2.7,
+  "added_loads": 1,
+  "first_ctx": 27341,
+  "session_s": 8.9,
+  "hook_p50": 22.7,
+  "hook_p95": 92.2
+ },
+ "R3-162": {
+  "prompts": 71,
+  "recall": 84.6,
+  "precision": 94.6,
+  "false_loads": 5.4,
+  "added_loads": 0,
+  "first_ctx": 27194,
+  "session_s": 7.7,
+  "hook_p50": 18.8,
+  "hook_p95": 114.1
+ },
+ "R3-3000": {
+  "prompts": 71,
+  "recall": 82.1,
+  "precision": 89.2,
+  "false_loads": 8.1,
+  "added_loads": 0,
+  "first_ctx": 29208,
+  "session_s": 9.8,
+  "hook_p50": 33.2,
+  "hook_p95": 328.6
+ },
+ "R1-delta-ci95": [
+  -12.2,
+  5.1
+ ],
+ "R3-delta-ci95": [
+  -12.5,
+  5.1
+ ],
+ "added_loaded": {
+  "R1-3000": [
+   [
+    "syn-010",
+    "meeting-notes"
+   ]
+  ],
+  "R3-3000": []
+ }
+}

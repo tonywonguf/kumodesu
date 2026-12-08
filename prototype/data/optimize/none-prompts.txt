@@ -1,0 +1,77 @@
+Why does the borrow checker complain when I push to a vec while I am still holding a reference to the first element?
+in Go when should I use a buffered channel and when an unbuffered one
+write a sql query that gets the top three customers by total order amount for each month
+yeah go ahead and do that
+what do you need from me?
+what is the difference between a mutex and a semaphore
+how do I undo my last commit but keep the changes in my working tree
+find all the files bigger than a hundred megs in my home folder
+ok sounds good, thanks
+what port does postgres listen on by default
+git rebase or merge for a long-lived feature branch, which one would you pick and why? I keep going back and forth and my teammates have strong opinions, so give me the actual tradeoffs please
+how do I kill whatever is hogging port 8080
+what does the -r flag do in cp
+what is the worst case time complexity of quicksort and when does it happen
+rename that function to parse_config everywhere in this file
+wait, what was the last command you ran?
+turn this python for loop into a list comprehension
+how do I list my git stashes and then drop only the oldest one
+what is the capital of Australia, I always forget
+why does my C program segfault when I free the same pointer twice, and is there any way to make that fail loudly instead of corrupting memory somewhere else later?
+how do I see disk usage per folder from the terminal
+yes, the second option
+in TypeScript what is actually the difference between type and interface
+write a bash one liner that counts the lines in all the .go files under this folder
+how do I change the message of a commit that is three commits back
+can you add error handling to this function, it just panics right now if the file is missing
+what is the time complexity of looking up a key in a Go map
+no not that one, the other file
+what does the CAP theorem say, short version please
+how do I squash my last four commits into one
+write me a regex that matches an IPv4 address
+for a write heavy workload, is a b-tree or an lsm tree a better index structure? I am thinking about a time series thing that gets millions of small inserts a second and only occasional reads.
+run the tests again please
+what does pacman -Syu actually do
+explain how leader election works in raft, I keep mixing up terms and heartbeats and I have an interview coming up where they will probably ask about it
+what is the difference between a pdf and a docx in terms of how the file is stored inside?
+does hugging face charge anything for hosting public models?
+who came up with the ten principles of good design by that German industrial designer?
+what does it mean when people say a pull request has gone stale?
+is obsidian better than notion for taking notes in general? just your opinion, I am not switching today
+who invented powerpoint and when?
+how do spreadsheets figure out which cells to recalculate when one value changes? I am curious about the dependency graph part
+I read that tailwind makes html really messy. Do you agree in general?
+what is the difference between fine-tuning a model and just prompting it better?
+conceptually, why are managed model endpoints so much more expensive than just running a lambda function?
+is playwright faster than selenium?
+are figma and sketch still the main things designers use these days?
+roughly what does a security audit cost for a small startup?
+what does the word handoff mean in a cellular network?
+does chrome really use more memory than firefox?
+how are youtube subtitles stored under the hood, srt or vtt or something else?
+honest opinion: is test driven development actually worth it for tiny throwaway scripts?
+who made hugging face and when did it start?
+how many slides should a ten minute talk have, roughly?
+I am looking for a good name for a plugin that remembers things between chats, any ideas?
+What's the actual difference between a mutex and a semaphore? I always mix them up.
+Okay cool, that worked. Thanks.
+How do I undo my last commit but keep all the changes staged?
+What's the default port for Postgres again?
+Can you list everything in my Downloads folder sorted by size, biggest first?
+Yeah, go ahead, do that.
+How do I find out which process is using port 8080 on Linux?
+What's the worst case time complexity of quicksort and why?
+Can you explain what a closure is in JavaScript, like in simple terms?
+Just show me the diff of the last commit.
+Hmm, wait, why did the test output look different this time? Was that the same run?
+What's the difference between a rebase and a merge, quickly?
+Can you explain what a pre-commit hook actually is, like conceptually? I'm not setting anything up, I just got confused reading a blog.
+What does LoRA stand for, and roughly how is it different from a full fine-tune? Just curious.
+I used to keep notes in Obsidian but moved to plain files. How should I name and organize a folder of text notes so I can find things later?
+Roughly what's the difference between SageMaker and Bedrock? Which one is cheaper in general?
+What's the difference between Chrome and Chromium, is it just branding?
+Is Figma worth paying for or should I just sketch my wireframes on paper?
+What does ZeroGPU even mean, is it just a marketing name or is there actually zero GPU?
+I read that Remotion isn't really open source, is that right? What's the license situation?
+Give me a quick bash one-liner that counts the lines in all my Python files.
+What does ADR stand for again? I keep seeing it in repos.

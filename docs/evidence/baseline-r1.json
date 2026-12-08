@@ -1,0 +1,59 @@
+{
+ "s208": {
+  "sure": {
+   "recall": 80.7,
+   "precision": 89.9,
+   "false_hint": 6.4,
+   "hints": 0.52
+  },
+  "all": {
+   "recall": 95.6,
+   "precision": 56.1,
+   "false_hint": 45.0,
+   "hints": 1.11
+  }
+ },
+ "hold": {
+  "sure": {
+   "recall": 89.1,
+   "precision": 88.6,
+   "false_hint": 12.5,
+   "hints": 0.64
+  },
+  "all": {
+   "recall": 98.4,
+   "precision": 52.6,
+   "false_hint": 44.6,
+   "hints": 1.4
+  }
+ },
+ "real": {
+  "sure": {
+   "recall": 22.2,
+   "precision": 28.6,
+   "false_hint": 16.1,
+   "hints": 0.17
+  },
+  "all": {
+   "recall": 55.6,
+   "precision": 30.8,
+   "false_hint": 45.2,
+   "hints": 0.65
+  }
+ },
+ "dict": {
+  "sure": {
+   "recall": 62.3,
+   "precision": 94.4,
+   "false_hint": 3.8,
+   "hints": 0.51
+  },
+  "all": {
+   "recall": 90.6,
+   "precision": 67.9,
+   "false_hint": 34.6,
+   "hints": 1.18
+  }
+ },
+ "parts_ms_p50": 11.5
+}

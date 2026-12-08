@@ -1,0 +1,455 @@
+{
+ "model": "haiku",
+ "arms": {
+  "R1": {
+   "choice": {
+    "n": 71,
+    "recall": 0.7735849056603774,
+    "precision": 0.9361702127659575,
+    "false_load_rate": 0.038461538461538464,
+    "f1": 0.847147217656727,
+    "loads_per_prompt": 0.6619718309859155,
+    "slots": 53,
+    "none_n": 26
+   },
+   "tokens": {
+    "first_ctx": 18524.211267605635,
+    "overhead": null,
+    "total_in": 52462.25352112676,
+    "turns": 3.352112676056338,
+    "wall_s": 9.400422535211266,
+    "hook_ms_median": 26.069088,
+    "hook_ms_p95": 217.154168,
+    "cost": 0.002565441971830986,
+    "hint_chars": 353.71830985915494
+   },
+   "recall_by_type": {
+    "direct": 0.8666666666666667,
+    "paraphrase": 0.9230769230769231,
+    "multi": 0.75,
+    "real": 0.4444444444444444
+   },
+   "false_by_type": {
+    "none": 0.0,
+    "nearmiss": 0.0,
+    "real": 0.07692307692307693
+   },
+   "hook": {
+    "need": 45,
+    "hint_ok": 29,
+    "used": 29,
+    "saved_without_hint": 8,
+    "none": 26,
+    "none_hint": 1,
+    "none_load": 1
+   },
+   "routers": 0,
+   "searches": 0
+  },
+  "R6": {
+   "choice": {
+    "n": 71,
+    "recall": 0.8867924528301887,
+    "precision": 0.9444444444444444,
+    "false_load_rate": 0.038461538461538464,
+    "f1": 0.9147109330280481,
+    "loads_per_prompt": 0.7605633802816901,
+    "slots": 53,
+    "none_n": 26
+   },
+   "tokens": {
+    "first_ctx": 18557.12676056338,
+    "overhead": null,
+    "total_in": 53940.281690140844,
+    "turns": 3.3661971830985915,
+    "wall_s": 7.840985915492957,
+    "hook_ms_median": 19.450663,
+    "hook_ms_p95": 178.1418775,
+    "cost": 0.0028176935915492957,
+    "hint_chars": 425.1830985915493
+   },
+   "recall_by_type": {
+    "direct": 0.9333333333333333,
+    "paraphrase": 1.0,
+    "multi": 0.9375,
+    "real": 0.5555555555555556
+   },
+   "false_by_type": {
+    "none": 0.0,
+    "nearmiss": 0.0,
+    "real": 0.07692307692307693
+   },
+   "hook": {
+    "need": 45,
+    "hint_ok": 34,
+    "used": 34,
+    "saved_without_hint": 6,
+    "none": 26,
+    "none_hint": 3,
+    "none_load": 1
+   },
+   "routers": 0,
+   "searches": 0
+  },
+  "X1": {
+   "choice": {
+    "n": 71,
+    "recall": 0.8490566037735849,
+    "precision": 0.9607843137254902,
+    "false_load_rate": 0.0,
+    "f1": 0.901471790678659,
+    "loads_per_prompt": 0.7183098591549296,
+    "slots": 53,
+    "none_n": 26
+   },
+   "tokens": {
+    "first_ctx": 18579.859154929578,
+    "overhead": null,
+    "total_in": 53320.19718309859,
+    "turns": 3.3661971830985915,
+    "wall_s": 7.901971830985916,
+    "hook_ms_median": 20.532546,
+    "hook_ms_p95": 116.5788705,
+    "cost": 0.002468915492957747,
+    "hint_chars": 513.2112676056338
+   },
+   "recall_by_type": {
+    "direct": 0.8666666666666667,
+    "paraphrase": 0.9230769230769231,
+    "multi": 0.9375,
+    "real": 0.5555555555555556
+   },
+   "false_by_type": {
+    "none": 0.0,
+    "nearmiss": 0.0,
+    "real": 0.0
+   },
+   "hook": {
+    "need": 45,
+    "hint_ok": 35,
+    "used": 35,
+    "saved_without_hint": 3,
+    "none": 26,
+    "none_hint": 3,
+    "none_load": 1
+   },
+   "routers": 0,
+   "searches": 0
+  },
+  "X2": {
+   "choice": {
+    "n": 71,
+    "recall": 0.9056603773584906,
+    "precision": 0.9298245614035088,
+    "false_load_rate": 0.038461538461538464,
+    "f1": 0.9175834084761046,
+    "loads_per_prompt": 0.8028169014084507,
+    "slots": 53,
+    "none_n": 26
+   },
+   "tokens": {
+    "first_ctx": 18569.267605633802,
+    "overhead": null,
+    "total_in": 53576.74647887324,
+    "turns": 3.3661971830985915,
+    "wall_s": 10.7943661971831,
+    "hook_ms_median": 23.894773,
+    "hook_ms_p95": 99.035201,
+    "cost": 0.0028025344366197193,
+    "hint_chars": 481.98591549295776
+   },
+   "recall_by_type": {
+    "direct": 0.9333333333333333,
+    "paraphrase": 1.0,
+    "multi": 0.9375,
+    "real": 0.6666666666666666
+   },
+   "false_by_type": {
+    "none": 0.0,
+    "nearmiss": 0.0,
+    "real": 0.07692307692307693
+   },
+   "hook": {
+    "need": 45,
+    "hint_ok": 35,
+    "used": 35,
+    "saved_without_hint": 6,
+    "none": 26,
+    "none_hint": 3,
+    "none_load": 1
+   },
+   "routers": 0,
+   "searches": 0
+  },
+  "C3": {
+   "choice": {
+    "n": 71,
+    "recall": 0.8679245283018868,
+    "precision": 0.9615384615384616,
+    "false_load_rate": 0.038461538461538464,
+    "f1": 0.9123363744545816,
+    "loads_per_prompt": 0.7323943661971831,
+    "slots": 53,
+    "none_n": 26
+   },
+   "tokens": {
+    "first_ctx": 20438.11267605634,
+    "overhead": null,
+    "total_in": 57196.394366197186,
+    "turns": 3.295774647887324,
+    "wall_s": 11.04225352112676,
+    "hook_ms_median": 19.215748,
+    "hook_ms_p95": 75.8445365,
+    "cost": 0.0033003364788732393,
+    "hint_chars": 493.0281690140845
+   },
+   "recall_by_type": {
+    "direct": 0.9333333333333333,
+    "paraphrase": 0.9230769230769231,
+    "multi": 0.875,
+    "real": 0.6666666666666666
+   },
+   "false_by_type": {
+    "none": 0.0,
+    "nearmiss": 0.0,
+    "real": 0.07692307692307693
+   },
+   "hook": {
+    "need": 45,
+    "hint_ok": 35,
+    "used": 35,
+    "saved_without_hint": 5,
+    "none": 26,
+    "none_hint": 3,
+    "none_load": 1
+   },
+   "routers": 0,
+   "searches": 0
+  },
+  "C6": {
+   "choice": {
+    "n": 71,
+    "recall": 0.8490566037735849,
+    "precision": 0.9607843137254902,
+    "false_load_rate": 0.038461538461538464,
+    "f1": 0.901471790678659,
+    "loads_per_prompt": 0.7183098591549296,
+    "slots": 53,
+    "none_n": 26
+   },
+   "tokens": {
+    "first_ctx": 20412.042253521126,
+    "overhead": null,
+    "total_in": 56607.971830985916,
+    "turns": 3.3661971830985915,
+    "wall_s": 9.675211267605635,
+    "hook_ms_median": 18.865937,
+    "hook_ms_p95": 93.48792,
+    "cost": 0.00321688323943662,
+    "hint_chars": 419.85915492957747
+   },
+   "recall_by_type": {
+    "direct": 0.9333333333333333,
+    "paraphrase": 0.9230769230769231,
+    "multi": 0.875,
+    "real": 0.5555555555555556
+   },
+   "false_by_type": {
+    "none": 0.0,
+    "nearmiss": 0.0,
+    "real": 0.07692307692307693
+   },
+   "hook": {
+    "need": 45,
+    "hint_ok": 35,
+    "used": 35,
+    "saved_without_hint": 4,
+    "none": 26,
+    "none_hint": 3,
+    "none_load": 1
+   },
+   "routers": 0,
+   "searches": 0
+  },
+  "P7": {
+   "choice": {
+    "n": 71,
+    "recall": 0.8490566037735849,
+    "precision": 0.9423076923076923,
+    "false_load_rate": 0.038461538461538464,
+    "f1": 0.8932550131658903,
+    "loads_per_prompt": 0.7323943661971831,
+    "slots": 53,
+    "none_n": 26
+   },
+   "tokens": {
+    "first_ctx": 18546.859154929578,
+    "overhead": null,
+    "total_in": 54534.619718309856,
+    "turns": 3.4225352112676055,
+    "wall_s": 8.091408450704224,
+    "hook_ms_median": 19.759648000000002,
+    "hook_ms_p95": 81.4689565,
+    "cost": 0.00252614661971831,
+    "hint_chars": 420.7323943661972
+   },
+   "recall_by_type": {
+    "direct": 0.9333333333333333,
+    "paraphrase": 1.0,
+    "multi": 0.75,
+    "real": 0.6666666666666666
+   },
+   "false_by_type": {
+    "none": 0.0,
+    "nearmiss": 0.0,
+    "real": 0.07692307692307693
+   },
+   "hook": {
+    "need": 45,
+    "hint_ok": 35,
+    "used": 34,
+    "saved_without_hint": 6,
+    "none": 26,
+    "none_hint": 3,
+    "none_load": 1
+   },
+   "routers": 0,
+   "searches": 0
+  },
+  "R7": {
+   "choice": {
+    "n": 71,
+    "recall": 0.9245283018867925,
+    "precision": 0.9464285714285714,
+    "false_load_rate": 0.038461538461538464,
+    "f1": 0.9353502611201152,
+    "loads_per_prompt": 0.7887323943661971,
+    "slots": 53,
+    "none_n": 26
+   },
+   "tokens": {
+    "first_ctx": 18645.028169014084,
+    "overhead": null,
+    "total_in": 54480.94366197183,
+    "turns": 3.3380281690140845,
+    "wall_s": 12.24830985915493,
+    "hook_ms_median": 21.084217,
+    "hook_ms_p95": 106.886572,
+    "cost": 0.003780063802816901,
+    "hint_chars": 438.0
+   },
+   "recall_by_type": {
+    "direct": 0.9333333333333333,
+    "paraphrase": 1.0,
+    "multi": 0.9375,
+    "real": 0.7777777777777778
+   },
+   "false_by_type": {
+    "none": 0.0,
+    "nearmiss": 0.0,
+    "real": 0.07692307692307693
+   },
+   "hook": {
+    "need": 45,
+    "hint_ok": 35,
+    "used": 35,
+    "saved_without_hint": 7,
+    "none": 26,
+    "none_hint": 3,
+    "none_load": 1
+   },
+   "routers": 0,
+   "searches": 0
+  },
+  "R7L": {
+   "choice": {
+    "n": 71,
+    "recall": 0.8867924528301887,
+    "precision": 0.9444444444444444,
+    "false_load_rate": 0.038461538461538464,
+    "f1": 0.9147109330280481,
+    "loads_per_prompt": 0.7605633802816901,
+    "slots": 53,
+    "none_n": 26
+   },
+   "tokens": {
+    "first_ctx": 18633.49295774648,
+    "overhead": null,
+    "total_in": 53890.718309859156,
+    "turns": 3.3661971830985915,
+    "wall_s": 11.679577464788732,
+    "hook_ms_median": 18.11663,
+    "hook_ms_p95": 70.725415,
+    "cost": 0.0031504167605633806,
+    "hint_chars": 409.4225352112676
+   },
+   "recall_by_type": {
+    "direct": 0.9333333333333333,
+    "paraphrase": 0.9230769230769231,
+    "multi": 0.9375,
+    "real": 0.6666666666666666
+   },
+   "false_by_type": {
+    "none": 0.0,
+    "nearmiss": 0.0,
+    "real": 0.07692307692307693
+   },
+   "hook": {
+    "need": 45,
+    "hint_ok": 35,
+    "used": 35,
+    "saved_without_hint": 5,
+    "none": 26,
+    "none_hint": 3,
+    "none_load": 1
+   },
+   "routers": 0,
+   "searches": 0
+  },
+  "R7S": {
+   "choice": {
+    "n": 71,
+    "recall": 0.8679245283018868,
+    "precision": 0.9615384615384616,
+    "false_load_rate": 0.038461538461538464,
+    "f1": 0.9123363744545816,
+    "loads_per_prompt": 0.7323943661971831,
+    "slots": 53,
+    "none_n": 26
+   },
+   "tokens": {
+    "first_ctx": 18637.042253521126,
+    "overhead": null,
+    "total_in": 53158.49295774648,
+    "turns": 3.3380281690140845,
+    "wall_s": 9.512957746478873,
+    "hook_ms_median": 23.824565,
+    "hook_ms_p95": 119.48071250000001,
+    "cost": 0.002515586056338028,
+    "hint_chars": 419.85915492957747
+   },
+   "recall_by_type": {
+    "direct": 0.9333333333333333,
+    "paraphrase": 1.0,
+    "multi": 0.875,
+    "real": 0.5555555555555556
+   },
+   "false_by_type": {
+    "none": 0.0,
+    "nearmiss": 0.0,
+    "real": 0.07692307692307693
+   },
+   "hook": {
+    "need": 45,
+    "hint_ok": 35,
+    "used": 35,
+    "saved_without_hint": 5,
+    "none": 26,
+    "none_hint": 3,
+    "none_load": 1
+   },
+   "routers": 0,
+   "searches": 0
+  }
+ }
+}

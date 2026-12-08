@@ -1,0 +1,136 @@
+{
+  "model": "haiku",
+  "tag": "q2",
+  "arms": {
+    "AN": {
+      "cases": 27,
+      "score": 12.345679012345677,
+      "right_skill": 0.0,
+      "score_with_skill": null,
+      "score_without_skill": 12.345679012345677,
+      "total_in": 65654.48148148147
+    },
+    "A0": {
+      "cases": 27,
+      "score": 48.148148148148145,
+      "right_skill": 51.851851851851855,
+      "score_with_skill": 73.80952380952381,
+      "score_without_skill": 20.51282051282051,
+      "total_in": 138695.88888888888,
+      "vs_AN": {
+        "cases": 27,
+        "diff": 35.80246913580247,
+        "lo": 20.98765432098765,
+        "hi": 51.851851851851855,
+        "higher": 13,
+        "lower": 0
+      }
+    },
+    "R1": {
+      "cases": 27,
+      "score": 66.66666666666667,
+      "right_skill": 100.0,
+      "score_with_skill": 66.66666666666667,
+      "score_without_skill": null,
+      "total_in": 71506.70370370371,
+      "vs_AN": {
+        "cases": 27,
+        "diff": 54.32098765432098,
+        "lo": 40.74074074074074,
+        "hi": 67.90123456790123,
+        "higher": 22,
+        "lower": 0
+      }
+    },
+    "R6": {
+      "cases": 27,
+      "score": 74.07407407407408,
+      "right_skill": 100.0,
+      "score_with_skill": 74.07407407407408,
+      "score_without_skill": null,
+      "total_in": 74297.55555555556,
+      "vs_AN": {
+        "cases": 27,
+        "diff": 61.72839506172839,
+        "lo": 48.148148148148145,
+        "hi": 74.07407407407408,
+        "higher": 23,
+        "lower": 0
+      }
+    },
+    "R7": {
+      "cases": 27,
+      "score": 76.5432098765432,
+      "right_skill": 100.0,
+      "score_with_skill": 76.5432098765432,
+      "score_without_skill": null,
+      "total_in": 87422.33333333333,
+      "vs_AN": {
+        "cases": 27,
+        "diff": 64.19753086419753,
+        "lo": 49.382716049382715,
+        "hi": 77.77777777777777,
+        "higher": 23,
+        "lower": 0
+      }
+    },
+    "R7L": {
+      "cases": 27,
+      "score": 65.43209876543209,
+      "right_skill": 100.0,
+      "score_with_skill": 65.43209876543209,
+      "score_without_skill": null,
+      "total_in": 77320.22222222222,
+      "vs_AN": {
+        "cases": 27,
+        "diff": 53.08641975308642,
+        "lo": 37.03703703703704,
+        "hi": 67.90123456790123,
+        "higher": 22,
+        "lower": 1
+      }
+    },
+    "R7S": {
+      "cases": 27,
+      "score": 70.37037037037037,
+      "right_skill": 100.0,
+      "score_with_skill": 70.37037037037037,
+      "score_without_skill": null,
+      "total_in": 70546.55555555556,
+      "vs_AN": {
+        "cases": 27,
+        "diff": 58.02469135802468,
+        "lo": 44.44444444444444,
+        "hi": 70.37037037037037,
+        "higher": 23,
+        "lower": 0
+      }
+    },
+    "C6": {
+      "cases": 27,
+      "score": 67.90123456790123,
+      "right_skill": 100.0,
+      "score_with_skill": 67.90123456790123,
+      "score_without_skill": null,
+      "total_in": 80287.66666666667,
+      "vs_AN": {
+        "cases": 27,
+        "diff": 55.55555555555556,
+        "lo": 40.74074074074074,
+        "hi": 69.1358024691358,
+        "higher": 23,
+        "lower": 1
+      }
+    }
+  },
+  "skill_effect": {
+    "answers_with_skill": 176,
+    "score_with_skill": 70.45454545454545,
+    "answers_without_skill": 40,
+    "score_without_skill": 14.999999999999996,
+    "cases_with_both": 27,
+    "diff": 57.2310405643739,
+    "lo": 44.503233392122276,
+    "hi": 69.60611405055849
+  }
+}

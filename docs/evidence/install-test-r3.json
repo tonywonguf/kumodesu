@@ -1,0 +1,675 @@
+{
+  "arm": "R3",
+  "at": "2026-11-23T18:39:05-05:00",
+  "commit": "84e3a4d",
+  "load_average": "9.58 6.11 5.92",
+  "skills": 185,
+  "hidden_from_list": 13,
+  "install_seconds": 9,
+  "daemon_rss_mb": 148,
+  "latency_ms": {
+    "prompts": 20,
+    "p50": 26,
+    "p95": 52,
+    "max": 53,
+    "with_hint": 16
+  },
+  "fail_open_ms": {
+    "daemon_stopped": "748 275 254",
+    "daemon_hung": 1289
+  },
+  "checks": [
+    {
+      "name": "default arm: a dry run with no --arm names the default arm",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "default arm: the dry run changes nothing",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "default arm: the README names it",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "default arm: the install plan names it",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "default arm: the results document names it",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "default arm: the benchmark arm has the hint policy of the installer",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "failed install: exit code is not 0",
+      "ok": true,
+      "detail": "exit 1"
+    },
+    {
+      "name": "failed install: settings file not changed",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "failed install: data folder removed",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "failed install: service file removed",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "install: exit code 0",
+      "ok": true,
+      "detail": "9 s"
+    },
+    {
+      "name": "install: settings file is valid JSON",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "install: UserPromptSubmit hook entry",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "install: SessionStart hook entry",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "install: PostToolUse hook entry for Skill and Read",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "install: each old hook entry is still there, in the same order",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "install: the other settings did not change",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "install: backup is equal to the old settings file",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "install: index has the live skills",
+      "ok": true,
+      "detail": "185 skills, 13 hidden from the native list"
+    },
+    {
+      "name": "install: daemon process is alive",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "install: daemon socket exists",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "install: systemd accepts the service file",
+      "ok": true,
+      "detail": "systemd-analyze --user verify"
+    },
+    {
+      "name": "install: a second install is refused",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "install: session hook gives the note",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "user entries: the off entry of the user stays",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "user entries: the name-only entry of the user stays",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "user entries: the install record does not own them",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "user entries: a skill that the user set to off is not indexed",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "user entries: a name-only skill is indexed",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "user entries: the hook gives a hint for the name-only skill",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "user entries: the hook gives no hint for the off skill",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "user entries: a search does not find the off skill",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "manual skills: mode hint keeps the skill in the index",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "manual skills: the record has the manual mark",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "manual skills: mode hint gives a hint for the skill",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "status: exit code 0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "status: shows the arm",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "status: shows the entries of the user",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "status: the settings file agrees with the index",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "new skill: reindex has exit code 0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "new skill: reindex does not change the settings file",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "new skill: the index has it",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "new skill: status shows 1 skill to hide",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "apply --dry-run: names the new skill",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "apply --dry-run: no change to the settings file",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "apply: exit code 0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "apply: the only change is the entry for the new skill",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "apply: a backup of the settings file from before the change",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "apply: the install record owns the new entry",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "apply: the install record has the new hash of the settings file",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "apply: a second apply makes no change",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "apply: a removed skill loses its entry",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "apply: the settings file is again the file from after the install",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "update: exit code 0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "update: settings file not changed",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "update: configuration file not changed",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "update: the program from before the update stays",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "update: the recipe is in the data folder",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "update: the prompts that need no skill are in the data folder",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "update: timer file and its service file",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "update: the timer is in the calls of systemctl",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "update: systemd accepts the timer file",
+      "ok": true,
+      "detail": "systemd-analyze --user verify"
+    },
+    {
+      "name": "update: kumodesu optimize status answers",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "timer off: the two files are removed",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "timer off: the call of systemctl",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "timer on: the two files exist again",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "update: daemon process is alive after the restart",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "update --arm: exit code 0",
+      "ok": true,
+      "detail": "R3 to R7S"
+    },
+    {
+      "name": "update --arm: the configuration file has the new arm",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "update --arm: the file from before stays as env.prev",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "update --arm: the lines that are not hint policy did not change",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "update --arm: settings file not changed",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "update --arm: the install record has the new arm",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "update --arm: status shows the new arm",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "update --arm: an arm with a different service setup is refused, with no change",
+      "ok": true,
+      "detail": "exit 1"
+    },
+    {
+      "name": "update --arm: back to arm R3",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "update --arm: the configuration file has the same lines as before",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "update --list: exit code 0",
+      "ok": true,
+      "detail": "core to names"
+    },
+    {
+      "name": "update --list: the configuration file has the new list mode",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "update --list: the other lines did not change",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "update --list: settings file not changed",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "update --list: the dry run of apply changes nothing",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "update --list: apply, exit code 0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "update --list: apply gives each core skill that can change the value name-only",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "update --list: the dry run named the change",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "update --list: apply changed only skillOverrides",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "update --list: a second apply changes nothing",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "update --list: the change back gives the same settings",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "update --list: the change back gives the same configuration lines",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "load log: the test prompt gets a sure skill",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "load log: the hook prints nothing",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "usage: the loaded skill has 1 load, and it came after a hint",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "usage: a Read call for a different file is not a load",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "repeat filter: the next hint of the session does not show the loaded skill",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "status: reports the missing load log hook",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "apply: adds the load log hook",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "apply: the settings file is again the file from after the install, byte for byte",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "status: no report after the apply",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "latency: 20 prompts, each with exit code 0 and valid output",
+      "ok": true,
+      "detail": "16 with a hint"
+    },
+    {
+      "name": "latency: p95 is less than 150 ms",
+      "ok": true,
+      "detail": "p50 26 ms, p95 52 ms, max 53 ms"
+    },
+    {
+      "name": "latency: the hook log has the calls",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "latency: the daemon answered each call",
+      "ok": true,
+      "detail": " 20 daemon "
+    },
+    {
+      "name": "fail open: daemon stopped, the prompt continues",
+      "ok": true,
+      "detail": "exit code 0 for 3 of 3, times in ms: 748 275 254, the hook searched in its own process"
+    },
+    {
+      "name": "fail open: daemon stopped, the hint is still correct",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "fail open: daemon does not answer, the prompt continues",
+      "ok": true,
+      "detail": "1289 ms (limit of the hook entry: 10 s)"
+    },
+    {
+      "name": "fail open: the hook input does not end, the hook stops at its deadline",
+      "ok": true,
+      "detail": "3008 ms with the deadline of 3000 ms from the env file, the log has the event"
+    },
+    {
+      "name": "fail open: off switch, no hint and exit code 0",
+      "ok": true,
+      "detail": "4 ms"
+    },
+    {
+      "name": "fail open: no index file, exit code 0",
+      "ok": true,
+      "detail": "526 ms"
+    },
+    {
+      "name": "fail open: no binary, exit code 0",
+      "ok": true,
+      "detail": "4 ms"
+    },
+    {
+      "name": "fail open: no configuration file, exit code 0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "uninstall: exit code 0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "uninstall: settings file is equal to the old file, byte for byte",
+      "ok": true,
+      "detail": "sha256 8b3d6ab4456dd3d0"
+    },
+    {
+      "name": "uninstall: same file mode",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "uninstall: data folder removed",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "uninstall: configuration folder removed",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "uninstall: service file removed",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "uninstall: timer file and its service file removed",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "uninstall: daemon stopped",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "uninstall: socket removed",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "uninstall: logs and backups stay",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "uninstall: a second uninstall makes no change",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "install again: exit code 0",
+      "ok": true,
+      "detail": "with --manual skip"
+    },
+    {
+      "name": "manual skills: mode skip does not index the skill",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "manual skills: mode skip gives no hint for the skill",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "install again: apply wrote the entry for a new skill",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "uninstall after a user change: exit code 0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "uninstall after a user change: only the Kumodesu entries are removed",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "uninstall after a user change: data folder removed",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "live setup: settings file not changed",
+      "ok": true,
+      "detail": "sha256 6f6495e17a7fb18f"
+    },
+    {
+      "name": "live setup: the Kumodesu files did not change (or there are none)",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "passed": 130,
+  "failed": 0
+}

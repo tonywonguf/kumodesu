@@ -1,0 +1,878 @@
+{
+  "apple-design": {
+    "examples": [
+      "review my iOS app design against Apple's Human Interface Guidelines and tell me what to fix",
+      "can you audit my macOS app UI for HIG compliance and accessibility problems",
+      "critique the screenshots of my SwiftUI onboarding flow before I submit to App Review",
+      "my app looks like every other template, how do I make the interface feel more distinctive",
+      "I want feedback on my Flutter screens, do the navigation and spacing follow platform conventions",
+      "does my Tauri desktop app look native enough on a Mac, give me a rundown",
+      "review this mockup for iOS",
+      "is this app UI good"
+    ],
+    "terms": [
+      "apple hig",
+      "ios",
+      "swiftui",
+      "accessibility audit",
+      "dark mode",
+      "app review",
+      "macos",
+      "ui review"
+    ]
+  },
+  "deep-research": {
+    "examples": [
+      "do a deep research report comparing vector database options across cost, latency and ecosystem",
+      "research the history and current state of the EV battery market with sources",
+      "survey the literature on remote work productivity and write a full report",
+      "I need to understand how the cloud GPU rental market got to where it is, with evidence",
+      "dig into everything published about this new framework and tell me how it stacks up",
+      "I present on competitors in this space next week, gather and synthesize what is out there",
+      "research report on rust web frameworks",
+      "compare these three databases thoroughly"
+    ],
+    "terms": [
+      "deep research",
+      "literature review",
+      "market analysis",
+      "sources",
+      "comparison report",
+      "synthesis",
+      "trends",
+      "subagents"
+    ]
+  },
+  "import-memory": {
+    "examples": [
+      "import my ChatGPT memory export into Claude's memory",
+      "I exported my memories from Gemini, can you file them into your memory",
+      "bring over what another AI assistant knows about me, here is the pasted export",
+      "I'm switching assistants and want my saved preferences and facts moved across",
+      "here's a dump of everything my other chatbot remembers about me, sort it into your memory",
+      "carry my old assistant's notes about my job and projects over to you",
+      "import my chatgpt memories into your memory",
+      "move my old assistant memories over here"
+    ],
+    "terms": [
+      "chatgpt export",
+      "memory export",
+      "gemini memories",
+      "import memory",
+      "memory import",
+      "claude memory",
+      "user preferences"
+    ]
+  },
+  "skill-creator": {
+    "examples": [
+      "help me create a new reusable instruction set for Claude that reviews my pull requests",
+      "I want to package my deployment checklist so Claude follows it every time, how do I set that up",
+      "run evals on my existing prompt pack to see whether it actually triggers correctly",
+      "my agent instructions never kick in when they should, how do I make them trigger reliably",
+      "I keep repeating the same briefing to the assistant, can I turn it into something it loads automatically",
+      "let's benchmark how well my instruction file performs and tune its description",
+      "new agent instruction from scratch",
+      "tune this instruction's trigger description for me"
+    ],
+    "terms": [
+      "evals",
+      "benchmark",
+      "trigger description",
+      "agent instructions",
+      "instruction pack",
+      "frontmatter",
+      "claude code",
+      "variance analysis"
+    ]
+  },
+  "ui-ux-pro-max": {
+    "examples": [
+      "design a landing page UI with a color palette and font pairing for a fintech app",
+      "review my React dashboard layout for accessibility and responsive spacing issues",
+      "pick typography and a chart style for my analytics app",
+      "I want my website to look polished and modern but I don't know which colors or fonts to use",
+      "my mobile app's buttons and menus feel clunky, how should the interaction work",
+      "give me a consistent design system for a SaaS product I'm building in Tailwind",
+      "pick a color palette for my fintech app",
+      "fix the spacing and alignment on my dashboard page"
+    ],
+    "terms": [
+      "ui design",
+      "color palette",
+      "font pairing",
+      "typography",
+      "accessibility",
+      "design system",
+      "responsive layout",
+      "tailwind"
+    ]
+  },
+  "claude-mem-mem-search": {
+    "examples": [
+      "search claude-mem for how we fixed the auth token bug last month",
+      "claude-mem what did we decide about the database migration",
+      "look through my past sessions for the caching fix we made earlier",
+      "I think we already figured out this retry problem before, can you find the notes",
+      "where did we land on the naming convention, I can't remember the conversation",
+      "pull up what happened last time we touched the billing module",
+      "did we solve this before",
+      "how did we do this last time"
+    ],
+    "terms": [
+      "claude-mem",
+      "memory search",
+      "past sessions",
+      "observations",
+      "timeline",
+      "get_observations",
+      "previous work",
+      "cross-session memory"
+    ]
+  },
+  "claude-mem-build-and-release": {
+    "examples": [
+      "build this feature end to end then merge the PR and cut a release",
+      "automate the whole coding task from plan to shipped release",
+      "take this change all the way through build, merge and release without me",
+      "I want the feature finished, merged and published while I step away for lunch",
+      "run the full pipeline on this ticket until it is out the door",
+      "handle the whole thing for me, code it, get it merged and ship a version",
+      "build and ship this change",
+      "automate the build and release for this change"
+    ],
+    "terms": [
+      "build and release",
+      "automate",
+      "pull request",
+      "merge",
+      "release",
+      "claude-mem",
+      "end to end",
+      "deploy"
+    ]
+  },
+  "claude-mem-owner-goals": {
+    "examples": [
+      "map my owner goals from the prompts I typed and put them in My Work",
+      "what am I asking for across my recent prompts",
+      "show my top priorities from what I've typed to the agents this month",
+      "I want a picture of what I actually care about based on my own messages",
+      "summarize the things I keep asking for and fill in my goals panel",
+      "refresh the goals at the top of my work dashboard",
+      "what do I actually want from all this",
+      "my goals from my prompts"
+    ],
+    "terms": [
+      "owner goals",
+      "my work",
+      "goals panel",
+      "prompts",
+      "priorities",
+      "quotes",
+      "progress",
+      "request map"
+    ]
+  },
+  "claude-mem-version-bump": {
+    "examples": [
+      "bump the version for this plugin to 2.4.0 and update every manifest",
+      "do a patch release for claude-mem, update package.json and plugin.json and tag it",
+      "release a new minor version with changelog and github release notes",
+      "I fixed a bunch of bugs, can you make this a new version and push the tag",
+      "the marketplace manifest still says the old version, sync all the version strings",
+      "prepare a semver increment for our plugin repo, plus release notes",
+      "bump the plugin version and push a tag",
+      "tag a new release and write the changelog"
+    ],
+    "terms": [
+      "version bump",
+      "semver",
+      "changelog",
+      "github release",
+      "package.json",
+      "plugin.json",
+      "marketplace.json",
+      "git tag"
+    ]
+  },
+  "claude-mem-wowerpoint": {
+    "examples": [
+      "wowerpoint this report into a kawaii slide deck",
+      "make a slide deck about my architecture doc",
+      "turn this long proposal into shareable slides for my team",
+      "I need to present this write-up tomorrow, can you make it into a deck",
+      "I have a dense memo and want it as a visual walkthrough with slides",
+      "render this document as narrative slides my team can scroll through",
+      "make a deck out of this doc",
+      "make slides from this file"
+    ],
+    "terms": [
+      "wowerpoint",
+      "notebooklm",
+      "slide deck",
+      "kawaii",
+      "presentation",
+      "slides",
+      "narrative deck"
+    ]
+  },
+  "claude-mem-ccs-align": {
+    "examples": [
+      "run the CCS Align hourly cycle and check the local claude-mem worker is healthy",
+      "exclude this observation from the middle cache and restore the one from yesterday",
+      "check the rules report for shadowed house rules and drift conflicts",
+      "make sure my memory alignment job pulled fresh observations into the cache",
+      "look at the worker watch board and tell me if anything is broken",
+      "my seat's middle cache looks stale, refresh it from the recent memories",
+      "breathe the alignment seat once more please",
+      "check the rules for conflicts in my memory setup"
+    ],
+    "terms": [
+      "ccs align",
+      "worker watch",
+      "middle cache",
+      "exclude marks",
+      "rules-report.md",
+      "claude-mem worker",
+      "observations",
+      "drift"
+    ]
+  },
+  "claude-mem-how-it-works": {
+    "examples": [
+      "how does claude-mem work, does it store everything I do in Claude Code",
+      "explain where claude-mem keeps its data on my machine",
+      "when does claude-mem start injecting memory into new sessions",
+      "I just installed something that's recording my sessions, what is it actually doing",
+      "what does this memory plugin capture and does anything leave my computer",
+      "why did my new session suddenly know things from before, what's going on under the hood",
+      "what is this thing doing",
+      "where is my memory stored"
+    ],
+    "terms": [
+      "claude-mem",
+      "observations",
+      "memory injection",
+      "sqlite",
+      "~/.claude-mem",
+      "session memory",
+      "privacy",
+      "data location"
+    ]
+  },
+  "frontend-design": {
+    "examples": [
+      "design a distinctive landing page for my coffee roastery, nothing that looks like a template",
+      "redesign my app's UI so it has a real point of view and not generic fonts",
+      "build a dashboard frontend with bold typography and an intentional color palette",
+      "my site looks like every other SaaS template, make it feel like it belongs to our brand",
+      "I want my product page to stand out visually, not look cookie cutter",
+      "give my portfolio site a memorable aesthetic with real character",
+      "make this UI less generic",
+      "bolder design for my homepage"
+    ],
+    "terms": [
+      "frontend design",
+      "typography",
+      "aesthetic direction",
+      "color palette",
+      "landing page",
+      "html css",
+      "layout",
+      "visual identity"
+    ]
+  },
+  "huggingface-zerogpu": {
+    "examples": [
+      "my ZeroGPU space crashes with a PicklingError, how do I fix the gr.State issue",
+      "how do I use @spaces.GPU in my gradio app with the right duration",
+      "flash-attn wheel build fails on my zerogpu space, what do I change in requirements",
+      "my Gradio demo runs on a shared GPU and throws illegal duration errors, what's wrong",
+      "I want my hugging face demo to use a GPU only when someone clicks generate",
+      "why does my torch.compile call break on the hosted GPU demo",
+      "fix this zerogpu pickling error in my app",
+      "why does my spaces GPU call time out"
+    ],
+    "terms": [
+      "zerogpu",
+      "@spaces.gpu",
+      "gradio",
+      "hugging face spaces",
+      "pickling error",
+      "flash-attn",
+      "torch.compile",
+      "aoti"
+    ]
+  },
+  "hf-cli": {
+    "examples": [
+      "how do I download a model from the hugging face hub with the hf command",
+      "use hf to upload my fine-tuned checkpoint to a new repo",
+      "hf auth login on my laptop, what's the command",
+      "I need to pull a whole dataset from huggingface onto my machine and check how much cache it's using",
+      "schedule a training job on hugging face infrastructure from my terminal",
+      "clean up the old model files eating space in my hugging face cache",
+      "hf download a model to a folder",
+      "how do I log in to huggingface from terminal"
+    ],
+    "terms": [
+      "hf cli",
+      "huggingface-cli",
+      "hf download",
+      "hf auth",
+      "hf jobs",
+      "hub",
+      "cache",
+      "datasets"
+    ]
+  },
+  "hf-cloud-sagemaker-iam-preflight": {
+    "examples": [
+      "find an existing SageMaker execution role for my endpoint before I create anything",
+      "my sagemaker deploy failed with AccessDenied on iam CreateRole, what now",
+      "which IAM role should my SageMaker training job use in this AWS account",
+      "I'm using SSO and don't have permission to make roles, how do I get a SageMaker role working",
+      "check whether my AWS account already has a usable role for model hosting",
+      "my script wants to create a role for SageMaker, can it just reuse one that exists",
+      "check my sagemaker role before deploying",
+      "which iam role does sagemaker need here"
+    ],
+    "terms": [
+      "sagemaker execution role",
+      "iam",
+      "accessdenied",
+      "createrole",
+      "sso",
+      "trust policy",
+      "aws",
+      "role arn"
+    ]
+  },
+  "hf-cloud-sagemaker-production-defaults": {
+    "examples": [
+      "deploy this model to a sagemaker endpoint with autoscaling and cloudwatch alarms",
+      "write the deploy script for a real-time endpoint that scales to zero",
+      "create an async sagemaker endpoint with alarms and tagging set up properly",
+      "I want my model served on AWS in a way that won't fall over and that I can debug later",
+      "make the sagemaker deployment production ready, not just a demo endpoint",
+      "my endpoint is InService but I don't know if it actually responds, how do I test it",
+      "deploy a sagemaker endpoint with alarms",
+      "help me deploy this to sagemaker today"
+    ],
+    "terms": [
+      "sagemaker endpoint",
+      "autoscaling",
+      "cloudwatch alarms",
+      "deploy.py",
+      "inference components",
+      "async endpoint",
+      "scale to zero",
+      "boto3"
+    ]
+  },
+  "huggingface-spaces": {
+    "examples": [
+      "create a gradio space on hugging face and deploy my app to it",
+      "my hugging face space fails to build, check the logs and fix the readme frontmatter",
+      "port my demo onto zerogpu hardware on a hugging face space",
+      "I want to put my model demo online so people can try it in a browser",
+      "host my machine learning app somewhere public with a free GPU option",
+      "my app works locally but the hosted version keeps crashing, can you debug it",
+      "publish my demo as a hugging face space",
+      "help me deploy an app on huggingface spaces"
+    ],
+    "terms": [
+      "hugging face spaces",
+      "gradio",
+      "docker space",
+      "static space",
+      "readme frontmatter",
+      "zerogpu",
+      "requirements.txt",
+      "hardware tier"
+    ]
+  },
+  "hf-cloud-sagemaker-deployment-planner": {
+    "examples": [
+      "I want to deploy my fine-tuned LLM on Amazon SageMaker, where do I start",
+      "should I use real-time or async inference on SageMaker for my embedding model",
+      "help me plan hosting a reranker on AWS",
+      "I have a model and an AWS account and need it reachable by an API, what's the best setup",
+      "I want to serve this text-to-image model for customers, figure out the right approach on AWS",
+      "just get my model running on AWS, you decide the details",
+      "plan a sagemaker deploy for my model",
+      "host my model on aws for inference"
+    ],
+    "terms": [
+      "sagemaker",
+      "amazon sagemaker",
+      "real-time endpoint",
+      "async inference",
+      "serverless",
+      "aws",
+      "inference endpoint",
+      "reranker"
+    ]
+  },
+  "tokeneconomizer-config": {
+    "examples": [
+      "show my TokenEconomizer settings for this repository please",
+      "turn off the loop guard in TokenEconomizer for every repository",
+      "enable tool pruning in tokeneconomizer for this project",
+      "the agent keeps running in circles and costing me tokens, can I change how it guards against that",
+      "I want to cut down how many tools get sent with each request, where is that switch",
+      "how do I make the token saving features stop acting up in this project",
+      "show tokeneconomizer settings for this project",
+      "turn off the loop guard for this repo"
+    ],
+    "terms": [
+      "tokeneconomizer",
+      "config",
+      "loop guard",
+      "tool pruning",
+      "config set",
+      "repository settings",
+      "global setting"
+    ]
+  },
+  "arrow-maintenance": {
+    "examples": [
+      "audit my docs/arrows folder and find specs that drifted from the code",
+      "split this arrow segment into two and update the index yaml",
+      "check for orphaned arrow docs and reverse links in the repo",
+      "my spec docs don't match what the code actually does anymore, can you find the gaps",
+      "I reorganized some modules and need the navigation index to reflect the new layout",
+      "bootstrap a map of our big project so agents can find things without reading everything",
+      "audit the arrows in our docs folder",
+      "fix the drift in our arrow docs"
+    ],
+    "terms": [
+      "arrow docs",
+      "index.yaml",
+      "linked-intent",
+      "spec drift",
+      "orphans",
+      "docs/arrows",
+      "segments",
+      "audit"
+    ]
+  },
+  "brand": {
+    "examples": [
+      "write our brand voice guidelines and tone of voice for social posts",
+      "check whether this marketing banner follows our brand colors and typography",
+      "sync our brand guidelines into the design tokens file for the website",
+      "our marketing copy sounds all over the place, make it match how we talk",
+      "I need a style guide so every new asset looks like it came from the same company",
+      "review these promotional assets for consistency before they go out",
+      "give my brand voice a quick check",
+      "check my brand colors in this landing page"
+    ],
+    "terms": [
+      "brand guidelines",
+      "tone of voice",
+      "design tokens",
+      "color palette",
+      "typography",
+      "brand consistency",
+      "style guide",
+      "messaging"
+    ]
+  },
+  "cli-anything-openproperty": {
+    "examples": [
+      "add a new tenant and lease in OpenProperty for unit 4B",
+      "show me all rent charges that are overdue in my OpenProperty instance",
+      "list all the properties and units in openproperty",
+      "I need to log a maintenance request from a tenant and assign it to our plumber",
+      "record that a tenant paid this month's rent in my property app",
+      "update the lease end date for the apartment on Elm Street",
+      "show all tenants in openproperty please",
+      "create a new work order for the leaky sink"
+    ],
+    "terms": [
+      "openproperty",
+      "property management",
+      "tenants",
+      "leases",
+      "rent charges",
+      "work orders",
+      "cli-anything",
+      "units"
+    ]
+  },
+  "codebase-design": {
+    "examples": [
+      "how should I design this module's interface so it is deep and easy to test",
+      "find places in our codebase where a module is shallow and should be deepened",
+      "where should the seam go between the payments layer and the rest of the app",
+      "our code is hard to test and every change touches five files, how do I restructure it",
+      "I want an interface that hides complexity behind something small for the callers",
+      "help me make this codebase easier for AI agents to navigate and test",
+      "help me deepen this module's interface",
+      "design the module interface for our parser"
+    ],
+    "terms": [
+      "deep modules",
+      "module interface",
+      "seam",
+      "testability",
+      "adapter",
+      "refactor",
+      "shallow modules",
+      "architecture"
+    ]
+  },
+  "diagnosing-bugs": {
+    "examples": [
+      "diagnose why my API returns 500 only under load",
+      "debug this crash that happens on every second request in my Go service",
+      "build a repro loop for this flaky race condition and find the cause",
+      "something is broken in production and nobody knows why, help me track it down",
+      "our endpoint got three times slower after last week's deploy, find the regression",
+      "the nightly job keeps failing with no clear error and I'm stuck",
+      "debug this intermittent crash in my app",
+      "why is this query so slow lately"
+    ],
+    "terms": [
+      "debugging",
+      "regression",
+      "reproduce",
+      "flaky test",
+      "stack trace",
+      "performance regression",
+      "minimize repro",
+      "instrumentation"
+    ]
+  },
+  "figma": {
+    "examples": [
+      "bring this figma frame into my hyperframes video",
+      "pull the brand tokens and logo from this figma file into my project",
+      "I pasted a figma link, use the design in my video",
+      "I want the screens from our design file to animate in my motion graphics project",
+      "get the colors and fonts from the design team's file so the video matches",
+      "turn these mockup screens into keyframes for a promo video",
+      "turn figma screens into a video",
+      "use this figma design for the intro"
+    ],
+    "terms": [
+      "figma",
+      "hyperframes",
+      "figma tokens",
+      "storyboard",
+      "brand assets",
+      "keyframes",
+      "figma rest api",
+      "motion"
+    ]
+  },
+  "grill-me": {
+    "examples": [
+      "grill me on this plan until every gap is exposed",
+      "interview me to sharpen my system design before I build it",
+      "challenge my design with hard questions and don't let me off easy",
+      "I think my architecture is solid, poke holes in it",
+      "push back on my proposal until the weak spots are clear",
+      "test my thinking on this product idea with tough questions",
+      "grill my plan from every angle",
+      "stress test my idea for the launch"
+    ],
+    "terms": [
+      "grill me",
+      "interview",
+      "plan review",
+      "design critique",
+      "challenge",
+      "stress test",
+      "questions",
+      "sharpen"
+    ]
+  },
+  "handoff": {
+    "examples": [
+      "write a handoff document so another agent can pick up this conversation",
+      "compact everything we did so a fresh session can continue the work",
+      "summarize this chat into a doc for the next agent, including what files changed",
+      "I need to stop now, make a note for whoever continues this tomorrow",
+      "package up what we figured out today so a teammate's agent can take over",
+      "save the state of this session somewhere in tmp so I can resume later",
+      "write the handoff doc please",
+      "summarize this for the next agent"
+    ],
+    "terms": [
+      "handoff",
+      "handoff document",
+      "compact",
+      "next agent",
+      "context transfer",
+      "resume",
+      "continue session",
+      "summary"
+    ]
+  },
+  "impeccable": {
+    "examples": [
+      "redesign my SaaS dashboard so it looks premium and has better hierarchy",
+      "audit the onboarding screens in my iOS app for UX and accessibility problems",
+      "polish the empty states and forms on our settings page",
+      "our app looks bland and corporate, make it bolder with more personality",
+      "make this checkout page quieter and less cluttered",
+      "add subtle motion to the landing page and tighten up the spacing",
+      "polish this landing page before launch",
+      "make this whole UI bolder and punchier"
+    ],
+    "terms": [
+      "frontend design",
+      "ui polish",
+      "ux review",
+      "layout",
+      "typography",
+      "accessibility",
+      "motion",
+      "design.md"
+    ]
+  },
+  "json-canvas": {
+    "examples": [
+      "create a .canvas file with a mind map of my project ideas",
+      "add a node to my obsidian canvas and connect it to the existing flowchart",
+      "make a canvas flowchart showing the login process",
+      "I want a visual map of my notes laid out as boxes and arrows I can open in obsidian",
+      "generate a diagram file I can drag around in obsidian, with groups for each topic",
+      "update my board so the new task card links to the design doc",
+      "make me an obsidian canvas file",
+      "new canvas mind map for my reading list"
+    ],
+    "terms": [
+      "json canvas",
+      ".canvas",
+      "obsidian canvas",
+      "nodes",
+      "edges",
+      "mind map",
+      "flowchart",
+      "groups"
+    ]
+  },
+  "lightpanda-webfetch": {
+    "examples": [
+      "fetch this javascript-heavy page and show me the text without a browser",
+      "use lightpanda to read the docs at this URL",
+      "dump the markdown of this webpage so I can check a fact",
+      "I need the content of this single-page app for a quote, grab it as text",
+      "check whether this link returns a 404 and what the page actually says",
+      "I want the visible text from this site, the JS loads it late so wait for the table",
+      "lightpanda fetch this url for me",
+      "read the text of this web page"
+    ],
+    "terms": [
+      "lightpanda",
+      "web fetch",
+      "dom",
+      "html",
+      "markdown dump",
+      "javascript rendering",
+      "headless",
+      "scrape"
+    ]
+  },
+  "media-use": {
+    "examples": [
+      "find royalty free background music for my hyperframes video",
+      "make a voiceover for the intro of my video with a local model",
+      "remove the background from this product photo for my montage",
+      "my footage looks dull and washed out, can you give it a cinematic color grade",
+      "I need a sound effect for the door slam and some icons for the slides",
+      "generate a short clip of a city skyline to use as b-roll",
+      "find music for my video",
+      "get a logo for the title card"
+    ],
+    "terms": [
+      "hyperframes",
+      "media",
+      "music",
+      "sound effects",
+      "voiceover",
+      "b-roll",
+      "color grade",
+      "cutout"
+    ]
+  },
+  "obsidian-markdown": {
+    "examples": [
+      "write an obsidian note with wikilinks, callouts and proper frontmatter",
+      "embed my PDF and an image in this obsidian note",
+      "add a callout and some tags to my markdown note in the vault",
+      "I need to link these notes together in my second brain with the Obsidian link syntax",
+      "make my note's metadata block have the right aliases and dates for Obsidian",
+      "include a mermaid diagram and a footnote in my notes inside the vault",
+      "help with obsidian note formatting",
+      "fix the broken wikilinks in my notes"
+    ],
+    "terms": [
+      "obsidian",
+      "wikilinks",
+      "callouts",
+      "frontmatter",
+      "embeds",
+      "properties",
+      "tags",
+      "vault"
+    ]
+  },
+  "research": {
+    "examples": [
+      "research how the new Stripe webhook retry policy works and save notes in the repo",
+      "look up the official docs on this API and write findings to a file",
+      "investigate what the primary sources say about OAuth token expiry and cite them",
+      "I want someone to dig through the docs for this library while I keep coding",
+      "go find out how this framework handles migrations and record it for the team",
+      "gather facts from the source code and specs about this protocol into a markdown file",
+      "research this api's rate limits",
+      "look into this library's licensing terms"
+    ],
+    "terms": [
+      "research",
+      "primary sources",
+      "api docs",
+      "background agent",
+      "findings",
+      "markdown notes",
+      "documentation",
+      "citations"
+    ]
+  },
+  "setup-pre-commit": {
+    "examples": [
+      "set up husky and lint-staged with prettier so commits get formatted automatically",
+      "add pre-commit hooks that run typecheck and tests in this repo",
+      "configure lint-staged and husky for my node project",
+      "I want the code to be checked and formatted every time I commit, set that up",
+      "make sure bad code can't get committed to this repo without tests passing",
+      "my team keeps pushing unformatted files, add a guard that runs before each commit",
+      "add husky hooks to this project",
+      "set up pre commit formatting for this repo"
+    ],
+    "terms": [
+      "husky",
+      "lint-staged",
+      "pre-commit",
+      "prettier",
+      "git hooks",
+      "typecheck",
+      "npm test"
+    ]
+  },
+  "tdd": {
+    "examples": [
+      "let's build this feature test first with red green refactor",
+      "write the failing test before implementing the password reset flow",
+      "fix this bug by writing an integration test that reproduces it first",
+      "I want the code to come out of tests so I trust it when I refactor later",
+      "help me build this function with tests driving the design, one small step at a time",
+      "write tests that check behavior and not the internals of my service",
+      "red green refactor for this parser",
+      "let's do this test first please"
+    ],
+    "terms": [
+      "tdd",
+      "test-driven development",
+      "red green refactor",
+      "integration tests",
+      "unit tests",
+      "mocking",
+      "seams",
+      "test first"
+    ]
+  },
+  "to-spec": {
+    "examples": [
+      "turn our whole conversation into a spec and post it to the issue tracker",
+      "write up what we discussed as a spec and publish it to our GitHub issues",
+      "create a spec from this chat and label it ready for the agents",
+      "we've talked this through enough, put it into a formal document for the team",
+      "summarize the plan we made into user stories and decisions and file it",
+      "capture everything we agreed on as a product spec in our tracker",
+      "make a spec from this",
+      "publish this as a spec to the tracker"
+    ],
+    "terms": [
+      "spec",
+      "issue tracker",
+      "prd",
+      "user stories",
+      "implementation decisions",
+      "ready-for-agent",
+      "triage label",
+      "github issues"
+    ]
+  },
+  "update-lid": {
+    "examples": [
+      "set up linked-intent development in this project and add the directives to AGENTS.md",
+      "update our LID configuration after the new version came out",
+      "reconcile our agent instructions file with the linked-intent conventions",
+      "bring this repo into the linked-intent workflow, it has no docs yet",
+      "our instructions file drifted from the mode we chose, can you sync it back",
+      "switch this project from one linked-intent mode to another",
+      "update lid for this project",
+      "set up lid for this repo"
+    ],
+    "terms": [
+      "lid",
+      "linked-intent-dev",
+      "agents.md",
+      "claude.md",
+      "directives",
+      "mode",
+      "arrow docs",
+      "instructions file"
+    ]
+  },
+  "wizard": {
+    "examples": [
+      "write an interactive script that walks me through setting up our GitHub secrets",
+      "make a guided setup that takes me step by step through the AWS console",
+      "I need a step by step wizard for migrating our database cutover",
+      "I keep fumbling through this vendor dashboard, can you guide me through each click",
+      "build something that asks me to paste each API key and saves it to the env file",
+      "walk me through the provisioning steps I have to do manually, one at a time",
+      "write a guided setup script for me",
+      "step by step setup for me"
+    ],
+    "terms": [
+      "wizard",
+      "bash script",
+      "guided setup",
+      "github secrets",
+      "env file",
+      "provisioning",
+      "cutover",
+      "interactive"
+    ]
+  },
+  "writing-shape": {
+    "examples": [
+      "shape my raw notes into an article, paragraph by paragraph",
+      "turn this transcript into a draft essay with a clear structure",
+      "help me write a blog post out of this pile of messy notes",
+      "I dumped all my thoughts into a markdown file, make it into something readable",
+      "I have a bunch of fragments about this topic and need them organized into a piece",
+      "take my rough material and build an article around one clear argument",
+      "shape these notes into an article",
+      "turn notes into an article"
+    ],
+    "terms": [
+      "writing",
+      "article",
+      "draft",
+      "outline",
+      "raw notes",
+      "transcript",
+      "essay",
+      "structure"
+    ]
+  }
+}

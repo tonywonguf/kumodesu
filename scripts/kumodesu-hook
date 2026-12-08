@@ -1,0 +1,13 @@
+#!/bin/sh
+# Kumodesu hook wrapper. Claude Code starts it for each prompt and at each session start.
+# It must never stop a prompt: each error path ends with exit 0 and no output.
+ENV_FILE=${KUMODESU_ENV:-$HOME/.config/kumodesu/env}
+[ -r "$ENV_FILE" ] || exit 0
+[ -e "${ENV_FILE%/*}/off" ] && exit 0
+set -a
+# shellcheck source=/dev/null
+. "$ENV_FILE"
+set +a
+[ -x "$SKV_BIN" ] || exit 0
+"$SKV_BIN" "$@"
+exit 0
