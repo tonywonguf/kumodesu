@@ -14,7 +14,7 @@ Kumodesu is a small spider that sits in front of Claude Code. Before each prompt
 
 You install a few skills. Then a few more. Then a video tells you: "you have to use these five skills". Soon the agent carries a list of 100 skills in every session. That list costs about 20,000 tokens, and the agent still forgets to load the skill that fits.
 
-We measured it. With 162 skills, Claude Code loaded the correct skill for only 37 to 57 percent of the prompts that needed one.
+We measured it in early tests with 162 skills. With the native skill list, Claude Haiku loaded only 37 percent of the necessary skills on 208 prompts, and 57 percent on 68 other prompts.
 
 ## The solution: one spider, many minds
 
@@ -28,14 +28,14 @@ All of it runs on your computer. A warm daemon answers in 22 ms at p50 and 60 ms
 
 ## The numbers
 
+In tests with Kumodesu (arm R7), Claude Haiku loaded 92 percent of the necessary skills on 979 prompts, and Claude Opus 98 percent on 110 prompts. A model wrote 500 of the 979 prompts. The 979-prompt test had no run without Kumodesu.
+
 | | Native skill list | Kumodesu hook (arm R7) |
 |---|---|---|
-| Necessary skills that Claude Haiku loaded | 37 to 57 percent | 92 percent (979 prompts) |
-| Necessary skills that Claude Opus loaded | Not measured on these prompts | 98 percent (110 prompts) |
 | Tokens for the skills in the first request | 20,689 | Approximately 400 |
 | Time added to a prompt | 0 ms | 22 ms at p50 |
 
-The numbers come from real Claude Code sessions with 162 installed skills. `docs/13-eval-fixes.md` has the method, the limits and the numbers of the other arms.
+The numbers come from Claude Code sessions with 162 installed skills. `docs/13-eval-fixes.md` has the method, the limits and the numbers of the other arms.
 
 We also tested Kumodesu against other skill routers, with their own code, on the same prompts. Kumodesu kept the highest recall (the share of needed skills that the hints cover). See `docs/10-head-to-head.md` and `docs/09-merge-ab.md`.
 
